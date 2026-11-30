@@ -9,7 +9,7 @@ summary: "The EU and UK have concluded negotiations on an SPS agreement that wou
 attachments: []
 tags:
   - "IP-policy"
-fetched_at: "2026-11-27T12:45:01+09:00"
+fetched_at: "2026-11-30T11:53:06+09:00"
 ---
 # EU-UK SPS Agreement to Ease Seed Trade and Variety Listing
 

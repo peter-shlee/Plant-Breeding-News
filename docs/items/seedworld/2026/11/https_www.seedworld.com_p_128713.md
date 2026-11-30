@@ -9,7 +9,7 @@ summary: "Wild wheat collected in Iraq in 1978 has contributed to three durum wh
 attachments: []
 tags:
   - "밀"
-fetched_at: "2026-11-27T12:45:01+09:00"
+fetched_at: "2026-11-30T11:53:06+09:00"
 ---
 # How a Wild Wheat from Iraq Helped Breed Three Durum Varieties
 

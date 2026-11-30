@@ -11,21 +11,29 @@ source: "seedworld"
 
 ## 2026-11
 
+- **[What Does It Take to Breed a Commercial Variety?](../../items/seedworld/2026/11/https_www.seedworld.com_p_128778.md)**
+  - 2026-11-27 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128778.md) · [원문](https://www.seedworld.com/europe/2026/11/27/plant-breeding-commercial-varieties/)
+  - At the Euroseeds 2026 Congress in Valencia, two voices from the UC Davis European Plant Breeding Academy discuss how breeders turn scientific knowledge into decisions and what skills they need to lea…
+
+- **[Wild Barley Genomes Reveal New Leads for Breeders](../../items/seedworld/2026/11/https_www.seedworld.com_p_128756.md)**
+  - 2026-11-27 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128756.md) · [원문](https://www.seedworld.com/europe/2026/11/27/wild-barley-genomes-plant-breeding/)
+  - A comparison of 25 barley species sheds light on how wild relatives control flowering and gives breeders a wider pool of genetic variants to investigate. An international team led by the IPK Leibniz…
+
 - **[The Quiet Greatness of Ron DePauw and 50 Years of SeCan](../../items/seedworld/2026/11/https_www.seedworld.com_p_128773.md)**
   - 2026-11-27 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128773.md) · [원문](https://www.seedworld.com/canada/2026/11/26/mike-downie-ron-depauw-secan-50th-anniversary/)
-  - Filmmaker Mike Downie explores why the Canadian seed industry’s greatest achievements deserve a place in the country’s cultural consciousness. There are people who change the world and make headlines…
+  - Filmmaker Mike Downie explores why the Canadian seed industry’s greatest achievements deserve a place in the country’s cultural consciousness The post The Quiet Greatness of Ron DePauw and 50 Years o…
 
 - **[Could Liming Help Protect Crop Roots During Heatwaves?](../../items/seedworld/2026/11/https_www.seedworld.com_p_128750.md)**
   - 2026-11-26 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128750.md) · [원문](https://www.seedworld.com/europe/2026/11/26/soil-liming-crop-roots-heat-stress/)
-  - University of Nottingham experiments found that roots grew better under heat stress in neutral soils, suggesting that liming acidic soils could help plants recover after short bursts of extreme heat.
+  - Soil liming could offer an additional benefit for crops facing extreme heat. University of Nottingham researchers found that plants grown in neutral soils showed better root recovery after heat stres…
 
 - **[Japan’s 2026 PVP Law Strengthens Export Controls and Plant Breeders’ Rights](../../items/seedworld/2026/11/https_www.seedworld.com_p_128744.md)**
   - 2026-11-26 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128744.md) · [원문](https://www.seedworld.com/europe/2026/11/25/japan-pvp-reform-plant-breeders-rights/)
-  - New provisions address unauthorised exports, infringement evidence and compensation, with longer protection periods already in force. Japan knows how valuable a successful plant variety can become.
+  - The 2026 Japan PVP reform introduces stronger export controls, earlier opportunities to prevent unauthorised use of plant varieties, improved infringement enforcement and longer protection periods.
 
 - **[Do We Want a Say in What Different Looks Like? | On The Brink: Season 3, Episode 12](../../items/seedworld/2026/11/https_www.seedworld.com_p_128737.md)**
   - 2026-11-26 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128737.md) · [원문](https://www.seedworld.com/canada/on-the-brink/2026/11/25/ian-affleck-canada-plant-breeding-regulation-on-the-brink-season-3-episode-12/)
-  - CropLife Canada’s Ian Affleck says the plant breeding sector needs a shared plan for research funding and regulation if it wants to help shape what comes next. Canada’s plant breeding sector needs to…
+  - Ian Affleck of CropLife Canada calls for a shared plan to shape how Canadian plant breeding research is funded and how new varieties reach the market. The post Do We Want a Say in What Different Look…
 
 - **[Breeders Trust Sues Over Undeclared Farm-Saved Seed Potatoes](../../items/seedworld/2026/11/https_www.seedworld.com_p_128733.md)**
   - 2026-11-25 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128733.md) · [원문](https://www.seedworld.com/europe/2026/11/24/breeders-trust-undeclared-farm-saved-seed-potatoes/)
@@ -274,34 +282,3 @@ source: "seedworld"
 - **[Preparing European Agriculture For a Climate it Can’t Predict](../../items/seedworld/2026/11/https_www.seedworld.com_p_127974.md)**
   - 2026-11-02 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_127974.md) · [원문](https://www.seedworld.com/europe/2026/11/02/climate-resilience-regional-seed-trials/)
   - Staphyt says European agriculture needs stronger climate resilience as heat, drought and weather volatility reshape crop performance. Its European seed trial network helps breeders and seed companies…
-
-
-## 2026-10
-
-- **[Scientists Target Photosynthesis Efficiency for Better Crops](../../items/seedworld/2026/10/https_www.seedworld.com_p_128395.md)**
-  - 2026-10-30 · [읽기](../../items/seedworld/2026/10/https_www.seedworld.com_p_128395.md) · [원문](https://www.seedworld.com/europe/2026/10/29/photosynthesis-efficiency-crop-improvement/)
-  - Researchers at Sweden's KTH Royal Institute of Technology have identified Rubisco enzyme mutations that could improve photosynthesis efficiency by reducing unwanted oxygen reactions.
-
-- **[The Real Cost of Innovation Isn’t Always What We Spend](../../items/seedworld/2026/10/https_www.seedworld.com_p_128372.md)**
-  - 2026-10-30 · [읽기](../../items/seedworld/2026/10/https_www.seedworld.com_p_128372.md) · [원문](https://www.seedworld.com/canada/2026/10/29/hidden-cost-agricultural-innovation-canada/)
-  - Canada's seed industry spends a lot of time debating who should pay for plant breeding. I'm beginning to think we're overlooking a more difficult question The post The Real Cost of Innovation Isn’t A…
-
-- **[Svalbard Seed Vault Prize to Protect At-Risk Collections](../../items/seedworld/2026/10/https_www.seedworld.com_p_128392.md)**
-  - 2026-10-29 · [읽기](../../items/seedworld/2026/10/https_www.seedworld.com_p_128392.md) · [원문](https://www.seedworld.com/europe/2026/10/29/svalbard-seed-vault-prize-at-risk-collections/)
-  - Svalbard Seed Vault partners will direct €50,000 from the 2026 Princess of Asturias Award toward protecting vulnerable seed collections. The funding will help genebanks safeguard crop diversity and p…
-
-- **[Can Washington Keep Up With the Seed Industry?](../../items/seedworld/2026/10/https_www.seedworld.com_p_128362.md)**
-  - 2026-10-29 · [읽기](../../items/seedworld/2026/10/https_www.seedworld.com_p_128362.md) · [원문](https://www.seedworld.com/us/2026/10/29/janae-brady-seed-industry-policy-research/)
-  - Janae Brady of the American Seed Trade Association examines the challenges facing seed industry policy in Washington, from Farm Bill uncertainty and long-term research investments to plant germplasm…
-
-- **[Ahern, Beyond Genetics: A Comprehensive View of the Value Chain](../../items/seedworld/2026/10/https_www.seedworld.com_p_128360.md)**
-  - 2026-10-29 · [읽기](../../items/seedworld/2026/10/https_www.seedworld.com_p_128360.md) · [원문](https://www.seedworld.com/us/2026/10/29/vegetable-seed-market-insights/)
-  - Ahern is connecting vegetable seed market insights with genetic performance data to help seed companies and growers make better-informed decisions. Through extensive field trials, grower relationship…
-
-- **[3 Game Changers: InnovAction Winners Announced](../../items/seedworld/2026/10/https_www.seedworld.com_p_128356.md)**
-  - 2026-10-29 · [읽기](../../items/seedworld/2026/10/https_www.seedworld.com_p_128356.md) · [원문](https://www.seedworld.com/europe/2026/10/29/euroseeds-2026-innovaction-pewas-winner/)
-  - PEWAS Innovative Chemistry claimed the top prize at the Euroseeds 2026 InnovAction Stage in Valencia, Spain, for its Aquaholder seed coating technology. SeedForward and Ensemo earned runner-up honour…
-
-- **[A New Generation, A New Vision | On The Brink: Season 3, Episode 8](../../items/seedworld/2026/10/https_www.seedworld.com_p_128198.md)**
-  - 2026-10-28 · [읽기](../../items/seedworld/2026/10/https_www.seedworld.com_p_128198.md) · [원문](https://www.seedworld.com/canada/on-the-brink/2026/10/28/growers-pay-for-plant-breeding-on-the-brink-season-3-episode-8/)
-  - After visiting 11 countries on six continents, Lauren Benoit shares what Canada can learn about plant breeding, why we need our own solution and what waiting could cost growers.

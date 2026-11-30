@@ -10,7 +10,7 @@ attachments: []
 tags:
   - "genomics"
   - "gene-editing"
-fetched_at: "2026-11-27T12:45:02+09:00"
+fetched_at: "2026-11-30T11:53:06+09:00"
 ---
 # Breeding Against the Clock
 
