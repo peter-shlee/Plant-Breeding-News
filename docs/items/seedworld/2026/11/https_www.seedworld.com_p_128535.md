@@ -9,7 +9,7 @@ summary: "European seed production is gradually shifting north as rising tempera
 attachments: []
 tags:
   - "phenotyping"
-fetched_at: "2026-11-30T11:53:06+09:00"
+fetched_at: "2026-12-03T01:59:14+09:00"
 ---
 # Europe’s Seed Production is on the Move
 

@@ -9,15 +9,74 @@ source: "seedworld"
 
 - [홈으로](../../index.md)
 
+## 2026-12
+
+- **[EU–UK Precision Breeding Rules: What’s at Stake for Plant Breeders?](../../items/seedworld/2026/12/https_www.seedworld.com_p_128851.md)**
+  - 2026-12-02 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128851.md) · [원문](https://www.seedworld.com/europe/2026/12/02/eu-uk-precision-breeding-rules/)
+  - British Society of Plant Breeders CEO Helen Fasham discusses how closer alignment could ease cross-border trade while preserving flexibility for research and field trials.
+
+- **[Gene-Edited Barley First to Receive UK Precision-Bred Crop Marketing Notice](../../items/seedworld/2026/12/https_www.seedworld.com_p_128767.md)**
+  - 2026-12-02 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128767.md) · [원문](https://www.seedworld.com/europe/2026/12/02/gene-edited-barley-uk-marketing-notice/)
+  - Rothamsted Research developed the high-lipid barley to give cattle and sheep more energy from their feed. The crop is now being evaluated on farms.
+
+- **[Seed Has Its Own Timetable](../../items/seedworld/2026/12/https_www.seedworld.com_p_128848.md)**
+  - 2026-12-02 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128848.md) · [원문](https://www.seedworld.com/canada/2026/12/01/seed-dormancy-germination-testing/)
+  - When a germination test starts at 20 or 30 per cent, I’m interested in the seeds that haven’t grown. Whoever owns the lot is understandably interested in whether they’ve just lost a seed crop.
+
+- **[Beyond The Seed: Coatings Give Plants A Stronger Start](../../items/seedworld/2026/12/https_www.seedworld.com_p_128844.md)**
+  - 2026-12-02 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128844.md) · [원문](https://www.seedworld.com/us/2026/12/01/seed-coatings-emergence-moisture-control/)
+  - Seed companies need coatings that perform under real-world planting conditions, offering clear value without compromising seed quality or complicating relationships with their customers.
+
+- **[From Greenhouses to Algorithms: What AI Can and Can’t Do For Plant Breeding](../../items/seedworld/2026/12/https_www.seedworld.com_p_128840.md)**
+  - 2026-12-02 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128840.md) · [원문](https://www.seedworld.com/europe/2026/12/01/ai-in-plant-breeding/)
+  - As a plant breeder, I’ve selected plants for companies of all sizes, spanning several countries and multiple crops. I’m based in Almería, Spain, one of Europe’s most intensive horticultural regions.
+
+- **[Rethinking Biologicals from the Inside Out](../../items/seedworld/2026/12/https_www.seedworld.com_p_128821.md)**
+  - 2026-12-02 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128821.md) · [원문](https://www.seedworld.com/us/2026/12/01/endophytes-biological-crop-protection/)
+  - Why microorganisms living inside the plant could change how we protect crops, deliver value from seed and develop the next generation of biologicals that bring season long crop impact.
+
+- **[The Hidden Cost of Bad Seed Data](../../items/seedworld/2026/12/https_www.seedworld.com_p_128837.md)**
+  - 2026-12-02 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128837.md) · [원문](https://www.seedworld.com/us/2026/12/01/seed-test-results-data-management/)
+  - In laboratory customer service, we regularly receive handwritten submission forms, electronic submissions accompanied by printed copies with handwritten changes, and seed bags labeled with lot number…
+
+- **[We’ve Spent Decades Competing with Seed Companies. Now We Want to Work with Them.](../../items/seedworld/2026/12/https_www.seedworld.com_p_128800.md)**
+  - 2026-12-02 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128800.md) · [원문](https://www.seedworld.com/us/2026/12/01/vylor-one-seed-licensing/)
+  - Seed companies have been asking for more choices in genetics and traits. Vylor One is ready to give them those choices, but we know we’ll have to earn their business.
+
+- **[Kicking into Even Higher Gear: GDM Sets Its Sights on U.S. Corn](../../items/seedworld/2026/12/https_www.seedworld.com_p_128813.md)**
+  - 2026-12-01 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128813.md) · [원문](https://www.seedworld.com/us/2026/12/01/gdm-us-corn-growth-agreliant/)
+  - With AgReliant’s corn genetics now in its portfolio, GDM — already a global heavyweight in soybean genetics — is making an aggressive push into U.S. corn.
+
+- **[How Do Partnerships Help Agricultural Innovations Reach More Farmers?](../../items/seedworld/2026/12/https_www.seedworld.com_p_128764.md)**
+  - 2026-12-01 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128764.md) · [원문](https://www.seedworld.com/europe/2026/12/01/agricultural-research-partnerships-farmer-adoption/)
+  - A review of 273 climate-focused agricultural research reports found that partnerships were often documented, but few reports explored how those relationships helped innovations spread.
+
+- **[Curious About SeCan’s 2027 Genetics? Register For Our Next Webinar!](../../items/seedworld/2026/12/https_www.seedworld.com_p_128809.md)**
+  - 2026-12-01 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128809.md) · [원문](https://www.seedworld.com/canada/2026/11/30/curious-about-secans-2027-genetics-register-for-our-next-webinar/)
+  - SeCan’s Western Canadian team works with an impressive range of varieties each season — and several of their newest options are already generating excitement The post Curious About SeCan’s 2027 Genet…
+
+- **[How Food Trends Could Shape the Future of Plant Breeding](../../items/seedworld/2026/12/https_www.seedworld.com_p_128804.md)**
+  - 2026-12-01 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128804.md) · [원문](https://www.seedworld.com/us/2026/11/30/food-trends-plant-breeding/)
+  - From protein-enriched foods to changing consumer appetites, emerging food trends could influence which crop traits become commercially valuable. Protein-fortified doughnuts might sound like an unlike…
+
+
 ## 2026-11
+
+- **[What Could Closer Ties Between Chile and Europe Mean for the Seed Industry?](../../items/seedworld/2026/11/https_www.seedworld.com_p_128795.md)**
+  - 2026-11-30 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128795.md) · [원문](https://www.seedworld.com/europe/2026/11/30/chiles-seed-industry-european-partnerships/)
+  - At the Euroseeds 2026 Congress in Valencia, ANPROS Executive Director Mario Schindler discusses how Chile’s seed industry has diversified and where it sees opportunities to work with European partner…
+
+- **[UK Pesticide Goals May Hinge on Better Support for Wheat Growers](../../items/seedworld/2026/11/https_www.seedworld.com_p_128759.md)**
+  - 2026-11-30 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128759.md) · [원문](https://www.seedworld.com/europe/2026/11/30/integrated-pest-management-uk-wheat-growers/)
+  - A study modelling Septoria control in winter wheat suggests that training and advice could do more than subsidies alone to help growers adopt integrated pest management.
 
 - **[What Does It Take to Breed a Commercial Variety?](../../items/seedworld/2026/11/https_www.seedworld.com_p_128778.md)**
   - 2026-11-27 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128778.md) · [원문](https://www.seedworld.com/europe/2026/11/27/plant-breeding-commercial-varieties/)
-  - At the Euroseeds 2026 Congress in Valencia, two voices from the UC Davis European Plant Breeding Academy discuss how breeders turn scientific knowledge into decisions and what skills they need to lea…
+  - At the Euroseeds 2026 Congress in Valencia, Judith Reese and Jovan Djordjevic from the UC Davis European Plant Breeding Academy discuss the technical, communication and leadership skills breeders nee…
 
 - **[Wild Barley Genomes Reveal New Leads for Breeders](../../items/seedworld/2026/11/https_www.seedworld.com_p_128756.md)**
   - 2026-11-27 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128756.md) · [원문](https://www.seedworld.com/europe/2026/11/27/wild-barley-genomes-plant-breeding/)
-  - A comparison of 25 barley species sheds light on how wild relatives control flowering and gives breeders a wider pool of genetic variants to investigate. An international team led by the IPK Leibniz…
+  - Wild barley genomes are providing new insights into genetic diversity and the regulation of important crop traits. An international study led by the IPK Leibniz Institute compared 25 barley species,…
 
 - **[The Quiet Greatness of Ron DePauw and 50 Years of SeCan](../../items/seedworld/2026/11/https_www.seedworld.com_p_128773.md)**
   - 2026-11-27 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128773.md) · [원문](https://www.seedworld.com/canada/2026/11/26/mike-downie-ron-depauw-secan-50th-anniversary/)
@@ -270,15 +329,3 @@ source: "seedworld"
 - **[Why Some Microbes Win in a Field They’ve Never Seen](../../items/seedworld/2026/11/https_www.seedworld.com_p_128413.md)**
   - 2026-11-03 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128413.md) · [원문](https://www.seedworld.com/us/2026/11/02/microbial-activator-technology-jord/)
   - Jord uses microbial activator technology to identify soil microbes capable of establishing and performing within existing microbial communities. Through its SignalSelect platform, the company screens…
-
-- **[Euroseeds 2026: Key Highlights from Valencia Congress](../../items/seedworld/2026/11/https_www.seedworld.com_p_128401.md)**
-  - 2026-11-02 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128401.md) · [원문](https://www.seedworld.com/europe/2026/11/02/euroseeds-2026-highlights-valencia/)
-  - Euroseeds 2026 brought the international seed community to Valencia, Spain, for discussions on NGTs, PRM reform, plant variety rights and innovation. Watch the video recap highlighting key conversati…
-
-- **[Maritime Seed Growers Make Their Numbers Count](../../items/seedworld/2026/11/https_www.seedworld.com_p_128403.md)**
-  - 2026-11-02 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128403.md) · [원문](https://www.seedworld.com/canada/2026/11/02/certified-seed-decline-maritimes/)
-  - Declining certified seed use is putting pressure on local production, but seed growers in the East still see an opportunity to rebuild awareness of its value The post Maritime Seed Growers Make Their…
-
-- **[Preparing European Agriculture For a Climate it Can’t Predict](../../items/seedworld/2026/11/https_www.seedworld.com_p_127974.md)**
-  - 2026-11-02 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_127974.md) · [원문](https://www.seedworld.com/europe/2026/11/02/climate-resilience-regional-seed-trials/)
-  - Staphyt says European agriculture needs stronger climate resilience as heat, drought and weather volatility reshape crop performance. Its European seed trial network helps breeders and seed companies…

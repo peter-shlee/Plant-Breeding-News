@@ -9,7 +9,7 @@ summary: "The 2026 Japan PVP reform introduces stronger export controls, earlier
 attachments: []
 tags:
   - "IP-policy"
-fetched_at: "2026-11-30T11:53:06+09:00"
+fetched_at: "2026-12-03T01:59:14+09:00"
 ---
 # Japan’s 2026 PVP Law Strengthens Export Controls and Plant Breeders’ Rights
 
