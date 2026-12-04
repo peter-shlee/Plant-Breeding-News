@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/us/2026/11/09/seed-world-ambassadors-us-industry
 summary: "Seed World is launching its Seed World Ambassadors program, bringing together three founding industry professionals to strengthen connections across the U.S. seed sector."
 attachments: []
 tags: []
-fetched_at: "2026-12-03T01:59:14+09:00"
+fetched_at: "2026-12-04T19:46:37+09:00"
 ---
 # You’re INVITED: Seed World’s Founding Ambassador Program
 

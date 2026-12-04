@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/europe/2026/11/16/are-natural-pesticides-really-
 summary: "Are natural pesticides necessarily safer than synthetic ones? Dr."
 attachments: []
 tags: []
-fetched_at: "2026-12-03T01:59:14+09:00"
+fetched_at: "2026-12-04T19:46:37+09:00"
 ---
 # Are Natural Pesticides Really Safer?
 

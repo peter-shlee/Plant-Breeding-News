@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/canada/2026/11/30/curious-about-secans-2027-gene
 summary: "SeCan’s Western Canadian team works with an impressive range of varieties each season — and several of their newest options are already generating excitement The post Curious About SeCan’s 2027 Genetics?"
 attachments: []
 tags: []
-fetched_at: "2026-12-03T01:59:08+09:00"
+fetched_at: "2026-12-04T19:46:37+09:00"
 ---
 # Curious About SeCan’s 2027 Genetics? Register For Our Next Webinar!
 

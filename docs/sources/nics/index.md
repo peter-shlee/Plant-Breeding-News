@@ -11,6 +11,18 @@ source: "nics"
 
 ## 2026-12
 
+- **[농촌진흥청, 한식진흥원과 손잡고, 케이(K)-푸드 세계화 뒷받침](../../items/nics/2026/12/944828.md)**
+  - 2026-12-04 · [읽기](../../items/nics/2026/12/944828.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944828)
+
+- **[국산 밀 국수, 수입 밀과 ‘맛’ 대등… 제과용 신품종 ‘고아’도 호평](../../items/nics/2026/12/944722.md)**
+  - 2026-12-03 · [읽기](../../items/nics/2026/12/944722.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944722)
+
+- **[국가무형유산 ‘사찰음식’, ‘치유의 밥상’으로 이어진다](../../items/nics/2026/12/944721.md)**
+  - 2026-12-03 · [읽기](../../items/nics/2026/12/944721.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944721)
+
+- **[‘기후 위기 대응 식량안보 강화 방안’, 국회토론회에서 머리 맞대](../../items/nics/2026/12/944720.md)**
+  - 2026-12-03 · [읽기](../../items/nics/2026/12/944720.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944720)
+
 - **[농촌진흥청, 맥류 파종 지연 현장 긴급 점검…“늦파종 기술지원으로 안정 생산에 총...](../../items/nics/2026/12/944713.md)**
   - 2026-12-01 · [읽기](../../items/nics/2026/12/944713.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944713)
 
@@ -25,18 +37,3 @@ source: "nics"
 
 - **[국산 겨울 시금치, “살짝 데쳐도 항산화 성분 그대로!”](../../items/nics/2026/12/944708.md)**
   - 2026-12-01 · [읽기](../../items/nics/2026/12/944708.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944708)
-
-
-## 2026-11
-
-- **[여주 지역 맞춤 벼(‘수원693’) 밥맛 평가회 열어](../../items/nics/2026/11/944680.md)**
-  - 2026-11-26 · [읽기](../../items/nics/2026/11/944680.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944680)
-
-- **[‘제13회 고구마의 날’ 기념행사 경기도 여주서 열려](../../items/nics/2026/11/944674.md)**
-  - 2026-11-23 · [읽기](../../items/nics/2026/11/944674.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944674)
-
-- **[농촌진흥청, 재배 쉽고 수발아 강한 ‘바로미4’ 개발… 가루쌀 안정 생산 기반 ...](../../items/nics/2026/11/944673.md)**
-  - 2026-11-23 · [읽기](../../items/nics/2026/11/944673.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944673)
-
-- **[농촌진흥청, 쌀 가공식품 산업 활성화 민관 협의회 개최](../../items/nics/2026/11/944672.md)**
-  - 2026-11-23 · [읽기](../../items/nics/2026/11/944672.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944672)

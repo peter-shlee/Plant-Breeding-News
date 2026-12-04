@@ -5,15 +5,14 @@ org: "Seed World"
 site_id: "https://www.seedworld.com/?p=128795"
 published_at: "2026-11-30T22:04:58+09:00"
 url: "https://www.seedworld.com/europe/2026/11/30/chiles-seed-industry-european-partnerships/"
-summary: "At the Euroseeds 2026 Congress in Valencia, ANPROS Executive Director Mario Schindler discusses how Chile’s seed industry has diversified and where it sees opportunities to work with European partners."
+summary: "ANPROS Executive Director Mario Schindler discusses how Chile’s seed industry has diversified and how closer collaboration with European partners could create opportunities in seed production, plant breeding, market access and regulatory"
 attachments: []
-tags:
-  - "genomics"
-fetched_at: "2026-12-03T01:59:13+09:00"
+tags: []
+fetched_at: "2026-12-04T19:46:37+09:00"
 ---
 # What Could Closer Ties Between Chile and Europe Mean for the Seed Industry?
 
-At the Euroseeds 2026 Congress in Valencia, ANPROS Executive Director Mario Schindler discusses how Chile’s seed industry has diversified and where it sees opportunities to work with European partners. Chile exports seed of more than 100 species to more than 60 countries. Its growing role as a Southern Hemisphere hub for seed research and production gives European breeders and seed companies opportunities to advance breeding programmes and produce seed during Europe’s off-season. Speaking with Seed World, Schindler explains what European companies may be overlooking about Chile’s seed sector and what ANPROS, Chile’s seed association, could bring to Euroseeds as a member. The conversation explores where closer ties could help both regions tackle shared challenges, from breeding crops that can withstand a changing climate to navigating market access, new genomic techniques and evolving seed regulations. Watch the video above.
+ANPROS Executive Director Mario Schindler discusses how Chile’s seed industry has diversified and how closer collaboration with European partners could create opportunities in seed production, plant breeding, market access and regulatory alignment. The post What Could Closer Ties Between Chile and Europe Mean for the Seed Industry? appeared first on Seed World .
 
 ## Original
 

@@ -9,7 +9,7 @@ summary: "Does modern plant breeding threaten flavour and crop diversity? From c
 attachments: []
 tags:
   - "벼"
-fetched_at: "2026-12-03T01:59:14+09:00"
+fetched_at: "2026-12-04T19:46:37+09:00"
 ---
 # Does Modern Plant Breeding Reduce Flavour and Diversity?
 

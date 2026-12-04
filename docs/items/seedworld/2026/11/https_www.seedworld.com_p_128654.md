@@ -9,7 +9,7 @@ summary: "SeedNet seed varieties combine proven performance with local expertise
 attachments: []
 tags:
   - "밀"
-fetched_at: "2026-12-03T01:59:14+09:00"
+fetched_at: "2026-12-04T19:46:37+09:00"
 ---
 # Local Expertise, Growing Alongside You
 

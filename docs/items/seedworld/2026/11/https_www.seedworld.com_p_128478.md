@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/us/2026/11/05/seed-quality-testing-germination-r
 summary: "Seed quality testing provides valuable insights beyond standard germination percentages. Iowa State University's Seed Science Center explains how vigor testing, seedling abnormalities, fungal observations and timely retesting can help seed"
 attachments: []
 tags: []
-fetched_at: "2026-12-03T01:59:14+09:00"
+fetched_at: "2026-12-04T19:46:37+09:00"
 ---
 # Your Seed is in Storage. Your Reputation Isn’t.
 

@@ -9,7 +9,7 @@ summary: "Wheat geneticist Jorge Dubcovsky has received the 2026 World Agricultu
 attachments: []
 tags:
   - "밀"
-fetched_at: "2026-12-03T01:59:14+09:00"
+fetched_at: "2026-12-04T19:46:37+09:00"
 ---
 # Don’t Break What Works, Says World Agriculture Prize Winner
 

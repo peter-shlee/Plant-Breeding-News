@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/europe/2026/11/27/plant-breeding-commercial-vari
 summary: "At the Euroseeds 2026 Congress in Valencia, Judith Reese and Jovan Djordjevic from the UC Davis European Plant Breeding Academy discuss the technical, communication and leadership skills breeders need to develop commercial varieties."
 attachments: []
 tags: []
-fetched_at: "2026-12-03T01:59:14+09:00"
+fetched_at: "2026-12-04T19:46:37+09:00"
 ---
 # What Does It Take to Breed a Commercial Variety?
 

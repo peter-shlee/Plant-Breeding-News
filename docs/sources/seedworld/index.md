@@ -11,45 +11,73 @@ source: "seedworld"
 
 ## 2026-12
 
+- **[How Agtech Could Accelerate Plant Breeding and Crop Innovation](../../items/seedworld/2026/12/https_www.seedworld.com_p_128897.md)**
+  - 2026-12-04 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128897.md) · [원문](https://www.seedworld.com/canada/2026/12/03/on-farm-agtech-testing-canadian-farmers/)
+  - Drone imaging, multispectral sensors and machine learning are opening new possibilities for crop research. EMILI is testing how these technologies can improve breeding decisions and farm productivity.
+
+- **[Should Canada Change Its Merit-Based Variety Registration System?](../../items/seedworld/2026/12/https_www.seedworld.com_p_128892.md)**
+  - 2026-12-04 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128892.md) · [원문](https://www.seedworld.com/canada/2026/12/03/canada-variety-registration-merit-testing/)
+  - Seeds Canada asked a plant breeder, seed grower and farmer how removing merit requirements for peas, lentils, faba beans, rye, triticale and flax could affect innovation, investment and variety choic…
+
+- **[The Conversations We’re Missing](../../items/seedworld/2026/12/https_www.seedworld.com_p_128880.md)**
+  - 2026-12-04 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128880.md) · [원문](https://www.seedworld.com/us/2026/12/03/seed-world-ambassador-program/)
+  - I’ve spent a lot of time at industry meetings and conferences lately, and one thing keeps striking me: many of the most valuable conversations happen outside the meeting room, often over a coffee or…
+
+- **[AI is Making it Easier to Apply for Agricultural Jobs, Not Necessarily Easier to Fill Them](../../items/seedworld/2026/12/https_www.seedworld.com_p_128877.md)**
+  - 2026-12-04 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128877.md) · [원문](https://www.seedworld.com/europe/2026/12/03/ai-agricultural-recruitment/)
+  - Artificial intelligence promised to revolutionise recruitment. But as employers and candidates embrace the same technology, are the supposed efficiencies beginning to unravel?
+
+- **[Seed Testing That Works Beyond the Lab](../../items/seedworld/2026/12/https_www.seedworld.com_p_128828.md)**
+  - 2026-12-04 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128828.md) · [원문](https://www.seedworld.com/us/2026/12/03/seed-testing-beyond-lab/)
+  - Combining technical expertise, customized tools and practical insights helps customers make better seed quality decisions. Seed companies need more than accurate results.
+
+- **[Seed Sector 2045: How AI Will Change Plant Breeding](../../items/seedworld/2026/12/https_www.seedworld.com_p_128867.md)**
+  - 2026-12-04 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128867.md) · [원문](https://www.seedworld.com/europe/2026/12/03/ai-in-plant-breeding-2045/)
+  - Artificial intelligence is moving into plant breeding through genomic prediction, digital phenotyping, cross selection and environmental modelling. What could that mean for breeders by 2045?
+
+- **[World Class Doesn’t Happen By Chance | On The Brink: Season 3, Episode 13](../../items/seedworld/2026/12/https_www.seedworld.com_p_128857.md)**
+  - 2026-12-03 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128857.md) · [원문](https://www.seedworld.com/canada/on-the-brink/2026/12/03/brent-derkatch-canadian-plant-breeding-on-the-brink-season-3-episode-13/)
+  - Canterra Seeds CEO Brent Derkatch sees a lesson in the 2010 Winter Olympics for a sector that needs to keep talented breeders working and new varieties coming. The wheat varieties farmers will choose…
+
 - **[EU–UK Precision Breeding Rules: What’s at Stake for Plant Breeders?](../../items/seedworld/2026/12/https_www.seedworld.com_p_128851.md)**
   - 2026-12-02 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128851.md) · [원문](https://www.seedworld.com/europe/2026/12/02/eu-uk-precision-breeding-rules/)
-  - British Society of Plant Breeders CEO Helen Fasham discusses how closer alignment could ease cross-border trade while preserving flexibility for research and field trials.
+  - British Society of Plant Breeders CEO Helen Fasham discusses how closer alignment of EU and UK precision breeding rules could reduce post-Brexit trade barriers while preserving flexibility for plant…
 
 - **[Gene-Edited Barley First to Receive UK Precision-Bred Crop Marketing Notice](../../items/seedworld/2026/12/https_www.seedworld.com_p_128767.md)**
   - 2026-12-02 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128767.md) · [원문](https://www.seedworld.com/europe/2026/12/02/gene-edited-barley-uk-marketing-notice/)
-  - Rothamsted Research developed the high-lipid barley to give cattle and sheep more energy from their feed. The crop is now being evaluated on farms.
+  - Gene-edited barley developed by Rothamsted Research has become the first crop to receive a Precision Bred Organism marketing notice under the UK's new regulatory framework.
 
 - **[Seed Has Its Own Timetable](../../items/seedworld/2026/12/https_www.seedworld.com_p_128848.md)**
   - 2026-12-02 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128848.md) · [원문](https://www.seedworld.com/canada/2026/12/01/seed-dormancy-germination-testing/)
-  - When a germination test starts at 20 or 30 per cent, I’m interested in the seeds that haven’t grown. Whoever owns the lot is understandably interested in whether they’ve just lost a seed crop.
+  - Low germination results don’t necessarily mean a seed lot has lost its potential. Understanding seed dormancy, applying appropriate laboratory treatments and interpreting viability and vigour results…
 
 - **[Beyond The Seed: Coatings Give Plants A Stronger Start](../../items/seedworld/2026/12/https_www.seedworld.com_p_128844.md)**
   - 2026-12-02 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128844.md) · [원문](https://www.seedworld.com/us/2026/12/01/seed-coatings-emergence-moisture-control/)
-  - Seed companies need coatings that perform under real-world planting conditions, offering clear value without compromising seed quality or complicating relationships with their customers.
+  - Innovative seed coatings can help address moisture challenges and improve seed performance. Research on the Tek Coating System and AquaTEKsc demonstrates the potential for improved moisture retention…
 
 - **[From Greenhouses to Algorithms: What AI Can and Can’t Do For Plant Breeding](../../items/seedworld/2026/12/https_www.seedworld.com_p_128840.md)**
   - 2026-12-02 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128840.md) · [원문](https://www.seedworld.com/europe/2026/12/01/ai-in-plant-breeding/)
-  - As a plant breeder, I’ve selected plants for companies of all sizes, spanning several countries and multiple crops. I’m based in Almería, Spain, one of Europe’s most intensive horticultural regions.
+  - AI in plant breeding is transforming how breeders collect, connect and interpret data. By combining predictive models, digital phenotyping and integrated breeding platforms with biological expertise…
 
 - **[Rethinking Biologicals from the Inside Out](../../items/seedworld/2026/12/https_www.seedworld.com_p_128821.md)**
   - 2026-12-02 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128821.md) · [원문](https://www.seedworld.com/us/2026/12/01/endophytes-biological-crop-protection/)
-  - Why microorganisms living inside the plant could change how we protect crops, deliver value from seed and develop the next generation of biologicals that bring season long crop impact.
+  - Endophytes offer a promising approach to biological crop protection through seed-applied microorganisms that establish inside plants. ENAI explores how advances in microbial formulation, artificial i…
 
 - **[The Hidden Cost of Bad Seed Data](../../items/seedworld/2026/12/https_www.seedworld.com_p_128837.md)**
   - 2026-12-02 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128837.md) · [원문](https://www.seedworld.com/us/2026/12/01/seed-test-results-data-management/)
-  - In laboratory customer service, we regularly receive handwritten submission forms, electronic submissions accompanied by printed copies with handwritten changes, and seed bags labeled with lot number…
+  - Managing seed test results doesn't have to involve repetitive data entry and unnecessary paperwork. Electronic submissions, consistent seed lot identification and direct data exchange between laborat…
 
 - **[We’ve Spent Decades Competing with Seed Companies. Now We Want to Work with Them.](../../items/seedworld/2026/12/https_www.seedworld.com_p_128800.md)**
   - 2026-12-02 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128800.md) · [원문](https://www.seedworld.com/us/2026/12/01/vylor-one-seed-licensing/)
-  - Seed companies have been asking for more choices in genetics and traits. Vylor One is ready to give them those choices, but we know we’ll have to earn their business.
+  - Vylor One is expanding seed licensing opportunities through a broader portfolio of corn and soybean genetics and technologies. Mike Dillon, Global Licensing Leader, explains how the business plans to…
 
 - **[Kicking into Even Higher Gear: GDM Sets Its Sights on U.S. Corn](../../items/seedworld/2026/12/https_www.seedworld.com_p_128813.md)**
   - 2026-12-01 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128813.md) · [원문](https://www.seedworld.com/us/2026/12/01/gdm-us-corn-growth-agreliant/)
-  - With AgReliant’s corn genetics now in its portfolio, GDM — already a global heavyweight in soybean genetics — is making an aggressive push into U.S. corn.
+  - GDM aims to become the third-largest seed company in the United States within the next decade. Following its acquisition of AgReliant, the global soybean genetics powerhouse is pursuing U.S.
 
 - **[How Do Partnerships Help Agricultural Innovations Reach More Farmers?](../../items/seedworld/2026/12/https_www.seedworld.com_p_128764.md)**
   - 2026-12-01 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128764.md) · [원문](https://www.seedworld.com/europe/2026/12/01/agricultural-research-partnerships-farmer-adoption/)
-  - A review of 273 climate-focused agricultural research reports found that partnerships were often documented, but few reports explored how those relationships helped innovations spread.
+  - Agricultural research partnerships can help new crop varieties and technologies reach farmers, but their contributions are often poorly documented. A review of 261 CGIAR projects found that research…
 
 - **[Curious About SeCan’s 2027 Genetics? Register For Our Next Webinar!](../../items/seedworld/2026/12/https_www.seedworld.com_p_128809.md)**
   - 2026-12-01 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128809.md) · [원문](https://www.seedworld.com/canada/2026/11/30/curious-about-secans-2027-genetics-register-for-our-next-webinar/)
@@ -57,18 +85,18 @@ source: "seedworld"
 
 - **[How Food Trends Could Shape the Future of Plant Breeding](../../items/seedworld/2026/12/https_www.seedworld.com_p_128804.md)**
   - 2026-12-01 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128804.md) · [원문](https://www.seedworld.com/us/2026/11/30/food-trends-plant-breeding/)
-  - From protein-enriched foods to changing consumer appetites, emerging food trends could influence which crop traits become commercially valuable. Protein-fortified doughnuts might sound like an unlike…
+  - From protein-enriched foods to evolving nutritional preferences, changing consumer appetites could reshape plant breeding priorities. Food economist Dr.
 
 
 ## 2026-11
 
 - **[What Could Closer Ties Between Chile and Europe Mean for the Seed Industry?](../../items/seedworld/2026/11/https_www.seedworld.com_p_128795.md)**
   - 2026-11-30 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128795.md) · [원문](https://www.seedworld.com/europe/2026/11/30/chiles-seed-industry-european-partnerships/)
-  - At the Euroseeds 2026 Congress in Valencia, ANPROS Executive Director Mario Schindler discusses how Chile’s seed industry has diversified and where it sees opportunities to work with European partner…
+  - ANPROS Executive Director Mario Schindler discusses how Chile’s seed industry has diversified and how closer collaboration with European partners could create opportunities in seed production, plant…
 
 - **[UK Pesticide Goals May Hinge on Better Support for Wheat Growers](../../items/seedworld/2026/11/https_www.seedworld.com_p_128759.md)**
   - 2026-11-30 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128759.md) · [원문](https://www.seedworld.com/europe/2026/11/30/integrated-pest-management-uk-wheat-growers/)
-  - A study modelling Septoria control in winter wheat suggests that training and advice could do more than subsidies alone to help growers adopt integrated pest management.
+  - Integrated pest management could help UK wheat growers reduce pesticide use, but new modelling research suggests adoption may remain limited without better training and advisory support.
 
 - **[What Does It Take to Breed a Commercial Variety?](../../items/seedworld/2026/11/https_www.seedworld.com_p_128778.md)**
   - 2026-11-27 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128778.md) · [원문](https://www.seedworld.com/europe/2026/11/27/plant-breeding-commercial-varieties/)
@@ -305,27 +333,3 @@ source: "seedworld"
 - **[The Toughest Cleaning Job Taught Me What Our Equipment Could Really Do](../../items/seedworld/2026/11/https_www.seedworld.com_p_128448.md)**
   - 2026-11-05 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128448.md) · [원문](https://www.seedworld.com/canada/2026/11/04/cimbria-einkorn-seed-cleaning-nexeed/)
   - Sometimes you don’t really appreciate how versatile your seed cleaning equipment is until somebody brings you a problem that forces you to think differently. That’s what happened when Greg Coulter [……
-
-- **[The $1.7 Billion Network Behind Canada’s Seed Retail Future](../../items/seedworld/2026/11/https_www.seedworld.com_p_128436.md)**
-  - 2026-11-04 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128436.md) · [원문](https://www.seedworld.com/canada/2026/11/03/future-canadian-seed-retail-secan-50/)
-  - SeCan's nearly 600 member companies represent an estimated $1.7 billion in infrastructure investment. Industry leaders explain why that network could become increasingly important The post The $1.7 B…
-
-- **[Who’s Your Flower & Vegetable Seed Difference Maker? Nominations Are Closing Soon](../../items/seedworld/2026/11/https_www.seedworld.com_p_128433.md)**
-  - 2026-11-04 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128433.md) · [원문](https://www.seedworld.com/us/2026/11/03/2027-veg-flower-difference-makers/)
-  - Seed World's 2027 Veg & Flower Difference Makers program recognizes professionals making an impact across the flower and vegetable seed industry. From breeding breakthroughs to commercial leadership,…
-
-- **[We Bought a Seed Plant. The Support Came With It.](../../items/seedworld/2026/11/https_www.seedworld.com_p_128425.md)**
-  - 2026-11-04 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128425.md) · [원문](https://www.seedworld.com/canada/2026/11/03/nexeed-seed-cleaning-equipment-support/)
-  - When we bought a neighbouring farm a few years ago in Lajord, Sask., the seed cleaning plant came with it. I knew we could use it, but I didn’t really […] The post We Bought a Seed Plant.
-
-- **[Breeding Against the Clock](../../items/seedworld/2026/11/https_www.seedworld.com_p_128416.md)**
-  - 2026-11-03 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128416.md) · [원문](https://www.seedworld.com/europe/2026/11/03/genome-editing-breeders-climate-challenges/)
-  - Genome editing is expanding the plant breeder's toolbox as European farmers face increasing climate, disease and pest pressures. With a new EU regulatory framework in place, Limagrain sees opportunit…
-
-- **[Breeding for a Climate That Won’t Hold Still: What Every Seed Professional Needs to Understand](../../items/seedworld/2026/11/https_www.seedworld.com_p_128420.md)**
-  - 2026-11-03 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128420.md) · [원문](https://www.seedworld.com/europe/2026/11/02/climate-resilient-varieties-trial-data/)
-  - Climate-resilient varieties are only as reliable as the environments in which they're tested. As Europe's climate changes faster than traditional breeding cycles can respond, plant breeders must reth…
-
-- **[Why Some Microbes Win in a Field They’ve Never Seen](../../items/seedworld/2026/11/https_www.seedworld.com_p_128413.md)**
-  - 2026-11-03 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128413.md) · [원문](https://www.seedworld.com/us/2026/11/02/microbial-activator-technology-jord/)
-  - Jord uses microbial activator technology to identify soil microbes capable of establishing and performing within existing microbial communities. Through its SignalSelect platform, the company screens…

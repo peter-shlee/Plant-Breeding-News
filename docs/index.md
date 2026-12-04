@@ -8,8 +8,8 @@ title: "식물 육종 뉴스"
 
 > 이 페이지와 하위 문서는 스크립트로 자동 생성됩니다. 수동 편집하지 마세요.
 
-- 마지막 업데이트: **2026-12-03 01:59 (KST)**  
-- 커버리지(최근 섹션): **2026-11-26 ~ 2026-12-03** (최근 7일)
+- 마지막 업데이트: **2026-12-04 19:46 (KST)**  
+- 커버리지(최근 섹션): **2026-11-27 ~ 2026-12-04** (최근 7일)
 
 ## 목차
 
@@ -21,24 +21,24 @@ title: "식물 육종 뉴스"
 
 <a id="briefing"></a>
 <!-- AUTO_BRIEFING_START -->
-## 30초 주간 브리핑 (2026-11-23~2026-11-30)
+## 30초 주간 브리핑 (2026-11-27~2026-12-04)
 
-> 일본 품종보호법 개정 및 EU-UK 종자 교역 협정 등 글로벌 규제 변화와 함께 최신 육종 기술 연구가 활발히 진행되고 있습니다.
+> 정밀 육종 규제 완화와 AI 기술 도입이 식물 육종의 새로운 표준으로 자리 잡고 있습니다.
 
 ### 1) 정책/규제
 
-- 일본이 12월 1일부터 품종보호법을 개정하여 수출 통제와 육종가 권리를 강화합니다. ([원문](https://www.seedworld.com/europe/2026/11/25/japan-pvp-reform-plant-breeders-rights/))
-- EU와 영국이 종자 교역 장벽을 낮추고 품종 등록 절차를 간소화하는 SPS 협정을 체결했습니다. ([원문](https://www.seedworld.com/europe/2026/11/24/eu-uk-sps-agreement-seed-trade/))
+- EU와 영국의 정밀 육종 규제 정렬을 통해 브렉시트 이후 무역 장벽을 낮추고 연구 개발의 유연성을 확보하려는 논의가 진행 중입니다. ([원문](https://www.seedworld.com/europe/2026/12/02/eu-uk-precision-breeding-rules/))
+- 영국에서 유전자 교정 보리가 정밀 육종 작물 마케팅 승인을 받은 첫 사례가 되며 새로운 규제 프레임워크의 실효성을 입증했습니다. ([원문](https://www.seedworld.com/europe/2026/12/02/gene-edited-barley-uk-marketing-notice/))
 
 ### 2) 연구/기술
 
-- 25종의 야생 보리 유전체 분석을 통해 작물 육종가를 위한 새로운 유전적 변이 자원을 확보했습니다. ([원문](https://www.seedworld.com/europe/2026/11/27/wild-barley-genomes-plant-breeding/))
-- 토양의 석회 처리가 작물 뿌리의 열 스트레스 회복력을 높여 기후 변화 대응에 효과적임을 확인했습니다. ([원문](https://www.seedworld.com/europe/2026/11/26/soil-liming-crop-roots-heat-stress/))
+- AI를 활용한 유전체 예측과 디지털 표현형 분석 등 기술 발전이 2045년 식물 육종의 효율성을 획기적으로 높일 것으로 전망됩니다. ([원문](https://www.seedworld.com/europe/2026/12/03/ai-in-plant-breeding-2045/))
+- 농촌진흥청이 삼광벼의 유전자가위를 이용해 가뭄 저항성 유전자를 발굴하며 기후 위기 대응을 위한 품종 개발 기반을 마련했습니다. ([원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=2&dataNo=100000814426&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=))
 
 ### 3) 유통/시장/현장
 
-- Breeders Trust가 신고되지 않은 보호 품종 감자 종자를 재배한 농가를 상대로 소송을 제기했습니다. ([원문](https://www.seedworld.com/europe/2026/11/24/breeders-trust-undeclared-farm-saved-seed-potatoes/))
-- 농촌진흥청이 청년농업인을 위해 인공지능 기반의 양액 공급 자동화 시스템을 국내 최초로 구현했습니다. ([원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814310&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=))
+- 국산 밀 신품종 ‘고아’가 제과용으로 호평받는 등 국산 밀의 품질 경쟁력이 확인되어 소비 촉진을 위한 현장 평가가 활발합니다. ([원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814430&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=))
+- 농촌진흥청이 개발한 황해쑥 품종 ‘평안애’가 위 건강기능식품 원료로 제품화되며 우리 품종의 산업화 성과를 거두었습니다. ([원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814427&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=))
 
 <!-- AUTO_BRIEFING_END -->
 
@@ -47,53 +47,50 @@ title: "식물 육종 뉴스"
 
 최근 7일 중에서 ‘육종/품종/종자’ 관련 키워드 신호가 강한 소식을 우선 정리했습니다.
 
-- **[From Greenhouses to Algorithms: What AI Can and Can’t Do For Plant Breeding](items/seedworld/2026/12/https_www.seedworld.com_p_128840.md)**
-  - 2026-12-02 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128840.md) · [원문](https://www.seedworld.com/europe/2026/12/01/ai-in-plant-breeding/)
-  - As a plant breeder, I’ve selected plants for companies of all sizes, spanning several countries and multiple crops. I’m based in Almería, Spain, one of Europe’s most intensive horticultural regions.
+- **[Seed Sector 2045: How AI Will Change Plant Breeding](items/seedworld/2026/12/https_www.seedworld.com_p_128867.md)**
+  - 2026-12-04 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128867.md) · [원문](https://www.seedworld.com/europe/2026/12/03/ai-in-plant-breeding-2045/)
+  - Artificial intelligence is moving into plant breeding through genomic prediction, digital phenotyping, cross selection and environmental modelling. What could that mean for breeders by 2045?
 
-- **[Kicking into Even Higher Gear: GDM Sets Its Sights on U.S. Corn](items/seedworld/2026/12/https_www.seedworld.com_p_128813.md)**
-  - 2026-12-01 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128813.md) · [원문](https://www.seedworld.com/us/2026/12/01/gdm-us-corn-growth-agreliant/)
-  - With AgReliant’s corn genetics now in its portfolio, GDM — already a global heavyweight in soybean genetics — is making an aggressive push into U.S. corn.
+- **[“가뭄에 강하고 물 사용 적은 벼” 개발에 활용 가능 유전자 발굴](items/rda/2026/12/100000814426.md)**
+  - 2026-12-03 · `rda` · [읽기](items/rda/2026/12/100000814426.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=2&dataNo=100000814426&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 농촌진흥청(청장 이승돈)은 국내 벼 품종인 삼광벼에서 가뭄 저항성 관련 유전자를 탐색하고, 이를 바탕으로 가뭄 저항성 관련 주요 유전자를 발굴했다. 최근 기후변화로 가뭄과 폭염 등 이상기상이 잦아지면서 안정적인 농작물 생산이 중요 과제로 떠오르고 있다.
 
-- **[접목선인장 수출 경쟁력 높일 유망 계통 한자리에](items/nihhs/2026/11/100000814377.md)**
-  - 2026-11-30 · `nihhs` · [읽기](items/nihhs/2026/11/100000814377.md) · [원문](https://www.nihhs.go.kr/usr/nihhs/news_Press_view.do?dataNo=100000814377&mc=MN0000000136)
-  - 홈 기관소개 정보공개 기술활용 연구성과 치유·도시농업 민원/행정 기관소개 길라잡이 과학원소식 과학원소개 과학원소식 우장춘박사 직원검색 견학/체험 활동 신청 보도자료 공지사항 보도자료 카드뉴스 행사앨범 홍보동영상 일반자료실 보도자료 제목, 부서, 조회수, 첨부파일, 내용 안내로 구성된 보도자료 글보기 제목 접목선인장 수출 경쟁력 높일 유망 계통 한자리에 부…
+- **[국산 밀 국수, 수입 밀과 ‘맛’ 대등… 제과용 신품종 ‘고아’도 호평](items/rda/2026/12/100000814430.md)**
+  - 2026-12-03 · `rda` · [읽기](items/rda/2026/12/100000814430.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814430&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 농촌진흥청(청장 이승돈) 국립식량과학원은 12월 2일 전북특별자치도 완주군 본원에서 ‘우리밀 소비 촉진을 위한 현장 평가회’를 열고 국산 밀 소비 확대 방안을 논의했다. 이날 평가회에는 대한제과협회, 한국제과기능장협회, 국산 밀 산업밸리(김제·구례·구미·함양), CJ제일제당, 국수 제조업체, 소비자, 언론사 등 20여 명 참석했다.
 
-- **[Gene-Edited Barley First to Receive UK Precision-Bred Crop Marketing Notice](items/seedworld/2026/12/https_www.seedworld.com_p_128767.md)**
-  - 2026-12-02 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128767.md) · [원문](https://www.seedworld.com/europe/2026/12/02/gene-edited-barley-uk-marketing-notice/)
-  - Rothamsted Research developed the high-lipid barley to give cattle and sheep more energy from their feed. The crop is now being evaluated on farms.
-
-- **[접목선인장 수출 경쟁력 높일 유망 계통 한자리에](items/rda/2026/11/100000814377.md)**
-  - 2026-11-30 · `rda` · [읽기](items/rda/2026/11/100000814377.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=3&dataNo=100000814377&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-  - 접목선인장은 녹색 대목 위에 색색의 비모란 선인장을 접목한 관상용 식물로, 우리나라 화훼 수출을 이끄는 대표 품목이다. 2024년 수출액은 약 279만 달러(약 38억 원)로 전체 화훼 수출액의 44%를 차지했다.
-
-- **[EU–UK Precision Breeding Rules: What’s at Stake for Plant Breeders?](items/seedworld/2026/12/https_www.seedworld.com_p_128851.md)**
-  - 2026-12-02 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128851.md) · [원문](https://www.seedworld.com/europe/2026/12/02/eu-uk-precision-breeding-rules/)
-  - British Society of Plant Breeders CEO Helen Fasham discusses how closer alignment could ease cross-border trade while preserving flexibility for research and field trials.
+- **[국산 밀 국수, 수입 밀과 ‘맛’ 대등… 제과용 신품종 ‘고아’도 호평](items/nics/2026/12/944722.md)**
+  - 2026-12-03 · `nics` · [읽기](items/nics/2026/12/944722.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944722)
 
 - **[Beyond The Seed: Coatings Give Plants A Stronger Start](items/seedworld/2026/12/https_www.seedworld.com_p_128844.md)**
   - 2026-12-02 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128844.md) · [원문](https://www.seedworld.com/us/2026/12/01/seed-coatings-emergence-moisture-control/)
-  - Seed companies need coatings that perform under real-world planting conditions, offering clear value without compromising seed quality or complicating relationships with their customers.
+  - Innovative seed coatings can help address moisture challenges and improve seed performance. Research on the Tek Coating System and AquaTEKsc demonstrates the potential for improved moisture retention…
 
-- **[How Do Partnerships Help Agricultural Innovations Reach More Farmers?](items/seedworld/2026/12/https_www.seedworld.com_p_128764.md)**
-  - 2026-12-01 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128764.md) · [원문](https://www.seedworld.com/europe/2026/12/01/agricultural-research-partnerships-farmer-adoption/)
-  - A review of 273 climate-focused agricultural research reports found that partnerships were often documented, but few reports explored how those relationships helped innovations spread.
-
-- **[What Could Closer Ties Between Chile and Europe Mean for the Seed Industry?](items/seedworld/2026/11/https_www.seedworld.com_p_128795.md)**
-  - 2026-11-30 · `seedworld` · [읽기](items/seedworld/2026/11/https_www.seedworld.com_p_128795.md) · [원문](https://www.seedworld.com/europe/2026/11/30/chiles-seed-industry-european-partnerships/)
-  - At the Euroseeds 2026 Congress in Valencia, ANPROS Executive Director Mario Schindler discusses how Chile’s seed industry has diversified and where it sees opportunities to work with European partner…
+- **[From Greenhouses to Algorithms: What AI Can and Can’t Do For Plant Breeding](items/seedworld/2026/12/https_www.seedworld.com_p_128840.md)**
+  - 2026-12-02 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128840.md) · [원문](https://www.seedworld.com/europe/2026/12/01/ai-in-plant-breeding/)
+  - AI in plant breeding is transforming how breeders collect, connect and interpret data. By combining predictive models, digital phenotyping and integrated breeding platforms with biological expertise…
 
 - **[한국 개발 ‘가뭄 저항성 콩’, 남미 시장 진출 첫걸음](items/rda/2026/11/100000814384.md)**
-  - 2026-11-30 · `rda` · [읽기](items/rda/2026/11/100000814384.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=2&dataNo=100000814384&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-  - 농촌진흥청(청장 이승돈)은 산업체와 함께 개발한 가뭄 저항성 콩이 남미 현지 검증과 안전성 평가를 마쳤다고 밝혔다. 이번 성과는 우리 농생명공학기술이 해외로 진출하는 발판이 될 것으로 기대된다.
+  - 2026-11-30 · `rda` · [읽기](items/rda/2026/11/100000814384.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=3&dataNo=100000814384&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
 
-- **[토마토갈색주름과실바이러스 확산 방지, 농업인 여러분의 적극적인 신고와 협조가 중요합니다](items/rda/2026/11/100000814395.md)**
-  - 2026-11-30 · `rda` · [읽기](items/rda/2026/11/100000814395.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814395&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-  - 농촌진흥청(청장 이승돈)은 토마토갈색주름과실바이러스(ToBRFV)의 추가 확산을 막고 국내 토마토 산업을 보호하기 위해 재배 농가와 육묘업체 등 관계자에게 적극적인 신고와 방제 협조를 당부했다. 정부는 11월 9일 공적방제 방향을 확정하고, 피해 농가에 농작물 손실보상금을 지급하기로 결정했다.
+- **[국산 황해쑥 ‘평안애’, 위 건강기능식품 원료로 산업화 결실](items/rda/2026/12/100000814427.md)**
+  - 2026-12-03 · `rda` · [읽기](items/rda/2026/12/100000814427.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814427&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 농촌진흥청(청장 이승돈)은 우리 기술로 개발한 황해쑥* 품종 ‘평안애’가 농가 계약 재배와 원료 표준화를 거쳐 위(胃) 건강 관련 건강기능식품 원료**로 제품화됐다고 밝혔다. * 남서해안 바닷가에서 자생하는 국화과 쑥 속(Artemisia L.) 식물 ** 동아제약은 임상연구 등을 통해 식품의약품안전처로부터 황해쑥추출분말의 개별인정(건강기능성식품)을 받음.
 
-- **[농촌진흥청, 토마토갈색주름과실바이러스 대응 점검 회의 개최](items/rda/2026/12/100000814416.md)**
-  - 2026-12-02 · `rda` · [읽기](items/rda/2026/12/100000814416.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814416&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-  - 농촌진흥청(청장 이승돈)은 12월 1일 본청 영농종합상황실에서 토마토갈색주름과실바이러스(ToBRFV) 확산 차단을 위한 대응 상황 점검 회의를 열었다. 이승돈 청장이 주재한 이번 회의에서는 지역별 병 발생 현황과 공적 방제 추진 상황을 점검하고, 현장의 어려움을 들었다.
+- **[접목선인장 수출 경쟁력 높일 유망 계통 한자리에](items/nihhs/2026/11/100000814377.md)**
+  - 2026-11-30 · `nihhs` · [읽기](items/nihhs/2026/11/100000814377.md) · [원문](https://www.nihhs.go.kr/usr/nihhs/news_Press_view.do?dataNo=100000814377&mc=MN0000000136)
+
+- **[국가무형유산 ‘사찰음식’, ‘치유의 밥상’으로 이어진다](items/rda/2026/12/100000814428.md)**
+  - 2026-12-03 · `rda` · [읽기](items/rda/2026/12/100000814428.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814428&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 농촌진흥청(청장 이승돈)은 12월 2일 서울 은평구 진관사(주지 법해 스님)와 치유음식 연구·보급을 위한 업무협약을 맺었다. 농촌진흥청은 그동안 쌓아온 치유음식 연구·보급 역량에 국가무형유산인 사찰음식의 정체성을 더해 건강한 식문화를 계승하고, 치유의 가치를 생활 속에서 구현하겠다는 구상이다.
+
+- **[How Agtech Could Accelerate Plant Breeding and Crop Innovation](items/seedworld/2026/12/https_www.seedworld.com_p_128897.md)**
+  - 2026-12-04 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128897.md) · [원문](https://www.seedworld.com/canada/2026/12/03/on-farm-agtech-testing-canadian-farmers/)
+  - Drone imaging, multispectral sensors and machine learning are opening new possibilities for crop research. EMILI is testing how these technologies can improve breeding decisions and farm productivity.
+
+- **[Should Canada Change Its Merit-Based Variety Registration System?](items/seedworld/2026/12/https_www.seedworld.com_p_128892.md)**
+  - 2026-12-04 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128892.md) · [원문](https://www.seedworld.com/canada/2026/12/03/canada-variety-registration-merit-testing/)
+  - Seeds Canada asked a plant breeder, seed grower and farmer how removing merit requirements for peas, lentils, faba beans, rye, triticale and flax could affect innovation, investment and variety choic…
 
 
 <a id="news-feed"></a>
@@ -102,120 +99,121 @@ title: "식물 육종 뉴스"
 
 최근 7일 이내에 수집된 소식을 최신순으로 보여줍니다.
 
+- **[How Agtech Could Accelerate Plant Breeding and Crop Innovation](items/seedworld/2026/12/https_www.seedworld.com_p_128897.md)**
+  - 2026-12-04 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128897.md) · [원문](https://www.seedworld.com/canada/2026/12/03/on-farm-agtech-testing-canadian-farmers/)
+  - Drone imaging, multispectral sensors and machine learning are opening new possibilities for crop research. EMILI is testing how these technologies can improve breeding decisions and farm productivity.
+
+- **[Should Canada Change Its Merit-Based Variety Registration System?](items/seedworld/2026/12/https_www.seedworld.com_p_128892.md)**
+  - 2026-12-04 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128892.md) · [원문](https://www.seedworld.com/canada/2026/12/03/canada-variety-registration-merit-testing/)
+  - Seeds Canada asked a plant breeder, seed grower and farmer how removing merit requirements for peas, lentils, faba beans, rye, triticale and flax could affect innovation, investment and variety choic…
+
+- **[The Conversations We’re Missing](items/seedworld/2026/12/https_www.seedworld.com_p_128880.md)**
+  - 2026-12-04 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128880.md) · [원문](https://www.seedworld.com/us/2026/12/03/seed-world-ambassador-program/)
+  - I’ve spent a lot of time at industry meetings and conferences lately, and one thing keeps striking me: many of the most valuable conversations happen outside the meeting room, often over a coffee or…
+
+- **[AI is Making it Easier to Apply for Agricultural Jobs, Not Necessarily Easier to Fill Them](items/seedworld/2026/12/https_www.seedworld.com_p_128877.md)**
+  - 2026-12-04 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128877.md) · [원문](https://www.seedworld.com/europe/2026/12/03/ai-agricultural-recruitment/)
+  - Artificial intelligence promised to revolutionise recruitment. But as employers and candidates embrace the same technology, are the supposed efficiencies beginning to unravel?
+
+- **[Seed Testing That Works Beyond the Lab](items/seedworld/2026/12/https_www.seedworld.com_p_128828.md)**
+  - 2026-12-04 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128828.md) · [원문](https://www.seedworld.com/us/2026/12/03/seed-testing-beyond-lab/)
+  - Combining technical expertise, customized tools and practical insights helps customers make better seed quality decisions. Seed companies need more than accurate results.
+
+- **[Seed Sector 2045: How AI Will Change Plant Breeding](items/seedworld/2026/12/https_www.seedworld.com_p_128867.md)**
+  - 2026-12-04 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128867.md) · [원문](https://www.seedworld.com/europe/2026/12/03/ai-in-plant-breeding-2045/)
+  - Artificial intelligence is moving into plant breeding through genomic prediction, digital phenotyping, cross selection and environmental modelling. What could that mean for breeders by 2045?
+
+- **[농촌진흥청, 한식진흥원과 손잡고, 케이(K)-푸드 세계화 뒷받침](items/nics/2026/12/944828.md)**
+  - 2026-12-04 · `nics` · [읽기](items/nics/2026/12/944828.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944828)
+
+- **[World Class Doesn’t Happen By Chance | On The Brink: Season 3, Episode 13](items/seedworld/2026/12/https_www.seedworld.com_p_128857.md)**
+  - 2026-12-03 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128857.md) · [원문](https://www.seedworld.com/canada/on-the-brink/2026/12/03/brent-derkatch-canadian-plant-breeding-on-the-brink-season-3-episode-13/)
+  - Canterra Seeds CEO Brent Derkatch sees a lesson in the 2010 Winter Olympics for a sector that needs to keep talented breeders working and new varieties coming. The wheat varieties farmers will choose…
+
+- **[농촌진흥청, 한식진흥원과 손잡고, 케이(K)-푸드 세계화 뒷받침](items/rda/2026/12/100000814439.md)**
+  - 2026-12-03 · `rda` · [읽기](items/rda/2026/12/100000814439.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814439&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 농촌진흥청(청장 이승돈) 국립식량과학원은 12월 3일 전북특별자치도 완주군 본원에서 한식진흥원(이사장 이규민)과 ‘K-푸드 세계화를 위한 한식 연구 협력’에 관한 업무협약을 체결했다. 이번 협약은 농촌진흥청의 한식 연구 성과를 한식진흥원의 국내외 교육·홍보 사업에 연계하는 것이 핵심이다.
+
+- **[농촌진흥청, 제1차 데이터기반농식품시스템 전문위원회 개최](items/rda/2026/12/100000814438.md)**
+  - 2026-12-03 · `rda` · [읽기](items/rda/2026/12/100000814438.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814438&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 농촌진흥청(청장 이승돈)은 12월 2일 전북특별자치도 익산시에서 제1차 데이터기반농식품시스템 전문위원회를 열고, 농업 분야 표준화 업무를 맡을 산·학·연 전문가 14명을 위촉했다. 최근 인공지능(AI)과 정보통신기술(ICT)이 발전하면서 농업데이터 활용 범위가 빠르게 넓어지고 있다.
+
+- **[“농작업 자동화” 농업로봇 분야 전문인력 양성 나서](items/rda/2026/12/100000814437.md)**
+  - 2026-12-03 · `rda` · [읽기](items/rda/2026/12/100000814437.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814437&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 농촌진흥청(청장 이승돈) 국립농업과학원은 12월 3일 (사)한국정밀농업학회와 함께 신진 연구자를 대상으로 ‘농업로봇 신기술 실무역량 강화 교육’을 연다. ‘실무교육 농업로봇 신기술’을 주제로 한 이번 교육은 (사)한국정밀농업학회 추계학술대회와 연계해 마련됐다.
+
+- **[농촌진흥청, ‘2026년 농촌자원사업 우수사례’ 12개 기관 선정](items/rda/2026/12/100000814436.md)**
+  - 2026-12-03 · `rda` · [읽기](items/rda/2026/12/100000814436.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814436&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 농촌진흥청(청장 이승돈)은 ‘2026년 농촌자원사업 우수사례’ 수상 기관 12곳을 선정했다. 올해 수상 기관은 최근 3년(2024~2026년)간 치유농업, 농산물 가공, 농촌 체험·관광 등 농촌자원사업을 성공적으로 추진했다.
+
+- **[청년농업인 성장 이끈 맞춤 지원 성과·우수 사례 공유](items/rda/2026/12/100000814432.md)**
+  - 2026-12-03 · `rda` · [읽기](items/rda/2026/12/100000814432.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814432&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 농촌진흥청(청장 이승돈) 국립원예특작과학원은 12월 2일 본원(전북특별자치도 완주)에서 ‘똑똑 청년농 앰배서더(알림이)’ 1기 성과 공유회를 열었다. 이번 행사는 원예특작 분야 청년농업인의 우수 사례를 공유하고, 앞으로의 지원 방향을 논의하기 위해 마련했다.
+
+- **[국산 밀 국수, 수입 밀과 ‘맛’ 대등… 제과용 신품종 ‘고아’도 호평](items/rda/2026/12/100000814430.md)**
+  - 2026-12-03 · `rda` · [읽기](items/rda/2026/12/100000814430.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814430&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 농촌진흥청(청장 이승돈) 국립식량과학원은 12월 2일 전북특별자치도 완주군 본원에서 ‘우리밀 소비 촉진을 위한 현장 평가회’를 열고 국산 밀 소비 확대 방안을 논의했다. 이날 평가회에는 대한제과협회, 한국제과기능장협회, 국산 밀 산업밸리(김제·구례·구미·함양), CJ제일제당, 국수 제조업체, 소비자, 언론사 등 20여 명 참석했다.
+
+- **[농산물소득조사 50년, 데이터로 여는 농업경영의 미래](items/rda/2026/12/100000814429.md)**
+  - 2026-12-03 · `rda` · [읽기](items/rda/2026/12/100000814429.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814429&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 농촌진흥청(청장 이승돈)은 농산물소득조사 50주년을 기념해 12월 2일 오후 2시 국회의원회관 제2세미나실에서 ‘농산물소득조사 50주년 기념 국회 정책토론회’를 개최했다. 윤준병·문금주·임미애·김성범 국회의원이 공동 주최하고, 농촌진흥청과 한국종합농업단체협의회가 공동 주관한 이 행사에는 국회의원과 학계·농업인 단체·유관 기관 관계자 등 80여 명이 참석했…
+
+- **[국가무형유산 ‘사찰음식’, ‘치유의 밥상’으로 이어진다](items/rda/2026/12/100000814428.md)**
+  - 2026-12-03 · `rda` · [읽기](items/rda/2026/12/100000814428.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814428&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 농촌진흥청(청장 이승돈)은 12월 2일 서울 은평구 진관사(주지 법해 스님)와 치유음식 연구·보급을 위한 업무협약을 맺었다. 농촌진흥청은 그동안 쌓아온 치유음식 연구·보급 역량에 국가무형유산인 사찰음식의 정체성을 더해 건강한 식문화를 계승하고, 치유의 가치를 생활 속에서 구현하겠다는 구상이다.
+
+- **[국산 황해쑥 ‘평안애’, 위 건강기능식품 원료로 산업화 결실](items/rda/2026/12/100000814427.md)**
+  - 2026-12-03 · `rda` · [읽기](items/rda/2026/12/100000814427.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814427&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 농촌진흥청(청장 이승돈)은 우리 기술로 개발한 황해쑥* 품종 ‘평안애’가 농가 계약 재배와 원료 표준화를 거쳐 위(胃) 건강 관련 건강기능식품 원료**로 제품화됐다고 밝혔다. * 남서해안 바닷가에서 자생하는 국화과 쑥 속(Artemisia L.) 식물 ** 동아제약은 임상연구 등을 통해 식품의약품안전처로부터 황해쑥추출분말의 개별인정(건강기능성식품)을 받음.
+
+- **[“가뭄에 강하고 물 사용 적은 벼” 개발에 활용 가능 유전자 발굴](items/rda/2026/12/100000814426.md)**
+  - 2026-12-03 · `rda` · [읽기](items/rda/2026/12/100000814426.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=2&dataNo=100000814426&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 농촌진흥청(청장 이승돈)은 국내 벼 품종인 삼광벼에서 가뭄 저항성 관련 유전자를 탐색하고, 이를 바탕으로 가뭄 저항성 관련 주요 유전자를 발굴했다. 최근 기후변화로 가뭄과 폭염 등 이상기상이 잦아지면서 안정적인 농작물 생산이 중요 과제로 떠오르고 있다.
+
+- **[국산 밀 국수, 수입 밀과 ‘맛’ 대등… 제과용 신품종 ‘고아’도 호평](items/nics/2026/12/944722.md)**
+  - 2026-12-03 · `nics` · [읽기](items/nics/2026/12/944722.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944722)
+
+- **[국가무형유산 ‘사찰음식’, ‘치유의 밥상’으로 이어진다](items/nics/2026/12/944721.md)**
+  - 2026-12-03 · `nics` · [읽기](items/nics/2026/12/944721.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944721)
+
+- **[‘기후 위기 대응 식량안보 강화 방안’, 국회토론회에서 머리 맞대](items/nics/2026/12/944720.md)**
+  - 2026-12-03 · `nics` · [읽기](items/nics/2026/12/944720.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944720)
+
+- **[청년농업인 성장 이끈 맞춤 지원 성과·우수 사례 공유](items/nihhs/2026/12/100000814432.md)**
+  - 2026-12-03 · `nihhs` · [읽기](items/nihhs/2026/12/100000814432.md) · [원문](https://www.nihhs.go.kr/usr/nihhs/news_Press_view.do?dataNo=100000814432&mc=MN0000000136)
+  - 홈 기관소개 정보공개 기술활용 연구성과 치유·도시농업 민원/행정 기관소개 길라잡이 과학원소식 과학원소개 과학원소식 우장춘박사 직원검색 견학/체험 활동 신청 보도자료 공지사항 보도자료 카드뉴스 행사앨범 홍보동영상 일반자료실 보도자료 제목, 부서, 조회수, 첨부파일, 내용 안내로 구성된 보도자료 글보기 제목 청년농업인 성장 이끈 맞춤 지원 성과·우수 사례 공…
+
 - **[EU–UK Precision Breeding Rules: What’s at Stake for Plant Breeders?](items/seedworld/2026/12/https_www.seedworld.com_p_128851.md)**
   - 2026-12-02 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128851.md) · [원문](https://www.seedworld.com/europe/2026/12/02/eu-uk-precision-breeding-rules/)
-  - British Society of Plant Breeders CEO Helen Fasham discusses how closer alignment could ease cross-border trade while preserving flexibility for research and field trials.
+  - British Society of Plant Breeders CEO Helen Fasham discusses how closer alignment of EU and UK precision breeding rules could reduce post-Brexit trade barriers while preserving flexibility for plant…
 
 - **[Gene-Edited Barley First to Receive UK Precision-Bred Crop Marketing Notice](items/seedworld/2026/12/https_www.seedworld.com_p_128767.md)**
   - 2026-12-02 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128767.md) · [원문](https://www.seedworld.com/europe/2026/12/02/gene-edited-barley-uk-marketing-notice/)
-  - Rothamsted Research developed the high-lipid barley to give cattle and sheep more energy from their feed. The crop is now being evaluated on farms.
+  - Gene-edited barley developed by Rothamsted Research has become the first crop to receive a Precision Bred Organism marketing notice under the UK's new regulatory framework.
 
 - **[Seed Has Its Own Timetable](items/seedworld/2026/12/https_www.seedworld.com_p_128848.md)**
   - 2026-12-02 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128848.md) · [원문](https://www.seedworld.com/canada/2026/12/01/seed-dormancy-germination-testing/)
-  - When a germination test starts at 20 or 30 per cent, I’m interested in the seeds that haven’t grown. Whoever owns the lot is understandably interested in whether they’ve just lost a seed crop.
+  - Low germination results don’t necessarily mean a seed lot has lost its potential. Understanding seed dormancy, applying appropriate laboratory treatments and interpreting viability and vigour results…
 
 - **[Beyond The Seed: Coatings Give Plants A Stronger Start](items/seedworld/2026/12/https_www.seedworld.com_p_128844.md)**
   - 2026-12-02 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128844.md) · [원문](https://www.seedworld.com/us/2026/12/01/seed-coatings-emergence-moisture-control/)
-  - Seed companies need coatings that perform under real-world planting conditions, offering clear value without compromising seed quality or complicating relationships with their customers.
+  - Innovative seed coatings can help address moisture challenges and improve seed performance. Research on the Tek Coating System and AquaTEKsc demonstrates the potential for improved moisture retention…
 
 - **[From Greenhouses to Algorithms: What AI Can and Can’t Do For Plant Breeding](items/seedworld/2026/12/https_www.seedworld.com_p_128840.md)**
   - 2026-12-02 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128840.md) · [원문](https://www.seedworld.com/europe/2026/12/01/ai-in-plant-breeding/)
-  - As a plant breeder, I’ve selected plants for companies of all sizes, spanning several countries and multiple crops. I’m based in Almería, Spain, one of Europe’s most intensive horticultural regions.
+  - AI in plant breeding is transforming how breeders collect, connect and interpret data. By combining predictive models, digital phenotyping and integrated breeding platforms with biological expertise…
 
 - **[Rethinking Biologicals from the Inside Out](items/seedworld/2026/12/https_www.seedworld.com_p_128821.md)**
   - 2026-12-02 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128821.md) · [원문](https://www.seedworld.com/us/2026/12/01/endophytes-biological-crop-protection/)
-  - Why microorganisms living inside the plant could change how we protect crops, deliver value from seed and develop the next generation of biologicals that bring season long crop impact.
+  - Endophytes offer a promising approach to biological crop protection through seed-applied microorganisms that establish inside plants. ENAI explores how advances in microbial formulation, artificial i…
 
 - **[The Hidden Cost of Bad Seed Data](items/seedworld/2026/12/https_www.seedworld.com_p_128837.md)**
   - 2026-12-02 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128837.md) · [원문](https://www.seedworld.com/us/2026/12/01/seed-test-results-data-management/)
-  - In laboratory customer service, we regularly receive handwritten submission forms, electronic submissions accompanied by printed copies with handwritten changes, and seed bags labeled with lot number…
+  - Managing seed test results doesn't have to involve repetitive data entry and unnecessary paperwork. Electronic submissions, consistent seed lot identification and direct data exchange between laborat…
 
 - **[We’ve Spent Decades Competing with Seed Companies. Now We Want to Work with Them.](items/seedworld/2026/12/https_www.seedworld.com_p_128800.md)**
   - 2026-12-02 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128800.md) · [원문](https://www.seedworld.com/us/2026/12/01/vylor-one-seed-licensing/)
-  - Seed companies have been asking for more choices in genetics and traits. Vylor One is ready to give them those choices, but we know we’ll have to earn their business.
-
-- **[농촌진흥청, 토마토갈색주름과실바이러스 대응 점검 회의 개최](items/rda/2026/12/100000814416.md)**
-  - 2026-12-02 · `rda` · [읽기](items/rda/2026/12/100000814416.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814416&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-  - 농촌진흥청(청장 이승돈)은 12월 1일 본청 영농종합상황실에서 토마토갈색주름과실바이러스(ToBRFV) 확산 차단을 위한 대응 상황 점검 회의를 열었다. 이승돈 청장이 주재한 이번 회의에서는 지역별 병 발생 현황과 공적 방제 추진 상황을 점검하고, 현장의 어려움을 들었다.
-
-- **[‘기후 위기 대응 식량안보 강화 방안’, 국회토론회에서 머리 맞대](items/rda/2026/12/100000814415.md)**
-  - 2026-12-02 · `rda` · [읽기](items/rda/2026/12/100000814415.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814415&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-  - 농촌진흥청(청장 이승돈) 국립식량과학원은 12월 1일 국회의원회관 제1간담회의실에서에서 ‘기후 위기 대응 식량안보 강화 방안’ 국회토론회를 열었다. 이번 토론회는 (사)한국농식품생명과학협회, 한국작물학회가 공동 주관하고, 임미애, 김성범, 문금주, 문대림, 송옥주 국회의원이 공동 주최했다.
-
-- **[농업기상재해 조기경보서비스, ‘제주DA’와 만나 제주 지역 확대](items/rda/2026/12/100000814414.md)**
-  - 2026-12-02 · `rda` · [읽기](items/rda/2026/12/100000814414.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814414&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-  - 농촌진흥청(청장 이승돈) 국립농업과학원은 1일부터 제주 지역 농업인에게 ‘농업기상재해 조기경보서비스*’를 제공한다. * 농업기상재해 조기경보서비스: 농장 단위 위험 정보를 제공해 농업인이 저온, 고온, 가뭄, 강풍 등 기상재해에 미리 대응하도록 돕는 서비스 이번 서비스는 제주특별자치도 농업기술원과의 협력으로 마련됐다.
-
-- **[농기계 겨울나기 “잘 보관해야 안전하게 오래 쓴다”](items/rda/2026/12/100000814412.md)**
-  - 2026-12-02 · `rda` · [읽기](items/rda/2026/12/100000814412.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814412&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-  - 농촌진흥청(청장 이승돈)은 겨울철을 맞아 농기계 점검과 정비를 철저히 한 후 보관할 것을 당부했다. 농기계 보관 전에는 올해 농사로 묻은 흙과 먼지 등을 깨끗이 제거한 다음 녹슬거나 부식되기 쉬운 부위에 오일, 그리스 등을 바른다.
-
-- **[농업·농촌 현장 목소리, 기술개발·제도 개선으로 답하다](items/rda/2026/12/100000814411.md)**
-  - 2026-12-02 · `rda` · [읽기](items/rda/2026/12/100000814411.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814411&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-  - 농촌진흥청(청장 이승돈)은 올해 구축한 현장의견 통합관리 시스템 ‘현장ON’을 활용한 2026년 현장소통 우수사례 2건을 선정했다고 밝혔다. ‘현장ON’은 농업·농촌 현장의 다양한 의견을 연구개발, 기술 보급, 제도 개선으로 연결하기 위한 시스템이다.
-
-- **[Kicking into Even Higher Gear: GDM Sets Its Sights on U.S. Corn](items/seedworld/2026/12/https_www.seedworld.com_p_128813.md)**
-  - 2026-12-01 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128813.md) · [원문](https://www.seedworld.com/us/2026/12/01/gdm-us-corn-growth-agreliant/)
-  - With AgReliant’s corn genetics now in its portfolio, GDM — already a global heavyweight in soybean genetics — is making an aggressive push into U.S. corn.
-
-- **[How Do Partnerships Help Agricultural Innovations Reach More Farmers?](items/seedworld/2026/12/https_www.seedworld.com_p_128764.md)**
-  - 2026-12-01 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128764.md) · [원문](https://www.seedworld.com/europe/2026/12/01/agricultural-research-partnerships-farmer-adoption/)
-  - A review of 273 climate-focused agricultural research reports found that partnerships were often documented, but few reports explored how those relationships helped innovations spread.
-
-- **[Curious About SeCan’s 2027 Genetics? Register For Our Next Webinar!](items/seedworld/2026/12/https_www.seedworld.com_p_128809.md)**
-  - 2026-12-01 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128809.md) · [원문](https://www.seedworld.com/canada/2026/11/30/curious-about-secans-2027-genetics-register-for-our-next-webinar/)
-  - SeCan’s Western Canadian team works with an impressive range of varieties each season — and several of their newest options are already generating excitement The post Curious About SeCan’s 2027 Genet…
-
-- **[How Food Trends Could Shape the Future of Plant Breeding](items/seedworld/2026/12/https_www.seedworld.com_p_128804.md)**
-  - 2026-12-01 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128804.md) · [원문](https://www.seedworld.com/us/2026/11/30/food-trends-plant-breeding/)
-  - From protein-enriched foods to changing consumer appetites, emerging food trends could influence which crop traits become commercially valuable. Protein-fortified doughnuts might sound like an unlike…
-
-- **[농촌진흥청, 맥류 파종 지연 현장 긴급 점검…“늦파종 기술지원으로 안정 생산에 총...](items/nics/2026/12/944713.md)**
-  - 2026-12-01 · `nics` · [읽기](items/nics/2026/12/944713.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944713)
-
-- **[농촌 자원 ‘왕겨’, 발효식품 원료로 등재](items/nics/2026/12/944712.md)**
-  - 2026-12-01 · `nics` · [읽기](items/nics/2026/12/944712.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944712)
-
-- **[농촌진흥청, 국산밀 산업 활성화… 생산·가공·소비 현장 목소리 듣다](items/nics/2026/12/944710.md)**
-  - 2026-12-01 · `nics` · [읽기](items/nics/2026/12/944710.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944710)
-
-- **[농촌진흥청 개발 기술로 전통장류 품질·관리 수준 끌어올린다](items/nics/2026/12/944709.md)**
-  - 2026-12-01 · `nics` · [읽기](items/nics/2026/12/944709.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944709)
-
-- **[국산 겨울 시금치, “살짝 데쳐도 항산화 성분 그대로!”](items/nics/2026/12/944708.md)**
-  - 2026-12-01 · `nics` · [읽기](items/nics/2026/12/944708.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944708)
-
-- **[What Could Closer Ties Between Chile and Europe Mean for the Seed Industry?](items/seedworld/2026/11/https_www.seedworld.com_p_128795.md)**
-  - 2026-11-30 · `seedworld` · [읽기](items/seedworld/2026/11/https_www.seedworld.com_p_128795.md) · [원문](https://www.seedworld.com/europe/2026/11/30/chiles-seed-industry-european-partnerships/)
-  - At the Euroseeds 2026 Congress in Valencia, ANPROS Executive Director Mario Schindler discusses how Chile’s seed industry has diversified and where it sees opportunities to work with European partner…
-
-- **[UK Pesticide Goals May Hinge on Better Support for Wheat Growers](items/seedworld/2026/11/https_www.seedworld.com_p_128759.md)**
-  - 2026-11-30 · `seedworld` · [읽기](items/seedworld/2026/11/https_www.seedworld.com_p_128759.md) · [원문](https://www.seedworld.com/europe/2026/11/30/integrated-pest-management-uk-wheat-growers/)
-  - A study modelling Septoria control in winter wheat suggests that training and advice could do more than subsidies alone to help growers adopt integrated pest management.
-
-- **[토마토갈색주름과실바이러스 확산 방지, 농업인 여러분의 적극적인 신고와 협조가 중요합니다](items/rda/2026/11/100000814395.md)**
-  - 2026-11-30 · `rda` · [읽기](items/rda/2026/11/100000814395.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814395&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-  - 농촌진흥청(청장 이승돈)은 토마토갈색주름과실바이러스(ToBRFV)의 추가 확산을 막고 국내 토마토 산업을 보호하기 위해 재배 농가와 육묘업체 등 관계자에게 적극적인 신고와 방제 협조를 당부했다. 정부는 11월 9일 공적방제 방향을 확정하고, 피해 농가에 농작물 손실보상금을 지급하기로 결정했다.
-
-- **[농촌진흥청, 맥류 파종 지연 현장 긴급 점검… “늦파종 기술지원으로 안정 생산에 총력”](items/rda/2026/11/100000814393.md)**
-  - 2026-11-30 · `rda` · [읽기](items/rda/2026/11/100000814393.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814393&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-  - 이승돈 농촌진흥청장은 11월 30일 오후 전남광주통합특별시 구례군 용방면을 찾아 밀·보리 등 맥류 파종이 늦어지면서 생긴 현장의 어려움을 듣고, 관계자들과 대응 방안을 논의했다. 올해 10월 전국 평균 강수량은 119.1㎜로 평년(68.5㎜)의 1.7배에 달했다.
-
-- **[농촌 자원 ‘왕겨’, 발효식품 원료로 등재](items/rda/2026/11/100000814392.md)**
-  - 2026-11-30 · `rda` · [읽기](items/rda/2026/11/100000814392.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814392&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-  - 농촌진흥청(청장 이승돈)과 식품의약품안전처(처장 오유경, 이하 식약처)는 벼의 겉껍질인 ‘왕겨’가 11월 20일 자로 식품공전에 등재*됐다고 밝혔다. 이번 등재로 왕겨는 주류와 식초 등 발효식품 제조용 원료로 활용할 수 있게 됐다.
-
-- **[엘니뇨로 올겨울 과수 언 피해 우려 커져, 배수·보온 관리 철저](items/rda/2026/11/100000814391.md)**
-  - 2026-11-30 · `rda` · [읽기](items/rda/2026/11/100000814391.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=2&dataNo=100000814391&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-  - 농촌진흥청(청장 이승돈)은 올겨울 강한 엘니뇨(슈퍼 엘니뇨)의 영향이 이어질 것으로 예상*됨에 따라, 과수 농가에 배수로 정비와 나무 보온 관리를 당부했다. * 기상청(11.23.)은 내년 1월까지 강한 엘니뇨가 이어지고 12월 최성기에 이를 것으로 전망.
-
-- **[“건강기능식품 소재, 한 권에 담았다” 농촌진흥청-한국농업기술진흥원 디렉토리북 공동 발간](items/rda/2026/11/100000814389.md)**
-  - 2026-11-30 · `rda` · [읽기](items/rda/2026/11/100000814389.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=2&dataNo=100000814389&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-  - 농촌진흥청(청장 이승돈)은 한국농업기술진흥원(원장 이석형)과 함께 농촌진흥청이 보유한 건강기능식품 소재 기술을 한 권으로 정리한 ‘농촌진흥청 건강기능식품 소재 디렉토리북’을 발간했다. 이 책은 기술이전·사업화에 관심 있는 기업과 연구 기관 등에 배포됐다.
-
-- **[농산물 유통·소비 현장 목소리, 농업 연구개발에 반영](items/rda/2026/11/100000814387.md)**
-  - 2026-11-30 · `rda` · [읽기](items/rda/2026/11/100000814387.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=2&dataNo=100000814387&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-  - 이승돈 농촌진흥청장은 11월 27일 오전, 서울 서초구 양재동에 있는 한국농수산식품유통공사(aT)와 하나로클럽 양재점을 차례로 찾아 농산물 유통 환경 변화와 소비 동향을 파악하고, 현장 의견을 들었다. 먼저 한국농수산식품유통공사를 방문한 이 청장은 농수산물 온라인 도매시장 운영 현황과 거래실적 등을 살폈다.
+  - Vylor One is expanding seed licensing opportunities through a broader portfolio of corn and soybean genetics and technologies. Mike Dillon, Global Licensing Leader, explains how the business plans to…
 
 
 <a id="podcast"></a>
@@ -231,6 +229,7 @@ title: "식물 육종 뉴스"
 
 주간 단위로 묶어둔 페이지입니다. (자동 생성)
 
+- [2026-12-04](weekly/2026-12-04.md)
 - [2026-12-03](weekly/2026-12-03.md)
 - [2026-11-30](weekly/2026-11-30.md)
 - [2026-11-27](weekly/2026-11-27.md)

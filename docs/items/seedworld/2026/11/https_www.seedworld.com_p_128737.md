@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/canada/on-the-brink/2026/11/25/ian-affleck-canad
 summary: "Ian Affleck of CropLife Canada calls for a shared plan to shape how Canadian plant breeding research is funded and how new varieties reach the market. The post Do We Want a Say in What Different Looks Like?"
 attachments: []
 tags: []
-fetched_at: "2026-12-03T01:59:14+09:00"
+fetched_at: "2026-12-04T19:46:37+09:00"
 ---
 # Do We Want a Say in What Different Looks Like? | On The Brink: Season 3, Episode 12
 
