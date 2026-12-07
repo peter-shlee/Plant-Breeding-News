@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/canada/2026/11/26/mike-downie-ron-depauw-secan-5
 summary: "Filmmaker Mike Downie explores why the Canadian seed industry’s greatest achievements deserve a place in the country’s cultural consciousness The post The Quiet Greatness of Ron DePauw and 50 Years of SeCan appeared first on Seed World ."
 attachments: []
 tags: []
-fetched_at: "2026-12-04T19:46:37+09:00"
+fetched_at: "2026-12-07T11:47:32+09:00"
 ---
 # The Quiet Greatness of Ron DePauw and 50 Years of SeCan
 

@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/europe/2026/11/16/euroseeds-congress-2026-exhibi
 summary: "At Euroseeds Congress 2026 in Valencia, seed companies, innovators and technology providers came together to showcase products, build relationships and explore new opportunities."
 attachments: []
 tags: []
-fetched_at: "2026-12-04T19:46:37+09:00"
+fetched_at: "2026-12-07T11:47:32+09:00"
 ---
 # Connections and Opportunities Draw Exhibitors to Euroseeds 2026
 

@@ -17,27 +17,27 @@ source: "seedworld"
 
 - **[Should Canada Change Its Merit-Based Variety Registration System?](../../items/seedworld/2026/12/https_www.seedworld.com_p_128892.md)**
   - 2026-12-04 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128892.md) · [원문](https://www.seedworld.com/canada/2026/12/03/canada-variety-registration-merit-testing/)
-  - Seeds Canada asked a plant breeder, seed grower and farmer how removing merit requirements for peas, lentils, faba beans, rye, triticale and flax could affect innovation, investment and variety choic…
+  - Seeds Canada asked a plant breeder, seed grower and farmer how removing merit requirements could affect innovation, investment and variety choice The post Should Canada Change Its Merit-Based Variety…
 
 - **[The Conversations We’re Missing](../../items/seedworld/2026/12/https_www.seedworld.com_p_128880.md)**
   - 2026-12-04 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128880.md) · [원문](https://www.seedworld.com/us/2026/12/03/seed-world-ambassador-program/)
-  - I’ve spent a lot of time at industry meetings and conferences lately, and one thing keeps striking me: many of the most valuable conversations happen outside the meeting room, often over a coffee or…
+  - The most valuable industry conversations often happen outside formal meetings. Shawn Brook introduces the Seed World Ambassador Program, an initiative designed to encourage candid discussions, connec…
 
 - **[AI is Making it Easier to Apply for Agricultural Jobs, Not Necessarily Easier to Fill Them](../../items/seedworld/2026/12/https_www.seedworld.com_p_128877.md)**
   - 2026-12-04 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128877.md) · [원문](https://www.seedworld.com/europe/2026/12/03/ai-agricultural-recruitment/)
-  - Artificial intelligence promised to revolutionise recruitment. But as employers and candidates embrace the same technology, are the supposed efficiencies beginning to unravel?
+  - Artificial intelligence is reshaping agricultural recruitment, but easier applications and automated screening do not necessarily lead to better hiring decisions. De Lacy Executive explores why human…
 
 - **[Seed Testing That Works Beyond the Lab](../../items/seedworld/2026/12/https_www.seedworld.com_p_128828.md)**
   - 2026-12-04 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128828.md) · [원문](https://www.seedworld.com/us/2026/12/03/seed-testing-beyond-lab/)
-  - Combining technical expertise, customized tools and practical insights helps customers make better seed quality decisions. Seed companies need more than accurate results.
+  - Through its collaboration with Gro Alliance, SGS demonstrates how seed testing, customized digital tools and technical expertise can help seed companies improve operational efficiency, interpret seed…
 
 - **[Seed Sector 2045: How AI Will Change Plant Breeding](../../items/seedworld/2026/12/https_www.seedworld.com_p_128867.md)**
   - 2026-12-04 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128867.md) · [원문](https://www.seedworld.com/europe/2026/12/03/ai-in-plant-breeding-2045/)
-  - Artificial intelligence is moving into plant breeding through genomic prediction, digital phenotyping, cross selection and environmental modelling. What could that mean for breeders by 2045?
+  - AI in plant breeding is opening new possibilities for genomic prediction, cross selection, digital phenotyping and environmental modelling. By 2045, these technologies could transform how breeders ev…
 
 - **[World Class Doesn’t Happen By Chance | On The Brink: Season 3, Episode 13](../../items/seedworld/2026/12/https_www.seedworld.com_p_128857.md)**
   - 2026-12-03 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128857.md) · [원문](https://www.seedworld.com/canada/on-the-brink/2026/12/03/brent-derkatch-canadian-plant-breeding-on-the-brink-season-3-episode-13/)
-  - Canterra Seeds CEO Brent Derkatch sees a lesson in the 2010 Winter Olympics for a sector that needs to keep talented breeders working and new varieties coming. The wheat varieties farmers will choose…
+  - Canada backed its athletes for the 2010 Olympics. Brent Derkatch asks what a similar commitment could do for the people developing Canada’s next crop varieties.
 
 - **[EU–UK Precision Breeding Rules: What’s at Stake for Plant Breeders?](../../items/seedworld/2026/12/https_www.seedworld.com_p_128851.md)**
   - 2026-12-02 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128851.md) · [원문](https://www.seedworld.com/europe/2026/12/02/eu-uk-precision-breeding-rules/)
@@ -293,43 +293,3 @@ source: "seedworld"
 - **[Pea and Bean Varieties Could Shape Soil Health and the Next Harvest](../../items/seedworld/2026/11/https_www.seedworld.com_p_128494.md)**
   - 2026-11-09 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128494.md) · [원문](https://www.seedworld.com/europe/2026/11/09/pulse-crop-residues-soil-health-barley/)
   - New research suggests differences in crop residues could give breeders another selection criterion: how a variety supports soil processes and the crop that follows. Selecting pea and field bean varie…
-
-- **[The Importance of Early-Stage Breeding to Successful Canola](../../items/seedworld/2026/11/https_www.seedworld.com_p_128513.md)**
-  - 2026-11-07 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128513.md) · [원문](https://www.seedworld.com/canada/2026/11/06/early-canola-breeding-better-hybrids/)
-  - So much of the science, innovation, and dedication that drives Bayer's efforts to breed canola for Canadian farms happens behind the scenes The post The Importance of Early-Stage Breeding to Successf…
-
-- **[Improved Crop Varieties Highlight Value of Long-Term Research](../../items/seedworld/2026/11/https_www.seedworld.com_p_128483.md)**
-  - 2026-11-06 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128483.md) · [원문](https://www.seedworld.com/europe/2026/11/06/agricultural-research-investment-crop-varieties/)
-  - Long-term agricultural research investment is essential to developing improved crop varieties and delivering practical benefits for farmers. A new UK report highlights Aberystwyth University's forage…
-
-- **[Does Modern Plant Breeding Reduce Flavour and Diversity?](../../items/seedworld/2026/11/https_www.seedworld.com_p_128482.md)**
-  - 2026-11-06 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128482.md) · [원문](https://www.seedworld.com/europe/2026/11/05/modern-plant-breeding-flavour-crop-diversity/)
-  - Does modern plant breeding threaten flavour and crop diversity? From colourful vegetables and Basmati rice to disease-resistant apples and potatoes, scientific evidence challenges common assumptions…
-
-- **[Your Seed is in Storage. Your Reputation Isn’t.](../../items/seedworld/2026/11/https_www.seedworld.com_p_128478.md)**
-  - 2026-11-06 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128478.md) · [원문](https://www.seedworld.com/us/2026/11/05/seed-quality-testing-germination-results/)
-  - Seed quality testing provides valuable insights beyond standard germination percentages. Iowa State University's Seed Science Center explains how vigor testing, seedling abnormalities, fungal observa…
-
-- **[China and the Netherlands Discuss Plant Breeders’ Rights, AI and Robotics](../../items/seedworld/2026/11/https_www.seedworld.com_p_128474.md)**
-  - 2026-11-06 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128474.md) · [원문](https://www.seedworld.com/europe/2026/11/05/plant-breeders-rights-china-netherlands/)
-  - Plant breeders' rights, artificial intelligence and robotics were central to discussions between Chinese and Dutch industry representatives at the Kunming International Flower Expo.
-
-- **[Making Seed Treatment Easier — So You Can Focus On What Matters](../../items/seedworld/2026/11/https_www.seedworld.com_p_128473.md)**
-  - 2026-11-06 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128473.md) · [원문](https://www.seedworld.com/us/2026/11/05/seed-coating-solutions-production-efficiency/)
-  - Reliable seed coating helps high-volume seed companies maintain quality, meet deadlines and minimize operational disruptions. Smith Seed Coatings explains how frequent quality checks, experienced emp…
-
-- **[What We Lose When Everything Gets Better](../../items/seedworld/2026/11/https_www.seedworld.com_p_128466.md)**
-  - 2026-11-06 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128466.md) · [원문](https://www.seedworld.com/canada/2026/11/05/canadian-seed-industry-hidden-cost-efficiency/)
-  - The pursuit of efficiency can create remarkable opportunities. It can also leave us with fewer choices when circumstances change The post What We Lose When Everything Gets Better appeared first on Se…
-
-- **[Don’t Break What Works, Says World Agriculture Prize Winner](../../items/seedworld/2026/11/https_www.seedworld.com_p_128456.md)**
-  - 2026-11-05 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128456.md) · [원문](https://www.seedworld.com/us/2026/11/05/jorge-dubcovsky-public-plant-breeding/)
-  - Wheat geneticist Jorge Dubcovsky has received the 2026 World Agriculture Prize for his contributions to agricultural research, innovation and education. He reflects on the success of public plant bre…
-
-- **[It’s Time To Move Now | On The Brink: Season 3, Episode 9](../../items/seedworld/2026/11/https_www.seedworld.com_p_128376.md)**
-  - 2026-11-05 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128376.md) · [원문](https://www.seedworld.com/canada/on-the-brink/2026/11/04/public-plant-breeding-canada-jason-reinheimer-on-the-brink-season-3-episode-9/)
-  - Could changing Canada’s breeding system strengthen public plant breeding? GIFS CEO Jason Reinheimer calls for a farmer-led company, an open door to investment and action before more time is lost.
-
-- **[The Toughest Cleaning Job Taught Me What Our Equipment Could Really Do](../../items/seedworld/2026/11/https_www.seedworld.com_p_128448.md)**
-  - 2026-11-05 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128448.md) · [원문](https://www.seedworld.com/canada/2026/11/04/cimbria-einkorn-seed-cleaning-nexeed/)
-  - Sometimes you don’t really appreciate how versatile your seed cleaning equipment is until somebody brings you a problem that forces you to think differently. That’s what happened when Greg Coulter [……

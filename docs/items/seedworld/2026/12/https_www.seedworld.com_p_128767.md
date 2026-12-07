@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/europe/2026/12/02/gene-edited-barley-uk-marketin
 summary: "Gene-edited barley developed by Rothamsted Research has become the first crop to receive a Precision Bred Organism marketing notice under the UK's new regulatory framework."
 attachments: []
 tags: []
-fetched_at: "2026-12-04T19:46:37+09:00"
+fetched_at: "2026-12-07T11:47:32+09:00"
 ---
 # Gene-Edited Barley First to Receive UK Precision-Bred Crop Marketing Notice
 

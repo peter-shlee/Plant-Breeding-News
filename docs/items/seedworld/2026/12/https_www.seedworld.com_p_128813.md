@@ -10,7 +10,7 @@ attachments: []
 tags:
   - "콩"
   - "옥수수"
-fetched_at: "2026-12-04T19:46:37+09:00"
+fetched_at: "2026-12-07T11:47:32+09:00"
 ---
 # Kicking into Even Higher Gear: GDM Sets Its Sights on U.S. Corn
 

@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/europe/2026/11/17/alley-cropping-tree-age-cereal
 summary: "New research from the University of Göttingen suggests alley cropping systems can maintain cereal yields when farmers match crop rotations to tree growth. Winter crops performed similarly to those in treeless fields, while spring crops"
 attachments: []
 tags: []
-fetched_at: "2026-12-04T19:46:37+09:00"
+fetched_at: "2026-12-07T11:47:32+09:00"
 ---
 # Matching Crop Choice to Tree Age Could Protect Agroforestry Yields
 

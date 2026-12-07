@@ -9,7 +9,7 @@ summary: "By 2045, gene editing could become a routine part of plant breeding ra
 attachments: []
 tags:
   - "gene-editing"
-fetched_at: "2026-12-04T19:46:37+09:00"
+fetched_at: "2026-12-07T11:47:32+09:00"
 ---
 # Seed Sector 2045: How Gene Editing and NGTs Will Reshape Plant Breeding
 

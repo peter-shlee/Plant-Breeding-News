@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/europe/2026/11/12/what-does-being-brave-look-lik
 summary: "Courage in leadership isn't always about bold decisions. Sometimes it's asking an uncomfortable question or making sure a quiet voice gets heard."
 attachments: []
 tags: []
-fetched_at: "2026-12-04T19:46:37+09:00"
+fetched_at: "2026-12-07T11:47:32+09:00"
 ---
 # What Does Being “BRAVE” Look Like in 2026?
 

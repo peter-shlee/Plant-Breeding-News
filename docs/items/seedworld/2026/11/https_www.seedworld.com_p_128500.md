@@ -9,7 +9,7 @@ summary: "New chromosome recognition research at Aberystwyth University aims to 
 attachments: []
 tags:
   - "genomics"
-fetched_at: "2026-12-04T19:46:37+09:00"
+fetched_at: "2026-12-07T11:47:32+09:00"
 ---
 # Unlocking Wild Plant Traits Could Help Breed More Resilient Crops
 

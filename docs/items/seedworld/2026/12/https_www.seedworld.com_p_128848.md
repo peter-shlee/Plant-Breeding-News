@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/canada/2026/12/01/seed-dormancy-germination-test
 summary: "Low germination results don’t necessarily mean a seed lot has lost its potential. Understanding seed dormancy, applying appropriate laboratory treatments and interpreting viability and vigour results can help prevent valuable seed lots"
 attachments: []
 tags: []
-fetched_at: "2026-12-04T19:46:37+09:00"
+fetched_at: "2026-12-07T11:47:32+09:00"
 ---
 # Seed Has Its Own Timetable
 
