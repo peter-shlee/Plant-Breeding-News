@@ -13,7 +13,6 @@ source: "rda"
 
 - **[복숭아밭 부녀 이야기부터 식탁 위 농업까지, 국민이 전하는 농업·농촌의 가치](../../items/rda/2026/12/100000814551.md)**
   - 2026-12-07 · [읽기](../../items/rda/2026/12/100000814551.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814551&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-  - undefined
 
 - **[농촌진흥청, 한식진흥원과 손잡고, 케이(K)-푸드 세계화 뒷받침](../../items/rda/2026/12/100000814439.md)**
   - 2026-12-03 · [읽기](../../items/rda/2026/12/100000814439.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814439&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)

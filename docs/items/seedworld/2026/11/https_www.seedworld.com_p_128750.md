@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/europe/2026/11/26/soil-liming-crop-roots-heat-st
 summary: "Soil liming could offer an additional benefit for crops facing extreme heat. University of Nottingham researchers found that plants grown in neutral soils showed better root recovery after heat stress than those in acidic soils, suggesting"
 attachments: []
 tags: []
-fetched_at: "2026-12-07T11:47:32+09:00"
+fetched_at: "2026-12-09T15:01:33+09:00"
 ---
 # Could Liming Help Protect Crop Roots During Heatwaves?
 

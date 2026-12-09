@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/canada/on-the-brink/2026/12/03/brent-derkatch-ca
 summary: "Canada backed its athletes for the 2010 Olympics. Brent Derkatch asks what a similar commitment could do for the people developing Canada’s next crop varieties."
 attachments: []
 tags: []
-fetched_at: "2026-12-07T11:47:32+09:00"
+fetched_at: "2026-12-09T15:01:33+09:00"
 ---
 # World Class Doesn’t Happen By Chance | On The Brink: Season 3, Episode 13
 

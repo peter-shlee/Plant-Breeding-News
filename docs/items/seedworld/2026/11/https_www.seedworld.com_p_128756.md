@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/europe/2026/11/27/wild-barley-genomes-plant-bree
 summary: "Wild barley genomes are providing new insights into genetic diversity and the regulation of important crop traits. An international study led by the IPK Leibniz Institute compared 25 barley species, identifying differences in"
 attachments: []
 tags: []
-fetched_at: "2026-12-07T11:47:32+09:00"
+fetched_at: "2026-12-09T15:01:33+09:00"
 ---
 # Wild Barley Genomes Reveal New Leads for Breeders
 

@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/us/2026/11/30/food-trends-plant-breeding/"
 summary: "From protein-enriched foods to evolving nutritional preferences, changing consumer appetites could reshape plant breeding priorities. Food economist Dr."
 attachments: []
 tags: []
-fetched_at: "2026-12-07T11:47:32+09:00"
+fetched_at: "2026-12-09T15:01:33+09:00"
 ---
 # How Food Trends Could Shape the Future of Plant Breeding
 

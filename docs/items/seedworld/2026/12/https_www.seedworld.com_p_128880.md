@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/us/2026/12/03/seed-world-ambassador-program/"
 summary: "The most valuable industry conversations often happen outside formal meetings. Shawn Brook introduces the Seed World Ambassador Program, an initiative designed to encourage candid discussions, connect seed professionals and bring more"
 attachments: []
 tags: []
-fetched_at: "2026-12-07T11:47:32+09:00"
+fetched_at: "2026-12-09T15:01:33+09:00"
 ---
 # The Conversations We’re Missing
 

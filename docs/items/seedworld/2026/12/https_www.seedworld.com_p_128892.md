@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/canada/2026/12/03/canada-variety-registration-me
 summary: "Seeds Canada asked a plant breeder, seed grower and farmer how removing merit requirements could affect innovation, investment and variety choice The post Should Canada Change Its Merit-Based Variety Registration System?"
 attachments: []
 tags: []
-fetched_at: "2026-12-07T11:47:32+09:00"
+fetched_at: "2026-12-09T15:01:33+09:00"
 ---
 # Should Canada Change Its Merit-Based Variety Registration System?
 

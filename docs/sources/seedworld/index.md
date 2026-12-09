@@ -11,6 +11,22 @@ source: "seedworld"
 
 ## 2026-12
 
+- **[How the Pace of Spikelet Formation Shapes Barley Grain Number](../../items/seedworld/2026/12/https_www.seedworld.com_p_128935.md)**
+  - 2026-12-09 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128935.md) · [원문](https://www.seedworld.com/europe/2026/12/08/barley-grain-number-sif-gene-research/)
+  - A study led by the IPK Leibniz Institute identifies a gene that helps determine how quickly barley forms spikelets and how many survive, with different effects in two-rowed and six-rowed barley.
+
+- **[Seed Industry Outlook: Dan Basse’s 7 Takeaways for 2027](../../items/seedworld/2026/12/https_www.seedworld.com_p_128952.md)**
+  - 2026-12-09 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128952.md) · [원문](https://www.seedworld.com/us/2026/12/08/seed-industry-outlook-2027/)
+  - In his 14th straight annual update at ASTA’s Field Crop Seed Convention, agricultural economist Dan Basse sees signs of a 2027 commodity market recovery and explores where seed businesses could find…
+
+- **[A Peek Inside ASTA FCSC: Live From Chicago](../../items/seedworld/2026/12/https_www.seedworld.com_p_128911.md)**
+  - 2026-12-08 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128911.md) · [원문](https://www.seedworld.com/us/2026/12/08/a-peek-inside-asta-fcsc-live-from-chicago/)
+  - How long does it take to cross Chicago’s Sheraton Grand Riverwalk hotel lobby during ASTA Field Crop Seed Convention? About 45 minutes if you’re lucky.
+
+- **[How Can Plant Breeders Gain Better Access to Patented Traits?](../../items/seedworld/2026/12/https_www.seedworld.com_p_128902.md)**
+  - 2026-12-07 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128902.md) · [원문](https://www.seedworld.com/europe/2026/12/07/licensing-platforms-plant-breeding-traits/)
+  - At the Euroseeds 2026 Congress in Valencia, Hélène Guillot and Claudia Hallebach discuss how licensing platforms can help seed companies of all sizes access plant breeding innovations.
+
 - **[How Agtech Could Accelerate Plant Breeding and Crop Innovation](../../items/seedworld/2026/12/https_www.seedworld.com_p_128897.md)**
   - 2026-12-04 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128897.md) · [원문](https://www.seedworld.com/canada/2026/12/03/on-farm-agtech-testing-canadian-farmers/)
   - Drone imaging, multispectral sensors and machine learning are opening new possibilities for crop research. EMILI is testing how these technologies can improve breeding decisions and farm productivity.

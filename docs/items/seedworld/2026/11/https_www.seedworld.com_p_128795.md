@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/europe/2026/11/30/chiles-seed-industry-european-
 summary: "ANPROS Executive Director Mario Schindler discusses how Chile’s seed industry has diversified and how closer collaboration with European partners could create opportunities in seed production, plant breeding, market access and regulatory"
 attachments: []
 tags: []
-fetched_at: "2026-12-07T11:47:32+09:00"
+fetched_at: "2026-12-09T15:01:33+09:00"
 ---
 # What Could Closer Ties Between Chile and Europe Mean for the Seed Industry?
 
