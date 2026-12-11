@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/europe/2026/11/19/euroseeds-nextgen-forum-seed-i
 summary: "At the Euroseeds NextGen Forum in Valencia, students and young scientists connected with plant breeders and seed industry professionals to explore career opportunities."
 attachments: []
 tags: []
-fetched_at: "2026-12-09T15:01:33+09:00"
+fetched_at: "2026-12-11T20:05:13+09:00"
 ---
 # Euroseeds NextGen Forum Explores Seed Industry Careers
 

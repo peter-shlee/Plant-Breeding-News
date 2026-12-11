@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/canada/2026/11/23/seed-borne-disease-seed-testin
 summary: "Seed-borne disease is showing up in cereal and pulse seed lots following a warm, wet growing season. Understanding what disease tests measure, when to request another sample and how infection affects germination can help growers make"
 attachments: []
 tags: []
-fetched_at: "2026-12-09T15:01:33+09:00"
+fetched_at: "2026-12-11T20:05:13+09:00"
 ---
 # What the Dry Years Let Us Forget
 

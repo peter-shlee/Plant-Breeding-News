@@ -11,6 +11,12 @@ source: "nics"
 
 ## 2026-12
 
+- **[‘청년농업인 식량산업포럼 성과공유 전진대회’ 개최](../../items/nics/2026/12/944840.md)**
+  - 2026-12-11 · [읽기](../../items/nics/2026/12/944840.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944840)
+
+- **[국립식량과학원, 맥류 파종 지연 현장 찾아 대응책 모색](../../items/nics/2026/12/944839.md)**
+  - 2026-12-11 · [읽기](../../items/nics/2026/12/944839.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944839)
+
 - **[농촌진흥청, 한식진흥원과 손잡고, 케이(K)-푸드 세계화 뒷받침](../../items/nics/2026/12/944828.md)**
   - 2026-12-04 · [읽기](../../items/nics/2026/12/944828.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944828)
 
@@ -31,9 +37,3 @@ source: "nics"
 
 - **[농촌진흥청, 국산밀 산업 활성화… 생산·가공·소비 현장 목소리 듣다](../../items/nics/2026/12/944710.md)**
   - 2026-12-01 · [읽기](../../items/nics/2026/12/944710.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944710)
-
-- **[농촌진흥청 개발 기술로 전통장류 품질·관리 수준 끌어올린다](../../items/nics/2026/12/944709.md)**
-  - 2026-12-01 · [읽기](../../items/nics/2026/12/944709.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944709)
-
-- **[국산 겨울 시금치, “살짝 데쳐도 항산화 성분 그대로!”](../../items/nics/2026/12/944708.md)**
-  - 2026-12-01 · [읽기](../../items/nics/2026/12/944708.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944708)

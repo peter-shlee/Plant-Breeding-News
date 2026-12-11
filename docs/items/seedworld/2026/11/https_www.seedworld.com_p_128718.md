@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/us/2026/11/23/seed-brand-loyalty-seed-dealers/"
 summary: "New research involving nearly 900 large U.S. crop producers reveals that seed brand loyalty is a much stronger predictor of dealer loyalty than the reverse."
 attachments: []
 tags: []
-fetched_at: "2026-12-09T15:01:33+09:00"
+fetched_at: "2026-12-11T20:05:13+09:00"
 ---
 # Who Really Owns the Seed Customer? Research Challenges Dealer Loyalty Assumptions
 

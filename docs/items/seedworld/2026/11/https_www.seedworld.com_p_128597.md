@@ -9,7 +9,7 @@ summary: "Hyperspectral imaging could help wheat breeders identify promising var
 attachments: []
 tags:
   - "밀"
-fetched_at: "2026-12-09T15:01:33+09:00"
+fetched_at: "2026-12-11T20:05:13+09:00"
 ---
 # Hyperspectral Imaging Could Help Wheat Breeders Select for Resilience
 

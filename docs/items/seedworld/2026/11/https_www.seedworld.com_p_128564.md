@@ -10,7 +10,7 @@ attachments: []
 tags:
   - "genomics"
   - "벼"
-fetched_at: "2026-12-09T15:01:33+09:00"
+fetched_at: "2026-12-11T20:05:13+09:00"
 ---
 # Plant Immune Memory Offers New Potential for Crop Breeding
 

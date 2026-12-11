@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/us/2026/12/01/endophytes-biological-crop-protect
 summary: "Endophytes offer a promising approach to biological crop protection through seed-applied microorganisms that establish inside plants. ENAI explores how advances in microbial formulation, artificial intelligence and seed industry"
 attachments: []
 tags: []
-fetched_at: "2026-12-09T15:01:33+09:00"
+fetched_at: "2026-12-11T20:05:13+09:00"
 ---
 # Rethinking Biologicals from the Inside Out
 

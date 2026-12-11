@@ -1,0 +1,21 @@
+---
+id: "a2a5e5a620a607197f4799d1c288dc16d7ebe8c8e45a5ea2030a9c5c2ce57589"
+source: "seedworld"
+org: "Seed World"
+site_id: "https://www.seedworld.com/?p=128940"
+published_at: "2026-12-10T15:22:00+09:00"
+url: "https://www.seedworld.com/europe/2026/12/10/bifrost-dataset-atlas-plant-disease-resistance/"
+summary: "The Bifrost Dataset and Atlas give researchers a way to search for plant immune receptors that could help crops recognise pathogens and pests. The Sainsbury Laboratory, the John Innes Centre and the Norwich Bioscience Institutes have"
+attachments: []
+tags:
+  - "genomics"
+  - "감자"
+fetched_at: "2026-12-11T20:05:00+09:00"
+---
+# Open-Access Atlas Helps Researchers Search for Disease Resistance in Crops
+
+The Bifrost Dataset and Atlas give researchers a way to search for plant immune receptors that could help crops recognise pathogens and pests. The Sainsbury Laboratory, the John Innes Centre and the Norwich Bioscience Institutes have released the Bifrost Dataset and Atlas, an open-access resource for identifying candidate disease resistance genes from genome sequences. The release includes 757,597 predictions generated with AlphaFold 3, an interactive browser-based atlas, 14 datasets on Harvard Dataverse and open-source software on GitHub. It comes less than a year after Bifrost launched with $2 million from Google.org’s AI for Science Fund. Matching Plant Receptors to Pathogen and Pest Proteins Plants use immune receptors known as NLRs to detect proteins called effectors that pathogens and pests use during an attack. Some NLRs carry fragments of plant proteins that act as molecular bait, helping the receptor detect an effector. Finding out which receptor recognises which effector can take years of genetic mapping, cloning and screening. Bifrost uses structural predictions to help researchers narrow that search. The team surveyed 756 plant genomes and reference proteomes and identified 2,811 receptor domains across 343 plant species. The dataset covers predicted interactions with proteins from 20 pathogen and pest species, including the organisms that cause potato late blight and lettuce downy mildew, as well as cyst nematodes, aphids and plant viruses. Putting the Predictions in a Web Browser Researchers can use the Bifrost Atlas to filter predictions by species, protein domain or confidence score, search protein sequences and download models for further study. The atlas gives labs access to the results without needing their own high-performance computing infrastructure, according to a press release. Professor Dan MacLean, head of bioinformatics at The Sainsbury Laboratory, said, “High Performance Computing is a hard prerequisite to generating results like these, the on-site data centre, the expertise of the people in RC who run it daily and the ability we get from that set up to make agile expansion into cloud compute when needed is vital to making these advances.” Extending the Search to Insect Pests Collaboration with the John Innes Centre brought proteins from the green peach aphid into the dataset. The insect damages crops directly and spreads plant viruses. Professor Saskia Hogenhout, group leader in the Department of Crop Genetics at the John Innes Centre, said, “Insect pests such as aphids not only damage crops directly but also transmit devastating plant viruses. Integrating curated aphid effector and salivary protein datasets into Bifrost alongside oomycetes, nematodes, and viruses opens exciting new avenues to search for immune receptors targeting a much broader spectrum of agricultural threats.” From Predictions to Lab Tests The predictions give researchers candidates to test. Laboratory work is needed to establish whether a predicted interaction triggers an immune response or improves disease resistance in a plant. The team also found that different confidence measures can rank the same pairs quite differently. Researchers at The Sainsbury Laboratory and the John Innes Centre are refining those scores and testing candidates. By releasing the data and software now, the team gives other labs a head start on evaluating candidates in their own plant systems.
+
+## Original
+
+- [원문 링크](https://www.seedworld.com/europe/2026/12/10/bifrost-dataset-atlas-plant-disease-resistance/)
