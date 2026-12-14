@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/us/2026/12/08/a-peek-inside-asta-fcsc-live-from-
 summary: "The ASTA Field Crop Seed Convention is bringing more than 1,000 seed industry professionals together in Chicago for networking, business discussions and industry updates."
 attachments: []
 tags: []
-fetched_at: "2026-12-11T20:05:13+09:00"
+fetched_at: "2026-12-14T18:39:10+09:00"
 ---
 # A Peek Inside ASTA FCSC: Live From Chicago
 

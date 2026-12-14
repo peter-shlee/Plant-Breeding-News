@@ -11,57 +11,65 @@ source: "seedworld"
 
 ## 2026-12
 
+- **[Spain Maps Plant Genome-Editing Research Across 43 Species](../../items/seedworld/2026/12/https_www.seedworld.com_p_128949.md)**
+  - 2026-12-12 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128949.md) · [원문](https://www.seedworld.com/europe/2026/12/12/new-genomic-techniques-spain-plant-research/)
+  - The country’s first database of plant research using new genomic techniques brings together 18 research centres and universities working on everything from tomatoes and potatoes to grapevines and cor…
+
+- **[Europe’s Protein Paradox: Can Plant Breeding Change the Equation?](../../items/seedworld/2026/12/https_www.seedworld.com_p_129022.md)**
+  - 2026-12-11 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129022.md) · [원문](https://www.seedworld.com/europe/2026/12/11/europe-protein-crops-plant-breeding/)
+  - Europe wants to grow more of its own plant protein, yet its livestock sector still relies heavily on imported soya, much of it from genetically modified crops. That dependence raises a question for t…
+
 - **[Quinoa Trials Identify Traits for Breeding Heat- and Drought-Tolerant Crops](../../items/seedworld/2026/12/https_www.seedworld.com_p_128946.md)**
   - 2026-12-11 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128946.md) · [원문](https://www.seedworld.com/europe/2026/12/11/quinoa-breeding-drought-heat-salinity-tolerance/)
-  - Researchers screened more than 250 quinoa lines for tolerance to drought, heat and salinity. The findings are guiding breeding for marginal soils, with some lines already being grown in North Africa.
+  - Quinoa breeding could help expand crop production in regions facing drought, heat and salinity. Researchers at the University of Hohenheim screened more than 250 quinoa genotypes through the Quinoa4M…
 
 - **[New Farmer-Led Breeding Organization Aims to Strengthen Canada’s Cereal Research System](../../items/seedworld/2026/12/https_www.seedworld.com_p_129019.md)**
   - 2026-12-11 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129019.md) · [원문](https://www.seedworld.com/canada/2026/12/10/prairie-genetics-wheat-barley-breeding-canada/)
-  - Prairie Genetics will address gaps in Western Canada’s plant breeding system while pursuing collaboration with Agriculture and Agri-Food Canada. The Canadian Wheat Research Coalition (CWRC) and Canad…
+  - Prairie Genetics will address gaps in Western Canada’s plant breeding system while pursuing collaboration with Agriculture and Agri-Food Canada The post New Farmer-Led Breeding Organization Aims to S…
 
 - **[Seed World U.S. Advocate of the Year Fights for the Future of the U.S. Seed Industry](../../items/seedworld/2026/12/https_www.seedworld.com_p_129014.md)**
   - 2026-12-11 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129014.md) · [원문](https://www.seedworld.com/us/2026/12/10/sam-crowell-advocate-of-the-year/)
-  - ASTA’s Sam Crowell understands both the science of seed and the complexities of keeping it moving around the world. Years of research and millions of dollars invested in better seed can be put at ris…
+  - ASTA’s Sam Crowell is Seed World US Advocate of the Year, recognized for his work navigating international seed trade, securing tariff exemptions and ensuring policymakers understand the complexities…
 
 - **[Open-Access Atlas Helps Researchers Search for Disease Resistance in Crops](../../items/seedworld/2026/12/https_www.seedworld.com_p_128940.md)**
   - 2026-12-10 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128940.md) · [원문](https://www.seedworld.com/europe/2026/12/10/bifrost-dataset-atlas-plant-disease-resistance/)
-  - The Bifrost Dataset and Atlas give researchers a way to search for plant immune receptors that could help crops recognise pathogens and pests. The Sainsbury Laboratory, the John Innes Centre and the…
+  - The Bifrost Dataset and Atlas gives plant researchers open access to more than 757,000 AI-generated protein interaction predictions. Developed by The Sainsbury Laboratory and partners, the resource c…
 
 - **[What’s Next for Canadian Plant Breeding? | On The Brink: Wrap Up](../../items/seedworld/2026/12/https_www.seedworld.com_p_128859.md)**
   - 2026-12-10 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128859.md) · [원문](https://www.seedworld.com/canada/on-the-brink/2026/12/09/whats-next-canadian-plant-breeding-on-the-brink-wrapup/)
-  - Canadian plant breeding is on the brink. The industry is ready to step into what’s next.
+  - Across 40 episodes of On The Brink, Seed World asked farmers, breeders and others across the value chain what Canada’s plant breeding system needs to deliver next. The post What’s Next for Canadian P…
 
 - **[U.S. Seed 2027 Outlook with Dan Basse](../../items/seedworld/2026/12/https_www.seedworld.com_p_129001.md)**
   - 2026-12-10 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129001.md) · [원문](https://www.seedworld.com/us/2026/12/09/dan-basse-2027-us-seed-industry-outlook/)
-  - Could 2027 bring better margins for U.S. farmers?
+  - Agricultural economist Dan Basse shares his 2027 outlook for the U.S. seed industry, exploring farm profitability, Chinese crop demand, anticipated acreage shifts, global weather patterns and emergin…
 
 - **[Winning the First Weeks Against Pythium](../../items/seedworld/2026/12/https_www.seedworld.com_p_128997.md)**
   - 2026-12-10 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128997.md) · [원문](https://www.seedworld.com/us/2026/12/09/pythium-seed-treatment-biology-chemistry/)
-  - Few things frustrate a grower more than a thin, uneven stand. Pythium does much of its damage early, often in cool, wet soils in the days after planting, and by the time anyone walks the field to cou…
+  - Recent field trials from Jord Bioscience demonstrate how microbial inoculants can complement conventional Pythium seed treatment programs. By harnessing microbial interactions, these biological solut…
 
 - **[Your Breeding Records Put to Work](../../items/seedworld/2026/12/https_www.seedworld.com_p_128994.md)**
   - 2026-12-10 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128994.md) · [원문](https://www.seedworld.com/canada/2026/12/09/plant-breeding-software-abs-breeding/)
-  - Developing a new plant variety takes more than selecting two parent plants and making a cross. It involves generations of selection, testing and evaluation, with every decision contributing to the fi…
+  - Managing thousands of plants and generations of breeding data can be challenging. ABS Breeding, a plant breeding software solution from Agro Business Solutions, helps breeders centralise records, tra…
 
 - **[Success Starts at the Source: Why Parent Seed Matters to Canola Growers](../../items/seedworld/2026/12/https_www.seedworld.com_p_128991.md)**
   - 2026-12-10 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128991.md) · [원문](https://www.seedworld.com/canada/2026/12/09/canola-parent-seed-growers/)
-  - Parent seed is the foundation of DEKALB hybrid canola seed, and it can surprise people to learn that virtually all canola parent seed production for Bayer Crop Science originates at — or is coordinat…
+  - Canola parent seed is the foundation of every DEKALB hybrid. Bayer Crop Science's Cranbrook, British Columbia, operation uses geographic isolation, strict production standards and carefully managed s…
 
 - **[EyeConic® Seed Corn Sorter: A New Era of Precision Seed Processing](../../items/seedworld/2026/12/https_www.seedworld.com_p_128984.md)**
   - 2026-12-09 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128984.md) · [원문](https://www.seedworld.com/us/2026/12/09/eyeconic-seed-corn-sorter/)
-  - seed producers continue to face increasing demands for quality, consistency, and efficiency, advancements in sorting technology are becoming essential to modern seed corn operations.
+  - Magnuson CCM's EyeConic® Seed Corn Sorter combines advanced digital imaging, patented lighting technology and flexible sorting capabilities to improve seed quality, processing efficiency and operatio…
 
 - **[The Future of Food Innovation Starts With What We Already Grow](../../items/seedworld/2026/12/https_www.seedworld.com_p_128968.md)**
   - 2026-12-09 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128968.md) · [원문](https://www.seedworld.com/canada/2026/12/09/canadian-food-innovation-seed-industry/)
-  - Four Canadian innovators are demonstrating how overlooked knowledge, emerging technologies and unconventional thinking could unlock new opportunities for agriculture and the seed industry.
+  - Four Canadian innovators are demonstrating how overlooked knowledge, emerging technologies and unconventional thinking could unlock new opportunities The post The Future of Food Innovation Starts Wit…
 
 - **[The U.S. Seed Sector Chooses Its 2026 Insider of the Year](../../items/seedworld/2026/12/https_www.seedworld.com_p_128956.md)**
   - 2026-12-09 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128956.md) · [원문](https://www.seedworld.com/us/2026/12/09/iowa-state-2026-seed-world-insider-year/)
-  - What expertise did seed industry professionals seek out most in 2026? This year’s winner brings a fresh perspective to some of the most consequential decisions seed companies make.
+  - Iowa State University’s Seed Science Center has been named the 2026 Seed World Insider of the Year, leading both overall readership and individual article performance while demonstrating the value of…
 
 - **[Could Blocking Plant Variety Protection Harm Farmers?](../../items/seedworld/2026/12/https_www.seedworld.com_p_128916.md)**
   - 2026-12-09 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128916.md) · [원문](https://www.seedworld.com/europe/2026/12/09/blocking-plant-variety-protection-farmers/)
-  - Opposition to plant breeders’ rights could discourage investment and prevent improved varieties from reaching farmers. Evidence from several countries raises important questions.
+  - Opposition to plant variety protection could have unintended consequences for farmers. International evidence suggests that effective breeders' rights can encourage investment, stimulate plant breedi…
 
 - **[How the Pace of Spikelet Formation Shapes Barley Grain Number](../../items/seedworld/2026/12/https_www.seedworld.com_p_128935.md)**
   - 2026-12-09 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128935.md) · [원문](https://www.seedworld.com/europe/2026/12/08/barley-grain-number-sif-gene-research/)
@@ -285,43 +293,3 @@ source: "seedworld"
 - **[Hyperspectral Imaging Could Help Wheat Breeders Select for Resilience](../../items/seedworld/2026/11/https_www.seedworld.com_p_128597.md)**
   - 2026-11-16 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128597.md) · [원문](https://www.seedworld.com/europe/2026/11/16/hyperspectral-imaging-wheat-breeding/)
   - Hyperspectral imaging could help wheat breeders identify promising varieties faster by measuring plant traits that are difficult to assess across large field trials. CSIRO's AcceleTraitPlus project i…
-
-- **[Crop Residue Removal for Bioenergy Could Put Farmland Biodiversity at Risk](../../items/seedworld/2026/11/https_www.seedworld.com_p_128594.md)**
-  - 2026-11-13 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128594.md) · [원문](https://www.seedworld.com/europe/2026/11/13/crop-residue-management-farmland-biodiversity/)
-  - Crop residue management could play an important role in protecting farmland biodiversity as Europe increases renewable energy production. New research from the University of Surrey found that cereal…
-
-- **[The Hidden Cost of Slow Crop Variety Adoption in Canada](../../items/seedworld/2026/11/https_www.seedworld.com_p_128606.md)**
-  - 2026-11-13 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128606.md) · [원문](https://www.seedworld.com/canada/2026/11/12/canadian-agriculture-innovation-risks/)
-  - New Saskatchewan research suggests farmers could be missing opportunities to improve profitability by sticking with older crop varieties The post The Hidden Cost of Slow Crop Variety Adoption in Cana…
-
-- **[What Does Being “BRAVE” Look Like in 2026?](../../items/seedworld/2026/11/https_www.seedworld.com_p_128591.md)**
-  - 2026-11-13 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128591.md) · [원문](https://www.seedworld.com/us/2026/11/12/what-does-being-brave-look-like-in-2026-2/)
-  - Courage in leadership isn't always about bold decisions. Sometimes it's asking an uncomfortable question or making sure a quiet voice gets heard.
-
-- **[What Does Being “BRAVE” Look Like in 2026?](../../items/seedworld/2026/11/https_www.seedworld.com_p_128588.md)**
-  - 2026-11-13 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128588.md) · [원문](https://www.seedworld.com/europe/2026/11/12/what-does-being-brave-look-like-in-2026/)
-  - Courage in leadership isn't always about bold decisions. Sometimes it's asking an uncomfortable question or making sure a quiet voice gets heard.
-
-- **[What Does Being “BRAVE” Look Like in 2026?](../../items/seedworld/2026/11/https_www.seedworld.com_p_128585.md)**
-  - 2026-11-13 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128585.md) · [원문](https://www.seedworld.com/canada/2026/11/12/courage-in-leadership-seed-industry/)
-  - Courage in leadership isn't always about bold decisions. Sometimes it's asking an uncomfortable question or making sure a quiet voice gets heard.
-
-- **[Euroseeds InnovAction Stage Showcases Seed Innovation](../../items/seedworld/2026/11/https_www.seedworld.com_p_128581.md)**
-  - 2026-11-13 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128581.md) · [원문](https://www.seedworld.com/europe/2026/11/12/euroseeds-innovaction-stage-seed-innovation/)
-  - The Euroseeds InnovAction Stage at the 2026 congress in Valencia gave innovators an opportunity to showcase emerging seed technologies, earn recognition and connect with potential customers and partn…
-
-- **[Rethinking Seed Finishing for the Next Generation of Seed Treatment](../../items/seedworld/2026/11/https_www.seedworld.com_p_128576.md)**
-  - 2026-11-13 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128576.md) · [원문](https://www.seedworld.com/us/2026/11/12/seed-finishing-next-generation-seed-treatments/)
-  - As seed treatment technologies become more complex, seed finishing plays an increasingly important role in dust control, drying, flowability and plantability. Syensqo explores how advanced finishing…
-
-- **[Plant Breeding Keeps Advancing. Why Aren’t Farmers Switching Varieties?](../../items/seedworld/2026/11/https_www.seedworld.com_p_128570.md)**
-  - 2026-11-13 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128570.md) · [원문](https://www.seedworld.com/canada/2026/11/12/crop-variety-adoption-seed-genetics-revenue/)
-  - Researchers have identified a massive gap between plant breeding innovation and on-farm adoption, raising questions about how to get improved genetics into farmers' hands The post Plant Breeding Keep…
-
-- **[CPVO Opens New Headquarters in Angers](../../items/seedworld/2026/11/https_www.seedworld.com_p_128560.md)**
-  - 2026-11-12 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128560.md) · [원문](https://www.seedworld.com/europe/2026/11/12/cpvo-headquarters-angers-france/)
-  - The Community Plant Variety Office has inaugurated its new CPVO headquarters in Angers, France, bringing staff together in one location. European and French officials attended the ceremony, highlight…
-
-- **[Plant Immune Memory Offers New Potential for Crop Breeding](../../items/seedworld/2026/11/https_www.seedworld.com_p_128564.md)**
-  - 2026-11-12 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128564.md) · [원문](https://www.seedworld.com/europe/2026/11/12/plant-immune-memory-crop-breeding/)
-  - Researchers at the University of Sheffield have uncovered how plant immune memory can persist while protecting genome stability. The findings, alongside early results in rice, point to potential appl…

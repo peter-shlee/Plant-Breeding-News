@@ -11,6 +11,12 @@ source: "nics"
 
 ## 2026-12
 
+- **[잦은 비로 파종·아주심기 늦어져, 다음 농사는 ‘땅속배수’로 준비](../../items/nics/2026/12/944842.md)**
+  - 2026-12-14 · [읽기](../../items/nics/2026/12/944842.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944842)
+
+- **[“모내기 전 잡초 싹!”, 농촌진흥청 비선택성 제초제 사용 규정 개선했다!](../../items/nics/2026/12/944841.md)**
+  - 2026-12-14 · [읽기](../../items/nics/2026/12/944841.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944841)
+
 - **[‘청년농업인 식량산업포럼 성과공유 전진대회’ 개최](../../items/nics/2026/12/944840.md)**
   - 2026-12-11 · [읽기](../../items/nics/2026/12/944840.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944840)
 
@@ -34,6 +40,3 @@ source: "nics"
 
 - **[농촌 자원 ‘왕겨’, 발효식품 원료로 등재](../../items/nics/2026/12/944712.md)**
   - 2026-12-01 · [읽기](../../items/nics/2026/12/944712.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944712)
-
-- **[농촌진흥청, 국산밀 산업 활성화… 생산·가공·소비 현장 목소리 듣다](../../items/nics/2026/12/944710.md)**
-  - 2026-12-01 · [읽기](../../items/nics/2026/12/944710.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944710)
