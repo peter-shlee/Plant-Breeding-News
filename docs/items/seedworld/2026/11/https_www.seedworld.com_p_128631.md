@@ -9,7 +9,7 @@ summary: "NGO campaigns against agricultural innovation can prevent farmers from
 attachments: []
 tags:
   - "벼"
-fetched_at: "2026-12-14T18:39:10+09:00"
+fetched_at: "2026-12-16T18:35:54+09:00"
 ---
 # When NGOs Block Agricultural Innovation, Farmers Pay the Price
 

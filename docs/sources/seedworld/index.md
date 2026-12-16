@@ -11,13 +11,25 @@ source: "seedworld"
 
 ## 2026-12
 
+- **[Local Expertise, Growing Alongside You](../../items/seedworld/2026/12/https_www.seedworld.com_p_129029.md)**
+  - 2026-12-15 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129029.md) · [원문](https://www.seedworld.com/canada/2026/12/15/local-expertise-growing-alongside-you/)
+  - At SeedNet, we are committed to providing farmers with high-quality seed that supports success in your fields. Our retail seed farms have hands-on experience with the varieties we offer, so every rec…
+
+- **[Wild Barley Genomes Reveal Untapped Diversity for Crop Breeding](../../items/seedworld/2026/12/https_www.seedworld.com_p_129006.md)**
+  - 2026-12-15 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129006.md) · [원문](https://www.seedworld.com/europe/2026/12/15/barley-pan-genome-genetic-diversity-breeding/)
+  - The first pan-genome to span the barley genus traces how cultivated barley and its wild relatives evolved and gives breeders a resource to search for traits that could help crops withstand drought, p…
+
+- **[What I Wish Every Seed Grower Knew](../../items/seedworld/2026/12/https_www.seedworld.com_p_128887.md)**
+  - 2026-12-14 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128887.md) · [원문](https://www.seedworld.com/canada/2026/12/14/seed-testing-beyond-germination/)
+  - If I could give everyone in the seed industry something heading into the holidays, it would be a better understanding of the information they already have at their fingertips.
+
 - **[Spain Maps Plant Genome-Editing Research Across 43 Species](../../items/seedworld/2026/12/https_www.seedworld.com_p_128949.md)**
   - 2026-12-12 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128949.md) · [원문](https://www.seedworld.com/europe/2026/12/12/new-genomic-techniques-spain-plant-research/)
-  - The country’s first database of plant research using new genomic techniques brings together 18 research centres and universities working on everything from tomatoes and potatoes to grapevines and cor…
+  - Spain's nGENIA project has launched the country's first map of plant research using new genomic techniques. Coordinated by the Centre for Research in Agricultural Genomics, the initiative brings toge…
 
 - **[Europe’s Protein Paradox: Can Plant Breeding Change the Equation?](../../items/seedworld/2026/12/https_www.seedworld.com_p_129022.md)**
   - 2026-12-11 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129022.md) · [원문](https://www.seedworld.com/europe/2026/12/11/europe-protein-crops-plant-breeding/)
-  - Europe wants to grow more of its own plant protein, yet its livestock sector still relies heavily on imported soya, much of it from genetically modified crops. That dependence raises a question for t…
+  - Seed World Europe columnist Franco Brazzabeni examines Europe’s dependence on imported soya and how plant breeding, investment and agricultural policy could make protein crops a more competitive opti…
 
 - **[Quinoa Trials Identify Traits for Breeding Heat- and Drought-Tolerant Crops](../../items/seedworld/2026/12/https_www.seedworld.com_p_128946.md)**
   - 2026-12-11 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128946.md) · [원문](https://www.seedworld.com/europe/2026/12/11/quinoa-breeding-drought-heat-salinity-tolerance/)
@@ -289,7 +301,3 @@ source: "seedworld"
 - **[Connections and Opportunities Draw Exhibitors to Euroseeds 2026](../../items/seedworld/2026/11/https_www.seedworld.com_p_128614.md)**
   - 2026-11-17 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128614.md) · [원문](https://www.seedworld.com/europe/2026/11/16/euroseeds-congress-2026-exhibitors-valencia/)
   - At Euroseeds Congress 2026 in Valencia, seed companies, innovators and technology providers came together to showcase products, build relationships and explore new opportunities.
-
-- **[Hyperspectral Imaging Could Help Wheat Breeders Select for Resilience](../../items/seedworld/2026/11/https_www.seedworld.com_p_128597.md)**
-  - 2026-11-16 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128597.md) · [원문](https://www.seedworld.com/europe/2026/11/16/hyperspectral-imaging-wheat-breeding/)
-  - Hyperspectral imaging could help wheat breeders identify promising varieties faster by measuring plant traits that are difficult to assess across large field trials. CSIRO's AcceleTraitPlus project i…

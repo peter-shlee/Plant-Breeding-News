@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/canada/2026/12/09/plant-breeding-software-abs-br
 summary: "Managing thousands of plants and generations of breeding data can be challenging. ABS Breeding, a plant breeding software solution from Agro Business Solutions, helps breeders centralise records, trace parent lines, manage field"
 attachments: []
 tags: []
-fetched_at: "2026-12-14T18:39:10+09:00"
+fetched_at: "2026-12-16T18:35:54+09:00"
 ---
 # Your Breeding Records Put to Work
 

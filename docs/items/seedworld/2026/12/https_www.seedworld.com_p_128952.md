@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/us/2026/12/08/seed-industry-outlook-2027/"
 summary: "Agricultural economist Dan Basse sees signs of a commodity market recovery in 2027. From shifting crop acres and emerging global markets to artificial intelligence and regulatory bottlenecks, he identifies seven developments that could"
 attachments: []
 tags: []
-fetched_at: "2026-12-14T18:39:10+09:00"
+fetched_at: "2026-12-16T18:35:54+09:00"
 ---
 # Seed Industry Outlook: Dan Basse’s 7 Takeaways for 2027
 

@@ -5,7 +5,15 @@
 <link>https://peter-shlee.github.io/Plant-Breeding-News/podcast/</link>
 <description>AI가 선별하고 낭독하는 식물 육종·종자·품종 주간 뉴스</description>
 <language>ko-kr</language>
-<lastBuildDate>Mon, 14 Dec 2026 09:41:16 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 09:38:00 +0000</lastBuildDate>
+<item>
+<title>지식재산권부터 야생 보리 범유전체까지, 식물 육종 최신 동향</title>
+<description>식물품종보호제도가 농가에 미치는 영향, 야생 보리 범유전체 분석, 퀴노아의 기후변화 대응 육종, 캐나다 농가 주도 육종 기구 프레리 제네틱스의 출범을 다룹니다.</description>
+<link>https://peter-shlee.github.io/Plant-Breeding-News/podcast/2026-12-16.html</link>
+<guid>https://peter-shlee.github.io/Plant-Breeding-News/podcast/2026-12-16.html</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+<enclosure url="https://peter-shlee.github.io/Plant-Breeding-News/podcast/2026-12-16.mp3" length="1993388" type="audio/mpeg" />
+</item>
 <item>
 <title>AI 빅데이터 혁신부터 소비 트렌드 맞춤형 육종까지</title>
 <description>2045년 인공지능이 바꿀 디지털 육종의 미래와 현장 육종가의 역할, 글로벌 종자 기업 GDM의 미국 옥수수 시장 도전과 고속 유전적 개량 전략, 그리고 소비자 영양 트렌드 변화에 따른 최신 식물 육종 방향을 다룹니다.</description>
@@ -157,14 +165,6 @@
 <guid>https://peter-shlee.github.io/Plant-Breeding-News/podcast/2026-07-22.html</guid>
 <pubDate>Wed, 22 Jul 2026 00:00:00 +0900</pubDate>
 <enclosure url="https://peter-shlee.github.io/Plant-Breeding-News/podcast/2026-07-22.mp3" length="2150445" type="audio/mpeg" />
-</item>
-<item>
-<title>혁신과 규제, 그리고 기후 변화에 대응하는 미래 식물 육종</title>
-<description>육종 기술의 통합 패러다임, 유럽의 새로운 NGT 규제 논쟁, 켄에이비스 콩 유전자원의 가치, 그리고 기후 변화가 콩 품질에 미치는 복합적인 영향에 대해 알아봅니다.</description>
-<link>https://peter-shlee.github.io/Plant-Breeding-News/podcast/2026-07-01.html</link>
-<guid>https://peter-shlee.github.io/Plant-Breeding-News/podcast/2026-07-01.html</guid>
-<pubDate>Wed, 01 Jul 2026 00:00:00 +0900</pubDate>
-<enclosure url="https://peter-shlee.github.io/Plant-Breeding-News/podcast/2026-07-01.mp3" length="2914221" type="audio/mpeg" />
 </item>
 </channel>
 </rss>

@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/europe/2026/12/01/agricultural-research-partners
 summary: "Agricultural research partnerships can help new crop varieties and technologies reach farmers, but their contributions are often poorly documented. A review of 261 CGIAR projects found that research reports rarely connected collaboration"
 attachments: []
 tags: []
-fetched_at: "2026-12-14T18:39:10+09:00"
+fetched_at: "2026-12-16T18:35:54+09:00"
 ---
 # How Do Partnerships Help Agricultural Innovations Reach More Farmers?
 

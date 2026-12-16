@@ -1,0 +1,128 @@
+{
+  "title": "지식재산권부터 야생 보리 범유전체까지, 식물 육종 최신 동향",
+  "shortDescription": "식물품종보호제도가 농가에 미치는 영향, 야생 보리 범유전체 분석, 퀴노아의 기후변화 대응 육종, 캐나다 농가 주도 육종 기구 프레리 제네틱스의 출범을 다룹니다.",
+  "releasedDate": "2026-12-16",
+  "rangeStart": "2026-12-09",
+  "rangeEnd": "2026-12-16",
+  "staticRelease": true,
+  "models": {
+    "script": "gemini-3.5-flash",
+    "tts": "gemini-3.1-flash-tts-preview"
+  },
+  "generation": {
+    "scriptStatus": "ok",
+    "audioStatus": "ok"
+  },
+  "audio": {
+    "url": "2026-12-16.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 249.08,
+    "bytes": 1993388,
+    "synthesisMode": "multi_speaker",
+    "ttsModel": "gemini-3.1-flash-tts-preview"
+  },
+  "selectedItems": [
+    {
+      "idx": 1,
+      "date": "2026-12-09",
+      "source": "seedworld",
+      "title": "Could Blocking Plant Variety Protection Harm Farmers?",
+      "itemPath": "items/seedworld/2026/12/https_www.seedworld.com_p_128916.md",
+      "originalUrl": "https://www.seedworld.com/europe/2026/12/09/blocking-plant-variety-protection-farmers/",
+      "reason": "식물품종보호제도(PVP)가 농가의 신품종 접근성과 투자 유치에 미치는 영향을 조명함."
+    },
+    {
+      "idx": 2,
+      "date": "2026-12-15",
+      "source": "seedworld",
+      "title": "Wild Barley Genomes Reveal Untapped Diversity for Crop Breeding",
+      "itemPath": "items/seedworld/2026/12/https_www.seedworld.com_p_129006.md",
+      "originalUrl": "https://www.seedworld.com/europe/2026/12/15/barley-pan-genome-genetic-diversity-breeding/",
+      "reason": "보리 속 전체를 아우르는 최초의 범유전체 완성으로 내건성·내병성 육종 자원 확보."
+    },
+    {
+      "idx": 3,
+      "date": "2026-12-11",
+      "source": "seedworld",
+      "title": "Quinoa Trials Identify Traits for Breeding Heat- and Drought-Tolerant Crops",
+      "itemPath": "items/seedworld/2026/12/https_www.seedworld.com_p_128946.md",
+      "originalUrl": "https://www.seedworld.com/europe/2026/12/11/quinoa-breeding-drought-heat-salinity-tolerance/",
+      "reason": "250여 퀴노아 계통 평가를 통해 야간 증산작용 등 극한 환경 적응 지표 발굴."
+    },
+    {
+      "idx": 5,
+      "date": "2026-12-11",
+      "source": "seedworld",
+      "title": "New Farmer-Led Breeding Organization Aims to Strengthen Canada’s Cereal Research System",
+      "itemPath": "items/seedworld/2026/12/https_www.seedworld.com_p_129019.md",
+      "originalUrl": "https://www.seedworld.com/canada/2026/12/10/prairie-genetics-wheat-barley-breeding-canada/",
+      "reason": "농가가 직접 투자하고 운영하는 캐나다의 새로운 서부 곡물 육종 기구 설립."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "재석",
+      "text": "안녕하세요! 식물 육종 뉴스 팟캐스트에 오신 여러분을 환영합니다. 저는 진행을 맡은 재석이고, 오늘도 식물 육종 분야의 매력적인 최신 연구와 정책 소식을 전달해 드리겠습니다. 민아 님, 반갑습니다."
+    },
+    {
+      "speaker": "민아",
+      "text": "안녕하세요, 재석 님! 이번 주에도 유전체 분석부터 현장 육종 정책까지 흥미로운 소식들이 가득합니다. 특히 법적 제도가 육종 혁신에 미치는 영향과 최첨단 범유전체 연구가 눈에 띄네요."
+    },
+    {
+      "speaker": "재석",
+      "text": "네, 먼저 지식재산권과 관련된 소식부터 살펴보겠습니다. 일각에서는 식물품종보호제도, 즉 PVP 제도가 농민의 종자 자율권을 침해한다는 주장을 하기도 하는데요. 실제 산업 현장에서는 이 제도를 어떻게 바라보고 있나요?"
+    },
+    {
+      "speaker": "민아",
+      "text": "품종보호제도가 미비하면 육종가들이 신품종을 해당 국가에 출시하기 주저하게 됩니다. 실제로 캐나다는 UPOV 1991 조약을 도입한 이후 품종보호 출원이 35퍼센트나 증가하고 글로벌 기업의 투자도 늘었습니다. 적절한 보호 장치가 오히려 농가에 우수한 신품종을 빠르게 보급하는 발판이 되는 셈이죠."
+    },
+    {
+      "speaker": "재석",
+      "text": "보호제도가 농가의 신품종 선택권을 넓혀준다는 점이 흥미롭네요. 다음으로 네이처 지에 발표된 보리 유전체 연구 소식으로 넘어가 볼까요? 보리 속 전체를 분석한 최초의 범유전체가 완성되었다고 들었습니다."
+    },
+    {
+      "speaker": "민아",
+      "text": "맞습니다. 국제 연구진이 야생 보리 종들의 전체 유전체를 해독하여 보리 속 범유전체(Pan-genome)를 구축했습니다. 종간 교잡을 통해 이입된 유전자들이 보리의 환경 적응에 기여했음을 확인했는데요. 이로써 가뭄이나 병충해에 강한 유전자 자원을 대거 발굴할 수 있는 길이 열렸습니다."
+    },
+    {
+      "speaker": "재석",
+      "text": "야생 보리에 숨겨진 유전적 다변성이 현대 재배종의 한계를 극복하는 열쇠가 되는군요! 특히 스코틀랜드 같은 보리 주요 생산지에서는 이 연구가 현장 육종에 즉각 활용될 수 있겠네요."
+    },
+    {
+      "speaker": "민아",
+      "text": "네, 스코틀랜드의 국제보리연구소 등 연구기관들이 적극 참여하고 있습니다. 개화 시기나 초형을 조절하는 유전자 영역을 정밀하게 파악할 수 있어, 기후변화에 맞춘 맞춤형 보리 품종 개발이 훨씬 빨라질 전망입니다."
+    },
+    {
+      "speaker": "재석",
+      "text": "기후변화 대응 이야기라면 퀴노아 육종 프로젝트인 Quinoa4Med 연구도 빼놓을 수 없죠. 250개가 넘는 퀴노아 계통을 평가해 내건성 및 내염성 특성을 찾아냈다고 하더군요."
+    },
+    {
+      "speaker": "민아",
+      "text": "독일 호엔하임 대학교 연구진이 주도한 이 프로젝트는 고산지대와 해안가 계통의 유전적 차이를 분석했습니다. 재밌는 점은 야간에 수분 방출량이 많은 계통이 극심한 가뭄에서도 잘 견딘다는 사실을 발견한 것입니다. 또한 퀴노아 짚을 포장재로 재활용하거나 사포닌을 줄이는 가공 연구도 병행되어 농가 소득 향상에 도움을 줄 것입니다."
+    },
+    {
+      "speaker": "재석",
+      "text": "생리적 특성을 육종 지표로 활용하는 아이디어가 돋보입니다. 마지막으로 캐나다에서 전해진 농가 주도형 육종 기구 '프레리 제네틱스' 출범 소식도 짚어볼까요?"
+    },
+    {
+      "speaker": "민아",
+      "text": "캐나다 밀·보리 연구 연합이 4만 9천 명 이상의 농가를 대변하여 비영리 기구인 프레리 제네틱스를 설립했습니다. 공공 연구기관인 캐나다 농무농식품부(AAFC)의 기초 유전자원 연구를 바탕으로, 농가가 직접 요구하는 품종을 개발하고 검증하는 체계입니다."
+    },
+    {
+      "speaker": "재석",
+      "text": "농민들이 직접 자금을 투입하고 경영에 참여하면서, 인증 종자 로열티 등을 재투자하는 구조군요. 공공 육종의 한계를 보완하고 현장 수요를 빠르게 반영할 수 있는 매우 실용적인 모델로 보입니다."
+    },
+    {
+      "speaker": "민아",
+      "text": "맞습니다. 공공 연구와 농민의 정당한 지분 참여가 결합하면 시장 경쟁력과 농가 수익성이 모두 향상될 수 있습니다. 선진적인 종자 유통 및 육종 생태계를 구축하는 훌륭한 모범 사례라고 할 수 있습니다."
+    },
+    {
+      "speaker": "재석",
+      "text": "오늘 다룬 내용을 돌아보니 품종보호제도부터 범유전체 분석, 퀴노아의 내건성 육종, 그리고 농가 주도형 육종 시스템까지 육종 산업의 지평이 다각도로 넓어지고 있음을 느낍니다."
+    },
+    {
+      "speaker": "민아",
+      "text": "네, 기술 혁신뿐만 아니라 법적 기반과 농가의 주도적 역할이 함께 어우러져야 지속 가능한 농업이 가능합니다. 다음 에피소드에서도 더욱 유익하고 깊이 있는 육종 소식으로 찾아뵙겠습니다. 청취자 여러분, 감사합니다!"
+    }
+  ]
+}

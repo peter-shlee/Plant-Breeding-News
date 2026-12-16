@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/us/2026/12/09/dan-basse-2027-us-seed-industry-ou
 summary: "Agricultural economist Dan Basse shares his 2027 outlook for the U.S. seed industry, exploring farm profitability, Chinese crop demand, anticipated acreage shifts, global weather patterns and emerging opportunities for independent seed"
 attachments: []
 tags: []
-fetched_at: "2026-12-14T18:39:10+09:00"
+fetched_at: "2026-12-16T18:35:54+09:00"
 ---
 # U.S. Seed 2027 Outlook with Dan Basse
 

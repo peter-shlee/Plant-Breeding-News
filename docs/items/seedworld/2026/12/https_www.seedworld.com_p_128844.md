@@ -9,7 +9,7 @@ summary: "Innovative seed coatings can help address moisture challenges and impr
 attachments: []
 tags:
   - "phenotyping"
-fetched_at: "2026-12-14T18:39:10+09:00"
+fetched_at: "2026-12-16T18:35:54+09:00"
 ---
 # Beyond The Seed: Coatings Give Plants A Stronger Start
 
