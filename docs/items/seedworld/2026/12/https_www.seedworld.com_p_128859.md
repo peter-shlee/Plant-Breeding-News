@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/canada/on-the-brink/2026/12/09/whats-next-canadi
 summary: "Across 40 episodes of On The Brink, Seed World asked farmers, breeders and others across the value chain what Canada’s plant breeding system needs to deliver next. The post What’s Next for Canadian Plant Breeding?"
 attachments: []
 tags: []
-fetched_at: "2026-12-16T18:35:54+09:00"
+fetched_at: "2026-12-18T09:55:52+09:00"
 ---
 # What’s Next for Canadian Plant Breeding? | On The Brink: Wrap Up
 

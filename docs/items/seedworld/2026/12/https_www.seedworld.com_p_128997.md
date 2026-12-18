@@ -9,7 +9,7 @@ summary: "Recent field trials from Jord Bioscience demonstrate how microbial ino
 attachments: []
 tags:
   - "옥수수"
-fetched_at: "2026-12-16T18:35:54+09:00"
+fetched_at: "2026-12-18T09:55:52+09:00"
 ---
 # Winning the First Weeks Against Pythium
 

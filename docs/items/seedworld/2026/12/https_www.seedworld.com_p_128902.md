@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/europe/2026/12/07/licensing-platforms-plant-bree
 summary: "Speaking at the Euroseeds 2026 Congress in Valencia, Hélène Guillot and Claudia Hallebach explain how licensing platforms, patent transparency and standardised licensing terms can help seed companies of all sizes access plant breeding"
 attachments: []
 tags: []
-fetched_at: "2026-12-16T18:35:54+09:00"
+fetched_at: "2026-12-18T09:55:52+09:00"
 ---
 # How Can Plant Breeders Gain Better Access to Patented Traits?
 

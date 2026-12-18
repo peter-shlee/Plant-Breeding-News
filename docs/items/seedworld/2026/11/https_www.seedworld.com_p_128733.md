@@ -9,7 +9,7 @@ summary: "Breeders Trust has sued a West Flanders potato grower, alleging the gr
 attachments: []
 tags:
   - "감자"
-fetched_at: "2026-12-16T18:35:54+09:00"
+fetched_at: "2026-12-18T09:55:52+09:00"
 ---
 # Breeders Trust Sues Over Undeclared Farm-Saved Seed Potatoes
 

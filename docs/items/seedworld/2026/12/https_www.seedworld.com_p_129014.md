@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/us/2026/12/10/sam-crowell-advocate-of-the-year/"
 summary: "ASTA’s Sam Crowell is Seed World US Advocate of the Year, recognized for his work navigating international seed trade, securing tariff exemptions and ensuring policymakers understand the complexities of the seed industry."
 attachments: []
 tags: []
-fetched_at: "2026-12-16T18:35:54+09:00"
+fetched_at: "2026-12-18T09:55:52+09:00"
 ---
 # Seed World U.S. Advocate of the Year Fights for the Future of the U.S. Seed Industry
 

@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/europe/2026/12/10/bifrost-dataset-atlas-plant-di
 summary: "The Bifrost Dataset and Atlas gives plant researchers open access to more than 757,000 AI-generated protein interaction predictions. Developed by The Sainsbury Laboratory and partners, the resource could help scientists identify candidate"
 attachments: []
 tags: []
-fetched_at: "2026-12-16T18:35:54+09:00"
+fetched_at: "2026-12-18T09:55:52+09:00"
 ---
 # Open-Access Atlas Helps Researchers Search for Disease Resistance in Crops
 

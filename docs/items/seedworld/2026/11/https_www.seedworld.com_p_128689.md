@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/canada/2026/11/19/here-today-still-here-tomorrow
 summary: "For more than 30 years, Heads Up has navigated the changing biological crop protection market as an independent, family-owned company. Its refreshed brand reflects decades of product development, farmer relationships and a continued"
 attachments: []
 tags: []
-fetched_at: "2026-12-16T18:35:54+09:00"
+fetched_at: "2026-12-18T09:55:52+09:00"
 ---
 # Here Today, Still Here Tomorrow
 

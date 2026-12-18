@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/canada/2026/12/03/on-farm-agtech-testing-canadia
 summary: "Drone imaging, multispectral sensors and machine learning are opening new possibilities for crop research. EMILI is testing how these technologies can improve breeding decisions and farm productivity."
 attachments: []
 tags: []
-fetched_at: "2026-12-16T18:35:54+09:00"
+fetched_at: "2026-12-18T09:55:52+09:00"
 ---
 # How Agtech Could Accelerate Plant Breeding and Crop Innovation
 

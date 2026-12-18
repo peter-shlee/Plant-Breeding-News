@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/us/2026/12/09/iowa-state-2026-seed-world-insider
 summary: "Iowa State University’s Seed Science Center has been named the 2026 Seed World Insider of the Year, leading both overall readership and individual article performance while demonstrating the value of connecting seed science with business"
 attachments: []
 tags: []
-fetched_at: "2026-12-16T18:35:54+09:00"
+fetched_at: "2026-12-18T09:55:52+09:00"
 ---
 # The U.S. Seed Sector Chooses Its 2026 Insider of the Year
 

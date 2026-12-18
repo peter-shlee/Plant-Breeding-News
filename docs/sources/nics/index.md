@@ -11,6 +11,9 @@ source: "nics"
 
 ## 2026-12
 
+- **[농촌진흥청 개발 고항산화 검정콩 ‘소만’, 산업화 결실](../../items/nics/2026/12/944849.md)**
+  - 2026-12-17 · [읽기](../../items/nics/2026/12/944849.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944849)
+
 - **[잦은 비로 파종·아주심기 늦어져, 다음 농사는 ‘땅속배수’로 준비](../../items/nics/2026/12/944842.md)**
   - 2026-12-14 · [읽기](../../items/nics/2026/12/944842.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944842)
 
@@ -37,6 +40,3 @@ source: "nics"
 
 - **[농촌진흥청, 맥류 파종 지연 현장 긴급 점검…“늦파종 기술지원으로 안정 생산에 총...](../../items/nics/2026/12/944713.md)**
   - 2026-12-01 · [읽기](../../items/nics/2026/12/944713.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944713)
-
-- **[농촌 자원 ‘왕겨’, 발효식품 원료로 등재](../../items/nics/2026/12/944712.md)**
-  - 2026-12-01 · [읽기](../../items/nics/2026/12/944712.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944712)

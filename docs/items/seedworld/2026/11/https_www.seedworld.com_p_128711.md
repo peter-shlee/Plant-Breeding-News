@@ -9,7 +9,7 @@ summary: "WheatAI, a web-based tool under development at South Dakota State Univ
 attachments: []
 tags:
   - "밀"
-fetched_at: "2026-12-16T18:35:54+09:00"
+fetched_at: "2026-12-18T09:55:52+09:00"
 ---
 # WheatAI Could Speed Up Breeding and Help Farmers Assess Wheat Crops
 

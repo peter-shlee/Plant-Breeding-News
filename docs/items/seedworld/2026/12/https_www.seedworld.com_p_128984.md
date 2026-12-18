@@ -9,7 +9,7 @@ summary: "Magnuson CCM's EyeConic® Seed Corn Sorter combines advanced digital i
 attachments: []
 tags:
   - "옥수수"
-fetched_at: "2026-12-16T18:35:54+09:00"
+fetched_at: "2026-12-18T09:55:52+09:00"
 ---
 # EyeConic® Seed Corn Sorter: A New Era of Precision Seed Processing
 

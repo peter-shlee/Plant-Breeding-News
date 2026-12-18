@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/europe/2026/11/18/greenhouse-climate-control-ene
 summary: "New greenhouse climate control research at Wageningen University & Research aims to help growers reduce energy consumption while maintaining crop production and quality."
 attachments: []
 tags: []
-fetched_at: "2026-12-16T18:35:54+09:00"
+fetched_at: "2026-12-18T09:55:52+09:00"
 ---
 # Plant Monitoring Could Cut Greenhouse Energy Use While Protecting Crop Performance
 

@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/europe/2026/12/03/ai-agricultural-recruitment/"
 summary: "Artificial intelligence is reshaping agricultural recruitment, but easier applications and automated screening do not necessarily lead to better hiring decisions. De Lacy Executive explores why human judgement, specialist industry"
 attachments: []
 tags: []
-fetched_at: "2026-12-16T18:35:54+09:00"
+fetched_at: "2026-12-18T09:55:52+09:00"
 ---
 # AI is Making it Easier to Apply for Agricultural Jobs, Not Necessarily Easier to Fill Them
 

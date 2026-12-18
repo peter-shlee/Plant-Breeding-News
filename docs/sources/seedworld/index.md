@@ -11,17 +11,53 @@ source: "seedworld"
 
 ## 2026-12
 
+- **[Can Canada Modernize Variety Registration Without Sacrificing What Works?](../../items/seedworld/2026/12/https_www.seedworld.com_p_129095.md)**
+  - 2026-12-18 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129095.md) · [원문](https://www.seedworld.com/canada/2026/12/17/can-canada-modernize-variety-registration-without-sacrificing-what-works/)
+  - Could Canadian-bred crop varieties reach American farmers before Canadian producers have access to them? And can Canada accelerate the commercialization of new genetics without compromising the quali…
+
+- **[Why Winter is Regenerative Agriculture Planning Season](../../items/seedworld/2026/12/https_www.seedworld.com_p_129091.md)**
+  - 2026-12-18 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129091.md) · [원문](https://www.seedworld.com/canada/2026/12/17/why-winter-is-regenerative-agriculture-planning-season/)
+  - Now that the battle of harvest is wrapped up and days are getting shorter, this is the time to do planning for 2027 — planning pre-season to create a plan to follow in-season to reduce stress and hav…
+
+- **[Albaugh Seed Treatments: Right from the Start.](../../items/seedworld/2026/12/https_www.seedworld.com_p_129087.md)**
+  - 2026-12-18 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129087.md) · [원문](https://www.seedworld.com/us/2026/12/17/albaugh-seed-treatments-right-from-the-start-2/)
+  - When Iowa farmer Dennis Albaugh founded the company in 1979, it was more than a business venture. It was a response to a challenge he knew firsthand.
+
+- **[Jeff Reid Leaves SeCan on a Record-Setting High](../../items/seedworld/2026/12/https_www.seedworld.com_p_129072.md)**
+  - 2026-12-18 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129072.md) · [원문](https://www.seedworld.com/canada/2026/12/17/secan-at-50-building-the-future-of-canadian-plant-breeding/)
+  - SeCan’s anniversary highlights the partnerships, research investments and independent seed businesses shaping the next generation of Canadian crop varieties. SeCan General Manager Jeff Reid is hangin…
+
+- **[Why Illegal Seed Practices Hurt Farmers and Undermine Trust in Seed](../../items/seedworld/2026/12/https_www.seedworld.com_p_129062.md)**
+  - 2026-12-18 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129062.md) · [원문](https://www.seedworld.com/europe/2026/12/17/illegal-seed-practices-farmer-trust/)
+  - Illegal seed practices can sound like a legal or commercial problem: counterfeit packaging, mislabelling, theft, unauthorised commercial multiplication or seed traded outside official controls.
+
+- **[10 Years, 10 Questions: Agrality on What’s Ahead for Seed](../../items/seedworld/2026/12/https_www.seedworld.com_p_129050.md)**
+  - 2026-12-17 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129050.md) · [원문](https://www.seedworld.com/us/2026/12/16/agrality-future-of-seed-business/)
+  - A lot has changed in the seed business over the past 10 years. What’s coming in the next 10 will undoubtedly demand some pretty significant changes in how seed companies do business.
+
+- **[GDM Has Big Plans for North America](../../items/seedworld/2026/12/https_www.seedworld.com_p_129045.md)**
+  - 2026-12-17 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129045.md) · [원문](https://www.seedworld.com/us/2026/12/16/gdm-north-american-seed-market-growth/)
+  - GDM has made some bold moves in North America, and the company has plenty of ambition yet. Just how big a player does GDM intend to be in the North American market?
+
+- **[IPSA Announces Independent of the Year](../../items/seedworld/2026/12/https_www.seedworld.com_p_129041.md)**
+  - 2026-12-17 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129041.md) · [원문](https://www.seedworld.com/us/2026/12/16/sonny-beck-ipsa-independent-of-the-year-2027/)
+  - When Sonny Beck joined the family business in 1964, his family sold 3,000 bags of seed corn. Today, Beck’s Hybrids is the largest family-owned seed company in the U.S.
+
+- **[ASTA Chair’s Top Five Priorities for 2027](../../items/seedworld/2026/12/https_www.seedworld.com_p_129036.md)**
+  - 2026-12-16 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129036.md) · [원문](https://www.seedworld.com/us/2026/12/16/asta-top-five-priorities-2027/)
+  - If you were at the helm of the American Seed Trade Association (ASTA) right now, where would you be concentrating your efforts? We put ASTA chair, JoMar’s Bryan Gerard, on the spot at the Field Crop…
+
 - **[Local Expertise, Growing Alongside You](../../items/seedworld/2026/12/https_www.seedworld.com_p_129029.md)**
   - 2026-12-15 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129029.md) · [원문](https://www.seedworld.com/canada/2026/12/15/local-expertise-growing-alongside-you/)
-  - At SeedNet, we are committed to providing farmers with high-quality seed that supports success in your fields. Our retail seed farms have hands-on experience with the varieties we offer, so every rec…
+  - At SeedNet, we are committed to providing farmers with high-quality seed that supports success in your fields. Our retail seed farms have hands-on experience with the varieties we offer, so […] The p…
 
 - **[Wild Barley Genomes Reveal Untapped Diversity for Crop Breeding](../../items/seedworld/2026/12/https_www.seedworld.com_p_129006.md)**
   - 2026-12-15 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129006.md) · [원문](https://www.seedworld.com/europe/2026/12/15/barley-pan-genome-genetic-diversity-breeding/)
-  - The first pan-genome to span the barley genus traces how cultivated barley and its wild relatives evolved and gives breeders a resource to search for traits that could help crops withstand drought, p…
+  - An international research team has assembled the first barley pan-genome spanning the Hordeum genus, revealing how genetic exchange between species shaped barley evolution.
 
 - **[What I Wish Every Seed Grower Knew](../../items/seedworld/2026/12/https_www.seedworld.com_p_128887.md)**
   - 2026-12-14 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128887.md) · [원문](https://www.seedworld.com/canada/2026/12/14/seed-testing-beyond-germination/)
-  - If I could give everyone in the seed industry something heading into the holidays, it would be a better understanding of the information they already have at their fingertips.
+  - Discover how seed testing reveals valuable insights into seed quality, production practices, field emergence and long-term storage potential. The post What I Wish Every Seed Grower Knew appeared firs…
 
 - **[Spain Maps Plant Genome-Editing Research Across 43 Species](../../items/seedworld/2026/12/https_www.seedworld.com_p_128949.md)**
   - 2026-12-12 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_128949.md) · [원문](https://www.seedworld.com/europe/2026/12/12/new-genomic-techniques-spain-plant-research/)
@@ -281,23 +317,3 @@ source: "seedworld"
 - **[Plant Monitoring Could Cut Greenhouse Energy Use While Protecting Crop Performance](../../items/seedworld/2026/11/https_www.seedworld.com_p_128603.md)**
   - 2026-11-18 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128603.md) · [원문](https://www.seedworld.com/europe/2026/11/18/greenhouse-climate-control-energy-efficiency-research/)
   - New greenhouse climate control research at Wageningen University & Research aims to help growers reduce energy consumption while maintaining crop production and quality.
-
-- **[Seed Growers Don’t Need More Agtech. They Need Better Agtech.](../../items/seedworld/2026/11/https_www.seedworld.com_p_128629.md)**
-  - 2026-11-18 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128629.md) · [원문](https://www.seedworld.com/canada/2026/11/17/seed-growers-dont-need-more-agtech-they-need-better-agtech/)
-  - From unreliable weather stations to complicated software, Manitoba producers reveal why some agricultural innovations fall short — and how real-world testing could change that The post Seed Growers D…
-
-- **[Matching Crop Choice to Tree Age Could Protect Agroforestry Yields](../../items/seedworld/2026/11/https_www.seedworld.com_p_128600.md)**
-  - 2026-11-17 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128600.md) · [원문](https://www.seedworld.com/europe/2026/11/17/alley-cropping-tree-age-cereal-yields/)
-  - New research from the University of Göttingen suggests alley cropping systems can maintain cereal yields when farmers match crop rotations to tree growth. Winter crops performed similarly to those in…
-
-- **[Are Natural Pesticides Really Safer?](../../items/seedworld/2026/11/https_www.seedworld.com_p_128625.md)**
-  - 2026-11-17 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128625.md) · [원문](https://www.seedworld.com/europe/2026/11/16/are-natural-pesticides-really-safer/)
-  - Are natural pesticides necessarily safer than synthetic ones? Dr.
-
-- **[Stacy Kuenzi Leads Western Seed Association Into the Future](../../items/seedworld/2026/11/https_www.seedworld.com_p_128618.md)**
-  - 2026-11-17 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128618.md) · [원문](https://www.seedworld.com/us/2026/11/16/stacy-kuenzi-western-seed-association-president/)
-  - After 28 years at Mountain View Seeds, Stacy Kuenzi knows what keeps people in the seed business. As Western Seed Association’s new president, she’s thinking about how to get more […] The post Stacy…
-
-- **[Connections and Opportunities Draw Exhibitors to Euroseeds 2026](../../items/seedworld/2026/11/https_www.seedworld.com_p_128614.md)**
-  - 2026-11-17 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128614.md) · [원문](https://www.seedworld.com/europe/2026/11/16/euroseeds-congress-2026-exhibitors-valencia/)
-  - At Euroseeds Congress 2026 in Valencia, seed companies, innovators and technology providers came together to showcase products, build relationships and explore new opportunities.
