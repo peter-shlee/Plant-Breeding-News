@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/canada/2026/12/10/prairie-genetics-wheat-barley-
 summary: "Prairie Genetics will address gaps in Western Canada’s plant breeding system while pursuing collaboration with Agriculture and Agri-Food Canada The post New Farmer-Led Breeding Organization Aims to Strengthen Canada’s Cereal Research"
 attachments: []
 tags: []
-fetched_at: "2026-12-18T09:55:52+09:00"
+fetched_at: "2026-12-23T10:38:07+09:00"
 ---
 # New Farmer-Led Breeding Organization Aims to Strengthen Canada’s Cereal Research System
 

@@ -5,7 +5,15 @@
 <link>https://peter-shlee.github.io/Plant-Breeding-News/podcast/</link>
 <description>AI가 선별하고 낭독하는 식물 육종·종자·품종 주간 뉴스</description>
 <language>ko-kr</language>
-<lastBuildDate>Fri, 18 Dec 2026 00:55:54 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 01:40:06 +0000</lastBuildDate>
+<item>
+<title>빅데이터 기반 유전체선발과 글로벌 육종 규제 혁신</title>
+<description>식물 육종 빅데이터의 투자 효율성, 미국 농업법 통과에 따른 유전자교정 PIP 규제 완화, 그리고 캐나다의 품종 등록 제도 개편이 종자 산업에 가져올 변화를 살펴봅니다.</description>
+<link>https://peter-shlee.github.io/Plant-Breeding-News/podcast/2026-12-23.html</link>
+<guid>https://peter-shlee.github.io/Plant-Breeding-News/podcast/2026-12-23.html</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+<enclosure url="https://peter-shlee.github.io/Plant-Breeding-News/podcast/2026-12-23.mp3" length="2071340" type="audio/mpeg" />
+</item>
 <item>
 <title>지식재산권부터 야생 보리 범유전체까지, 식물 육종 최신 동향</title>
 <description>식물품종보호제도가 농가에 미치는 영향, 야생 보리 범유전체 분석, 퀴노아의 기후변화 대응 육종, 캐나다 농가 주도 육종 기구 프레리 제네틱스의 출범을 다룹니다.</description>
@@ -157,14 +165,6 @@
 <guid>https://peter-shlee.github.io/Plant-Breeding-News/podcast/2026-08-03.html</guid>
 <pubDate>Mon, 03 Aug 2026 00:00:00 +0900</pubDate>
 <enclosure url="https://peter-shlee.github.io/Plant-Breeding-News/podcast/2026-08-03.mp3" length="2349165" type="audio/mpeg" />
-</item>
-<item>
-<title>기후 변화와 제도적 혁신 속의 식물 육종 트렌드</title>
-<description>기후 변화에 대응하는 다중 형질 육종 기술부터 미국의 지식재산권 제도 변화, 그리고 농가 중심의 육종 연구 거버넌스 개편 논의까지 최신 식물 육종 뉴스를 짚어봅니다.</description>
-<link>https://peter-shlee.github.io/Plant-Breeding-News/podcast/2026-07-22.html</link>
-<guid>https://peter-shlee.github.io/Plant-Breeding-News/podcast/2026-07-22.html</guid>
-<pubDate>Wed, 22 Jul 2026 00:00:00 +0900</pubDate>
-<enclosure url="https://peter-shlee.github.io/Plant-Breeding-News/podcast/2026-07-22.mp3" length="2150445" type="audio/mpeg" />
 </item>
 </channel>
 </rss>

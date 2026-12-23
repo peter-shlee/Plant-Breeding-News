@@ -9,7 +9,7 @@ summary: "Integrated pest management could help UK wheat growers reduce pesticid
 attachments: []
 tags:
   - "밀"
-fetched_at: "2026-12-18T09:55:52+09:00"
+fetched_at: "2026-12-23T10:38:07+09:00"
 ---
 # UK Pesticide Goals May Hinge on Better Support for Wheat Growers
 

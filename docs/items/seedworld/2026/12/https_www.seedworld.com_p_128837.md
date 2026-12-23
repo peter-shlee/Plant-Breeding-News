@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/us/2026/12/01/seed-test-results-data-management/
 summary: "Managing seed test results doesn't have to involve repetitive data entry and unnecessary paperwork. Electronic submissions, consistent seed lot identification and direct data exchange between laboratories and inventory systems can improve"
 attachments: []
 tags: []
-fetched_at: "2026-12-18T09:55:52+09:00"
+fetched_at: "2026-12-23T10:38:07+09:00"
 ---
 # The Hidden Cost of Bad Seed Data
 

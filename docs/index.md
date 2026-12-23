@@ -8,8 +8,8 @@ title: "식물 육종 뉴스"
 
 > 이 페이지와 하위 문서는 스크립트로 자동 생성됩니다. 수동 편집하지 마세요.
 
-- 마지막 업데이트: **2026-12-18 09:55 (KST)**  
-- 커버리지(최근 섹션): **2026-12-11 ~ 2026-12-18** (최근 7일)
+- 마지막 업데이트: **2026-12-23 10:40 (KST)**  
+- 커버리지(최근 섹션): **2026-12-16 ~ 2026-12-23** (최근 7일)
 
 ## 목차
 
@@ -21,24 +21,24 @@ title: "식물 육종 뉴스"
 
 <a id="briefing"></a>
 <!-- AUTO_BRIEFING_START -->
-## 30초 주간 브리핑 (2026-12-11~2026-12-18)
+## 30초 주간 브리핑 (2026-12-16~2026-12-23)
 
-> 글로벌 종자 산업의 혁신과 기후 대응 육종 기술의 도약이 돋보인 한 주입니다.
+> 미국 5년 농업법 통과와 캐나다 품종 등록 개혁 논의 등 글로벌 종자 산업의 정책 변화와 기술 혁신이 활발합니다.
 
 ### 1) 정책/규제
 
-- 캐나다 종자 업계가 정보 품질을 유지하면서 품종 등록 시스템을 효율화하고 상업화를 가속할 방안을 논의했습니다. ([원문](https://www.seedworld.com/canada/2026/12/17/can-canada-modernize-variety-registration-without-sacrificing-what-works/))
-- 국제종자연맹(ISF)은 위조 및 불법 종자 유통이 농가의 신뢰를 저해하고 농업 생산성을 위협함을 지적하며 대응책을 모색했습니다. ([원문](https://www.seedworld.com/europe/2026/12/17/illegal-seed-practices-farmer-trust/))
+- 미국 의회가 식물 육종 혁신과 농업 연구 지원을 포함한 5년 단위 농업법을 통과시켜 향후 종자 산업의 장기적 계획 수립이 가능해졌습니다. ([원문](https://www.seedworld.com/us/2026/12/18/congress-passes-five-year-farm-bill-advancing-key-seed-industry-priorities/))
+- 캐나다 종자 업계는 품종 등록 제도 개혁을 통해 육종 투자를 효율화하고 신품종의 시장 출시를 앞당기기 위한 구체적인 논의를 진행 중입니다. ([원문](https://www.seedworld.com/canada/2026/12/21/could-variety-registration-reform-save-breeders-major-money/))
 
 ### 2) 연구/기술
 
-- 농촌진흥청이 배추의 가뭄 대응 핵심 유전자를 규명하고, 유전자 교정 기술을 통해 팁번 현상이 적은 고품질 배추 육종 소재를 개발했습니다. ([원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814995&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=))
-- 국제 연구팀이 보리 범유전체(pan-genome)를 구축하여 가뭄 및 병해충에 강한 품종 개발을 위한 유전적 다양성 정보를 확보했습니다. ([원문](https://www.seedworld.com/europe/2026/12/15/barley-pan-genome-genetic-diversity-breeding/))
+- 식물 조직 내에서 생존하며 영양분 흡수와 병해충 방어를 돕는 미생물인 '엔도파이트'를 활용한 종자 처리 기술이 주목받고 있습니다. ([원문](https://www.seedworld.com/us/2026/12/22/endophyte-seed-treatments/))
+- 농촌진흥청이 고해상도 농작물 병해충 이미지 데이터 10만 건을 개방하여 민간 분야의 AI 기반 병해충 진단 서비스 개발을 지원합니다. ([원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000815043&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=))
 
 ### 3) 유통/시장/현장
 
-- 글로벌 종자 기업 GDM이 북미 시장 점유율 확대를 위해 향후 5년 내 톱3 진입을 목표로 대규모 투자를 단행합니다. ([원문](https://www.seedworld.com/us/2026/12/16/gdm-north-american-seed-market-growth/))
-- 농촌진흥청이 개발한 고항산화 검정콩 ‘소만’이 낫토와 압착유 등 가공 제품으로 상용화되어 국산 콩 소비 시장 확대가 기대됩니다. ([원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814994&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=))
+- 국립원예특작과학원이 원예특작 생산자 단체와 간담회를 열어 현장의 애로사항을 청취하고 신품종 개발 및 디지털 농업 기술 보급 방안을 논의했습니다. ([원문](https://www.nihhs.go.kr/usr/nihhs/news_Press_view.do?dataNo=100000815050&mc=MN0000000136))
+- 농촌진흥청은 최근 잦은 비와 일조량 부족으로 어려움을 겪는 시설 오이 재배 농가를 방문해 병해충 예방 및 온실 환경 관리 기술을 점검했습니다. ([원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000815047&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=))
 
 <!-- AUTO_BRIEFING_END -->
 
@@ -47,51 +47,52 @@ title: "식물 육종 뉴스"
 
 최근 7일 중에서 ‘육종/품종/종자’ 관련 키워드 신호가 강한 소식을 우선 정리했습니다.
 
-- **[Wild Barley Genomes Reveal Untapped Diversity for Crop Breeding](items/seedworld/2026/12/https_www.seedworld.com_p_129006.md)**
-  - 2026-12-15 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129006.md) · [원문](https://www.seedworld.com/europe/2026/12/15/barley-pan-genome-genetic-diversity-breeding/)
-  - An international research team has assembled the first barley pan-genome spanning the Hordeum genus, revealing how genetic exchange between species shaped barley evolution.
+- **[Seed Sector 2045: Big Data in Plant Breeding](items/seedworld/2026/12/https_www.seedworld.com_p_129071.md)**
+  - 2026-12-18 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129071.md) · [원문](https://www.seedworld.com/europe/2026/12/18/seed-sector-2045-big-data-plant-breeding/)
+  - In the previous article in this Seed Sector 2045 series, I explored how artificial intelligence could change plant breeding . But behind almost every application of AI lies something that deserves at…
 
-- **[Spain Maps Plant Genome-Editing Research Across 43 Species](items/seedworld/2026/12/https_www.seedworld.com_p_128949.md)**
-  - 2026-12-12 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128949.md) · [원문](https://www.seedworld.com/europe/2026/12/12/new-genomic-techniques-spain-plant-research/)
-  - Spain's nGENIA project has launched the country's first map of plant research using new genomic techniques. Coordinated by the Centre for Research in Agricultural Genomics, the initiative brings toge…
+- **[‘신품종 과일’ 맞춤 ‘신선도 유지 관리 기술’로 수출길 넓혀](items/rda/2026/12/100000815007.md)**
+  - 2026-12-18 · `rda` · [읽기](items/rda/2026/12/100000815007.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=2&dataNo=100000815007&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 농촌진흥청(청장 이승돈)은 국내 개발 신품종 과일에 품종별 선도유지 기술을 적용해 수출 확대 가능성을 확인했다고 밝혔다. 배 ‘그린시스’, 키위 ‘감황’, 단감 ‘감풍’은 맛과 크기, 식감 등 장점이 뚜렷하지만, 그동안 신품종에 맞는 수확 후 관리 기준이 충분하지 않아 장거리 수출 품질관리에 어려움이 있었다.
 
-- **[Quinoa Trials Identify Traits for Breeding Heat- and Drought-Tolerant Crops](items/seedworld/2026/12/https_www.seedworld.com_p_128946.md)**
-  - 2026-12-11 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128946.md) · [원문](https://www.seedworld.com/europe/2026/12/11/quinoa-breeding-drought-heat-salinity-tolerance/)
-  - Quinoa breeding could help expand crop production in regions facing drought, heat and salinity. Researchers at the University of Hohenheim screened more than 250 quinoa genotypes through the Quinoa4M…
+- **[Congress Passes Five-Year Farm Bill, Advancing Key Seed Industry Priorities](items/seedworld/2026/12/https_www.seedworld.com_p_129108.md)**
+  - 2026-12-19 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129108.md) · [원문](https://www.seedworld.com/us/2026/12/18/congress-passes-five-year-farm-bill-advancing-key-seed-industry-priorities/)
+  - The legislation addresses plant breeding innovation, agricultural research, trade and conservation, and now awaits the president’s signature. The U.S.
 
-- **[‘배추’ 가뭄 반응 조절 핵심 유전자 밝혀…가뭄에 강한 육종 소재 개발](items/rda/2026/12/100000814995.md)**
-  - 2026-12-17 · `rda` · [읽기](items/rda/2026/12/100000814995.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814995&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-  - 농촌진흥청(청장 이승돈)은 배추가 가뭄 스트레스에 대응할 때 중요한 식물호르몬 앱시스산(ABA)* 분해에 관여하는 핵심 유전자의 기능을 밝혔다. 또, 유전자교정 기술로 속잎끝마름현상(팁번**)이 덜 발생하는 배추 육종 소재를 개발했다.
+- **[Endophytes: Taking Biologicals Inside the Plant](items/seedworld/2026/12/https_www.seedworld.com_p_129144.md)**
+  - 2026-12-23 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129144.md) · [원문](https://www.seedworld.com/us/2026/12/22/endophyte-seed-treatments/)
+  - What if a microorganism applied to a seed at planting could multiply and move throughout the plant as it grows? What could it accomplish once inside?
 
-- **[농촌진흥청 개발 고항산화 검정콩 ‘소만’, 산업화 결실](items/rda/2026/12/100000814994.md)**
-  - 2026-12-17 · `rda` · [읽기](items/rda/2026/12/100000814994.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814994&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-  - 농촌진흥청(청장 이승돈) 국립식량과학원이 개발한 고항산화 검정콩 ‘소만’이 낫토와 압착유 등 가공 제품으로 상용화됐다. 이번 제품 출시를 계기로 안정적인 국산 콩 원료 공급 기반을 구축해 소비시장 확대를 본격 추진한다고 밝혔다.
+- **[동짓날, 국산 팥으로 맛과 영양 모두 챙기세요](items/rda/2026/12/100000815049.md)**
+  - 2026-12-22 · `rda` · [읽기](items/rda/2026/12/100000815049.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000815049&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 12월 22일은 일 년 중 밤이 가장 긴 동지(冬至)다. 예로부터 우리 조상들은 동짓날 붉은 팥죽을 나눠 먹으며 묵은 액운을 떨치고, 다가올 새해의 안녕을 기원했다.
 
-- **[포도 ‘코코볼’ 해외 시장성 확인, 국산 품종으로 수출 다변화](items/rda/2026/12/100000814917.md)**
-  - 2026-12-14 · `rda` · [읽기](items/rda/2026/12/100000814917.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=3&dataNo=100000814917&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+- **[“현장 목소리, 연구에 담는다” 원예특작 생산자 단체 간담회](items/nihhs/2026/12/100000815050.md)**
+  - 2026-12-22 · `nihhs` · [읽기](items/nihhs/2026/12/100000815050.md) · [원문](https://www.nihhs.go.kr/usr/nihhs/news_Press_view.do?dataNo=100000815050&mc=MN0000000136)
+  - 홈 기관소개 정보공개 기술활용 연구성과 치유·도시농업 민원/행정 기관소개 길라잡이 과학원소식 과학원소개 과학원소식 우장춘박사 직원검색 견학/체험 활동 신청 보도자료 공지사항 보도자료 카드뉴스 행사앨범 홍보동영상 일반자료실 보도자료 제목, 부서, 조회수, 첨부파일, 내용 안내로 구성된 보도자료 글보기 제목 “현장 목소리, 연구에 담는다” 원예특작 생산자 단…
 
-- **[포도 ‘코코볼’ 해외 시장성 확인, 국산 품종으로 수출 다변화](items/nihhs/2026/12/100000814917.md)**
-  - 2026-12-14 · `nihhs` · [읽기](items/nihhs/2026/12/100000814917.md) · [원문](https://www.nihhs.go.kr/usr/nihhs/news_Press_view.do?dataNo=100000814917&mc=MN0000000136)
+- **[12월에 만나는 우리 감귤 세 품종, 취향 따라 골라볼까?](items/nihhs/2026/12/100000815012.md)**
+  - 2026-12-18 · `nihhs` · [읽기](items/nihhs/2026/12/100000815012.md) · [원문](https://www.nihhs.go.kr/usr/nihhs/news_Press_view.do?dataNo=100000815012&mc=MN0000000136)
+  - 홈 기관소개 정보공개 기술활용 연구성과 치유·도시농업 민원/행정 기관소개 길라잡이 과학원소식 과학원소개 과학원소식 우장춘박사 직원검색 견학/체험 활동 신청 보도자료 공지사항 보도자료 카드뉴스 행사앨범 홍보동영상 일반자료실 보도자료 제목, 부서, 조회수, 첨부파일, 내용 안내로 구성된 보도자료 글보기 제목 12월에 만나는 우리 감귤 세 품종, 취향 따라 골…
 
-- **[Can Canada Modernize Variety Registration Without Sacrificing What Works?](items/seedworld/2026/12/https_www.seedworld.com_p_129095.md)**
-  - 2026-12-18 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129095.md) · [원문](https://www.seedworld.com/canada/2026/12/17/can-canada-modernize-variety-registration-without-sacrificing-what-works/)
-  - Could Canadian-bred crop varieties reach American farmers before Canadian producers have access to them? And can Canada accelerate the commercialization of new genetics without compromising the quali…
+- **[‘신품종 과일’ 맞춤 ‘신선도 유지 관리 기술’로 수출길 넓혀](items/nihhs/2026/12/100000815007.md)**
+  - 2026-12-18 · `nihhs` · [읽기](items/nihhs/2026/12/100000815007.md) · [원문](https://www.nihhs.go.kr/usr/nihhs/news_Press_view.do?dataNo=100000815007&mc=MN0000000136)
+  - 홈 기관소개 정보공개 기술활용 연구성과 치유·도시농업 민원/행정 기관소개 길라잡이 과학원소식 과학원소개 과학원소식 우장춘박사 직원검색 견학/체험 활동 신청 보도자료 공지사항 보도자료 카드뉴스 행사앨범 홍보동영상 일반자료실 보도자료 제목, 부서, 조회수, 첨부파일, 내용 안내로 구성된 보도자료 글보기 제목 ‘신품종 과일’ 맞춤 ‘신선도 유지 관리 기술’로…
 
-- **[Why Winter is Regenerative Agriculture Planning Season](items/seedworld/2026/12/https_www.seedworld.com_p_129091.md)**
-  - 2026-12-18 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129091.md) · [원문](https://www.seedworld.com/canada/2026/12/17/why-winter-is-regenerative-agriculture-planning-season/)
-  - Now that the battle of harvest is wrapped up and days are getting shorter, this is the time to do planning for 2027 — planning pre-season to create a plan to follow in-season to reduce stress and hav…
+- **[녹용 품종·사슴 혈통 디엔에이(DNA)로 정확히 가려낸다](items/rda/2026/12/100000815016.md)**
+  - 2026-12-18 · `rda` · [읽기](items/rda/2026/12/100000815016.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000815016&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 녹용은 얇게 썰거나 가루로 만들면 눈으로 품종을 구별하기 어렵다. 사슴 사육 농가에서도 혈통을 관리하고 우수한 씨 사슴을 선발하려면 개체와 부모를 정확히 알아야 한다.
 
-- **[Albaugh Seed Treatments: Right from the Start.](items/seedworld/2026/12/https_www.seedworld.com_p_129087.md)**
-  - 2026-12-18 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129087.md) · [원문](https://www.seedworld.com/us/2026/12/17/albaugh-seed-treatments-right-from-the-start-2/)
-  - When Iowa farmer Dennis Albaugh founded the company in 1979, it was more than a business venture. It was a response to a challenge he knew firsthand.
+- **[소비자 입맛은 ‘달고 촉촉한 군고구마’…9개 품종 맛 지도 나왔다](items/rda/2026/12/100000815015.md)**
+  - 2026-12-18 · `rda` · [읽기](items/rda/2026/12/100000815015.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=2&dataNo=100000815015&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 소비자들은 단맛이 강하고 촉촉하면서 부드러운 군고구마를 선호하는 것으로 나타났다. 농촌진흥청(청장 이승돈) 국립식량과학원은 국내 주요 고구마 품종을 구운 다음 감각 특성*을 세밀하게 분류하고, 용어를 정립해 시각화한 ‘군고구마 맛 지도’를 만들었다.
 
-- **[Jeff Reid Leaves SeCan on a Record-Setting High](items/seedworld/2026/12/https_www.seedworld.com_p_129072.md)**
-  - 2026-12-18 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129072.md) · [원문](https://www.seedworld.com/canada/2026/12/17/secan-at-50-building-the-future-of-canadian-plant-breeding/)
-  - SeCan’s anniversary highlights the partnerships, research investments and independent seed businesses shaping the next generation of Canadian crop varieties. SeCan General Manager Jeff Reid is hangin…
+- **[12월에 만나는 우리 감귤 세 품종, 취향 따라 골라볼까?](items/rda/2026/12/100000815012.md)**
+  - 2026-12-18 · `rda` · [읽기](items/rda/2026/12/100000815012.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=2&dataNo=100000815012&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 올겨울에는 맛과 개성이 뚜렷한 우리 감귤을 골라보면 어떨까? 농촌진흥청(청장 이승돈)은 12월 제철을 맞아 만나볼 수 있는 국산 감귤 ‘윈터프린스’, ‘미래향’, ‘미니향’ 특성을 소개하며, 소비를 당부했다.
 
-- **[Why Illegal Seed Practices Hurt Farmers and Undermine Trust in Seed](items/seedworld/2026/12/https_www.seedworld.com_p_129062.md)**
-  - 2026-12-18 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129062.md) · [원문](https://www.seedworld.com/europe/2026/12/17/illegal-seed-practices-farmer-trust/)
-  - Illegal seed practices can sound like a legal or commercial problem: counterfeit packaging, mislabelling, theft, unauthorised commercial multiplication or seed traded outside official controls.
+- **[소비자 입맛은 ‘달고 촉촉한 군고구마’…9개 품종 맛 지도 나왔다](items/nics/2026/12/944852.md)**
+  - 2026-12-18 · `nics` · [읽기](items/nics/2026/12/944852.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944852)
 
 
 <a id="news-feed"></a>
@@ -100,13 +101,111 @@ title: "식물 육종 뉴스"
 
 최근 7일 이내에 수집된 소식을 최신순으로 보여줍니다.
 
+- **[Good Things Grow from Great Seed: 130 Years and Counting](items/seedworld/2026/12/https_www.seedworld.com_p_129160.md)**
+  - 2026-12-23 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129160.md) · [원문](https://www.seedworld.com/canada/2026/12/22/good-things-grow-from-great-seed-130-years-and-counting/)
+  - Celebrate agricultural excellence, explore the latest innovations and get a head start on your 2027 growing season at the Lethbridge & District Agricultural Society’s North American Seed Fair.
+
+- **[What’s Next for Canadian Seed Genetics in 2027?](items/seedworld/2026/12/https_www.seedworld.com_p_129152.md)**
+  - 2026-12-23 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129152.md) · [원문](https://www.seedworld.com/canada/2026/12/22/canadian-seed-varieties-2027-secan/)
+  - Discover SeCan’s newest varieties and how plant breeding is shaping the future of Western Canadian agriculture. What’s new in Canadian seed genetics for 2027?
+
+- **[A Christmas Thank You to You!](items/seedworld/2026/12/https_www.seedworld.com_p_129153.md)**
+  - 2026-12-23 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129153.md) · [원문](https://www.seedworld.com/us/2026/12/22/a-christmas-thank-you-to-you/)
+  - If you’re anything like me, you’re squeezing a whole lot into these last few working days of the year. As I tick off the final items on our ‘Ho-Ho-Ho Before I Go’ list, I keep coming back to how luck…
+
+- **[What Does the Power Shift in Washington Mean for Seed?](items/seedworld/2026/12/https_www.seedworld.com_p_129148.md)**
+  - 2026-12-23 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129148.md) · [원문](https://www.seedworld.com/us/2026/12/22/us-seed-industry-policy-2027/)
+  - More than 120 lawmakers are preparing to take up new seats on Capitol Hill in January, and Democrats are taking control of both the House and Senate. What does that mean for the U.S.
+
+- **[Endophytes: Taking Biologicals Inside the Plant](items/seedworld/2026/12/https_www.seedworld.com_p_129144.md)**
+  - 2026-12-23 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129144.md) · [원문](https://www.seedworld.com/us/2026/12/22/endophyte-seed-treatments/)
+  - What if a microorganism applied to a seed at planting could multiply and move throughout the plant as it grows? What could it accomplish once inside?
+
+- **[My Holiday Wish for Canada’s Seed Industry](items/seedworld/2026/12/https_www.seedworld.com_p_129137.md)**
+  - 2026-12-22 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129137.md) · [원문](https://www.seedworld.com/canada/2026/12/21/my-holiday-wish-for-canadas-seed-industry/)
+  - As 2026 draws to a close, Canada’s seed sector has an opportunity to build something that will benefit generations of farmers we may never meet. One of the things I appreciate about the holidays is t…
+
+- **[Great Plant Breeders Don’t Necessarily Make Great Leaders](items/seedworld/2026/12/https_www.seedworld.com_p_129131.md)**
+  - 2026-12-22 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129131.md) · [원문](https://www.seedworld.com/canada/2026/12/21/is-micromanagement-holding-your-seed-business-back/)
+  - Agricultural leadership specialist Ashley Nicholls explains how micromanagement can stifle independent thinking and why effective managers need to learn when to step aside.
+
+- **[Could Variety Registration Reform Save Breeders Major Money?](items/seedworld/2026/12/https_www.seedworld.com_p_129127.md)**
+  - 2026-12-22 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129127.md) · [원문](https://www.seedworld.com/canada/2026/12/21/could-variety-registration-reform-save-breeders-major-money/)
+  - Proponents of regulatory change see opportunities to redirect breeding investments, accelerate commercialization and bring new crop varieties to market sooner. For years, Jeff Jackson had been having…
+
+- **[“현장 목소리, 연구에 담는다” 원예특작 생산자 단체 간담회](items/rda/2026/12/100000815050.md)**
+  - 2026-12-22 · `rda` · [읽기](items/rda/2026/12/100000815050.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000815050&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 기후변화와 경영비 상승으로 어려움을 겪는 원예특작 현장의 목소리를 듣고, 생산자 단체와 함께 해법을 논의하는 자리가 마련된다. 농촌진흥청(청장 이승돈) 국립원예특작과학원은 12월 22일 과학원 본원(전북특별자치도 완주)에서 ‘원예특작 생산자 단체장 간담회’를 연다고 밝혔다.
+
+- **[동짓날, 국산 팥으로 맛과 영양 모두 챙기세요](items/rda/2026/12/100000815049.md)**
+  - 2026-12-22 · `rda` · [읽기](items/rda/2026/12/100000815049.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000815049&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 12월 22일은 일 년 중 밤이 가장 긴 동지(冬至)다. 예로부터 우리 조상들은 동짓날 붉은 팥죽을 나눠 먹으며 묵은 액운을 떨치고, 다가올 새해의 안녕을 기원했다.
+
+- **[올해 북한 식량작물 생산량 작년보다 4만 2천톤 감소한 485만 8,000톤](items/rda/2026/12/100000815048.md)**
+  - 2026-12-22 · `rda` · [읽기](items/rda/2026/12/100000815048.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000815048&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 농촌진흥청(청장 이승돈)은 북방 정책을 수립하는 데 기초 자료로 활용하고자 ‘2026년도 북한 식량작물 생산량’ 추정 결과를 발표했다. 북한 지역의 기상 여건, 병충해 발생 및 비료 수급 상황, 국내외 연구 기관의 작황 자료, 위성영상 정보 등을 종합적으로 분석한 결과다.
+
+- **[높은 습도·햇빛 부족 대응, 시설 오이 생육·병해충 점검](items/rda/2026/12/100000815047.md)**
+  - 2026-12-22 · `rda` · [읽기](items/rda/2026/12/100000815047.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000815047&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 농촌진흥청(청장 이승돈) 국립원예특작과학원 김대현 원장은 12월 21일 충북 청주시 오송읍의 시설 오이 재배 농가를 찾아 겨울철 생육 상황을 살피고 이상기후에 대응한 재배 관리 실태를 점검했다. 최근 겨울비가 잦고 햇빛이 부족해 온실 안 습도가 높아지면서 시설재배 농가들은 생육 관리와 병 예방에 어려움을 겪고 있다.
+
+- **[국가 보증 ‘농경지 양분 정보’로 농업 디지털전환에 속도 낸다](items/rda/2026/12/100000815045.md)**
+  - 2026-12-22 · `rda` · [읽기](items/rda/2026/12/100000815045.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000815045&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 농촌진흥청(청장 이승돈)이 구축한 논‧밭‧과수원‧시설재배지 토양의 화학성분 데이터가 국가참조표준*으로 등록됐다. 이로써 우리나라 농경지 4개 유형의 전국, 도 단위 토양 화학성분 평균 데이터가 국가 공인 자료가 됐다.
+
+- **[남부 밀 파종 ‘12월 말까지 가능’…농촌진흥청, 기술지원 총력](items/rda/2026/12/100000815044.md)**
+  - 2026-12-22 · `rda` · [읽기](items/rda/2026/12/100000815044.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000815044&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 농촌진흥청(청장 이승돈)은 밀 주산지(전남·광주, 전북, 경남) 122개 지점을 대상으로 최근 10년간 기상관측 자료를 분석해 올해 파종한계일을 예측했다. 그 결과, 밀 주산지 파종한계일을 12월 31일까지로 전망했다.
+
+- **[인공지능(AI) 학습용 농작물 병해충 데이터 10만 건 개방… 민간 병해충 진단 서비스 개발 앞당긴다](items/rda/2026/12/100000815043.md)**
+  - 2026-12-22 · `rda` · [읽기](items/rda/2026/12/100000815043.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000815043&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - 농촌진흥청(청장 이승돈)은 농작물 병해충 이미지 데이터 10만 건을 12월 21일부터 농업기술 데이터 플랫폼(adp.rda.go.kr)과 공공데이터포털(data.go.kr)을 통해 개방한다고 밝혔다. 이번에 개방하는 데이터는 농촌진흥청이 고해상도 병해충 이미지를 직접 수집하고, 전문가의 병해충 진단 결과를 반영해 구축한 인공지능(AI) 학습용 데이터다.
+
+- **[동짓날, 국산 팥으로 맛과 영양 모두 챙기세요](items/nics/2026/12/944855.md)**
+  - 2026-12-22 · `nics` · [읽기](items/nics/2026/12/944855.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944855)
+
+- **[남부 밀 파종 ‘12월 말까지 가능’…농촌진흥청, 기술지원 총력](items/nics/2026/12/944854.md)**
+  - 2026-12-22 · `nics` · [읽기](items/nics/2026/12/944854.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944854)
+
+- **[“현장 목소리, 연구에 담는다” 원예특작 생산자 단체 간담회](items/nihhs/2026/12/100000815050.md)**
+  - 2026-12-22 · `nihhs` · [읽기](items/nihhs/2026/12/100000815050.md) · [원문](https://www.nihhs.go.kr/usr/nihhs/news_Press_view.do?dataNo=100000815050&mc=MN0000000136)
+  - 홈 기관소개 정보공개 기술활용 연구성과 치유·도시농업 민원/행정 기관소개 길라잡이 과학원소식 과학원소개 과학원소식 우장춘박사 직원검색 견학/체험 활동 신청 보도자료 공지사항 보도자료 카드뉴스 행사앨범 홍보동영상 일반자료실 보도자료 제목, 부서, 조회수, 첨부파일, 내용 안내로 구성된 보도자료 글보기 제목 “현장 목소리, 연구에 담는다” 원예특작 생산자 단…
+
+- **[높은 습도·햇빛 부족 대응, 시설 오이 생육·병해충 점검](items/nihhs/2026/12/100000815047.md)**
+  - 2026-12-22 · `nihhs` · [읽기](items/nihhs/2026/12/100000815047.md) · [원문](https://www.nihhs.go.kr/usr/nihhs/news_Press_view.do?dataNo=100000815047&mc=MN0000000136)
+  - 홈 기관소개 정보공개 기술활용 연구성과 치유·도시농업 민원/행정 기관소개 길라잡이 과학원소식 과학원소개 과학원소식 우장춘박사 직원검색 견학/체험 활동 신청 보도자료 공지사항 보도자료 카드뉴스 행사앨범 홍보동영상 일반자료실 보도자료 제목, 부서, 조회수, 첨부파일, 내용 안내로 구성된 보도자료 글보기 제목 높은 습도·햇빛 부족 대응, 시설 오이 생육·병해충…
+
+- **[올겨울 기상 변동성 커, 인삼밭 사전 점검 중요](items/nihhs/2026/12/100000815046.md)**
+  - 2026-12-22 · `nihhs` · [읽기](items/nihhs/2026/12/100000815046.md) · [원문](https://www.nihhs.go.kr/usr/nihhs/news_Press_view.do?dataNo=100000815046&mc=MN0000000136)
+  - 홈 기관소개 정보공개 기술활용 연구성과 치유·도시농업 민원/행정 기관소개 길라잡이 과학원소식 과학원소개 과학원소식 우장춘박사 직원검색 견학/체험 활동 신청 보도자료 공지사항 보도자료 카드뉴스 행사앨범 홍보동영상 일반자료실 보도자료 제목, 부서, 조회수, 첨부파일, 내용 안내로 구성된 보도자료 글보기 제목 올겨울 기상 변동성 커, 인삼밭 사전 점검 중요 부…
+
+- **[Is Canada’s Agricultural Data Gap Becoming a Competitive Liability?](items/seedworld/2026/12/https_www.seedworld.com_p_129125.md)**
+  - 2026-12-21 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129125.md) · [원문](https://www.seedworld.com/canada/2026/12/21/is-canadas-agricultural-data-gap-becoming-a-competitive-liability/)
+  - As artificial intelligence reshapes business intelligence, the quality of Canada’s agricultural data could become increasingly important to the seed sector’s competitiveness.
+
+- **[Helping Farmers Choose Certified Seed Starts With Us](items/seedworld/2026/12/https_www.seedworld.com_p_129122.md)**
+  - 2026-12-21 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129122.md) · [원문](https://www.seedworld.com/canada/2026/12/21/helping-farmers-choose-certified-seed-starts-with-us/)
+  - Canada’s seed sector has a great story to tell. But are we doing enough to ensure Canadian farmers hear it?
+
+- **[Why Your Next Color Sorter Could Cost Less Than Your Last](items/seedworld/2026/12/https_www.seedworld.com_p_129114.md)**
+  - 2026-12-21 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129114.md) · [원문](https://www.seedworld.com/canada/2026/12/21/colour-sorting-equipment-cost/)
+  - I walked into Costco last weekend and was seriously tempted by a television that’s twice the size of the one in my living room, with an even better picture, for a fraction of what I paid for mine a h…
+
+- **[Congress Passes Five-Year Farm Bill, Advancing Key Seed Industry Priorities](items/seedworld/2026/12/https_www.seedworld.com_p_129108.md)**
+  - 2026-12-19 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129108.md) · [원문](https://www.seedworld.com/us/2026/12/18/congress-passes-five-year-farm-bill-advancing-key-seed-industry-priorities/)
+  - The legislation addresses plant breeding innovation, agricultural research, trade and conservation, and now awaits the president’s signature. The U.S.
+
+- **[Seed Sector 2045: Big Data in Plant Breeding](items/seedworld/2026/12/https_www.seedworld.com_p_129071.md)**
+  - 2026-12-18 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129071.md) · [원문](https://www.seedworld.com/europe/2026/12/18/seed-sector-2045-big-data-plant-breeding/)
+  - In the previous article in this Seed Sector 2045 series, I explored how artificial intelligence could change plant breeding . But behind almost every application of AI lies something that deserves at…
+
 - **[Can Canada Modernize Variety Registration Without Sacrificing What Works?](items/seedworld/2026/12/https_www.seedworld.com_p_129095.md)**
   - 2026-12-18 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129095.md) · [원문](https://www.seedworld.com/canada/2026/12/17/can-canada-modernize-variety-registration-without-sacrificing-what-works/)
-  - Could Canadian-bred crop varieties reach American farmers before Canadian producers have access to them? And can Canada accelerate the commercialization of new genetics without compromising the quali…
+  - During Seeds Canada’s semi-annual meeting in November, Seed World President Shawn Brook moderated a panel discussion bringing together three perspectives on the future of variety registration The pos…
 
 - **[Why Winter is Regenerative Agriculture Planning Season](items/seedworld/2026/12/https_www.seedworld.com_p_129091.md)**
   - 2026-12-18 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129091.md) · [원문](https://www.seedworld.com/canada/2026/12/17/why-winter-is-regenerative-agriculture-planning-season/)
-  - Now that the battle of harvest is wrapped up and days are getting shorter, this is the time to do planning for 2027 — planning pre-season to create a plan to follow in-season to reduce stress and hav…
+  - As Steve Groff suggests, “plan your cover crops as you do your cash crops”. Planning makes all the difference in executing for success The post Why Winter is Regenerative Agriculture Planning Season…
 
 - **[Albaugh Seed Treatments: Right from the Start.](items/seedworld/2026/12/https_www.seedworld.com_p_129087.md)**
   - 2026-12-18 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129087.md) · [원문](https://www.seedworld.com/us/2026/12/17/albaugh-seed-treatments-right-from-the-start-2/)
@@ -114,98 +213,11 @@ title: "식물 육종 뉴스"
 
 - **[Jeff Reid Leaves SeCan on a Record-Setting High](items/seedworld/2026/12/https_www.seedworld.com_p_129072.md)**
   - 2026-12-18 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129072.md) · [원문](https://www.seedworld.com/canada/2026/12/17/secan-at-50-building-the-future-of-canadian-plant-breeding/)
-  - SeCan’s anniversary highlights the partnerships, research investments and independent seed businesses shaping the next generation of Canadian crop varieties. SeCan General Manager Jeff Reid is hangin…
+  - As Jeff Reid prepares to step down as CEO, SeCan’s anniversary highlights the partnerships, research investments and independent seed businesses shaping Canadian crop varieties.
 
 - **[Why Illegal Seed Practices Hurt Farmers and Undermine Trust in Seed](items/seedworld/2026/12/https_www.seedworld.com_p_129062.md)**
   - 2026-12-18 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129062.md) · [원문](https://www.seedworld.com/europe/2026/12/17/illegal-seed-practices-farmer-trust/)
-  - Illegal seed practices can sound like a legal or commercial problem: counterfeit packaging, mislabelling, theft, unauthorised commercial multiplication or seed traded outside official controls.
-
-- **[10 Years, 10 Questions: Agrality on What’s Ahead for Seed](items/seedworld/2026/12/https_www.seedworld.com_p_129050.md)**
-  - 2026-12-17 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129050.md) · [원문](https://www.seedworld.com/us/2026/12/16/agrality-future-of-seed-business/)
-  - A lot has changed in the seed business over the past 10 years. What’s coming in the next 10 will undoubtedly demand some pretty significant changes in how seed companies do business.
-
-- **[GDM Has Big Plans for North America](items/seedworld/2026/12/https_www.seedworld.com_p_129045.md)**
-  - 2026-12-17 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129045.md) · [원문](https://www.seedworld.com/us/2026/12/16/gdm-north-american-seed-market-growth/)
-  - GDM has made some bold moves in North America, and the company has plenty of ambition yet. Just how big a player does GDM intend to be in the North American market?
-
-- **[IPSA Announces Independent of the Year](items/seedworld/2026/12/https_www.seedworld.com_p_129041.md)**
-  - 2026-12-17 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129041.md) · [원문](https://www.seedworld.com/us/2026/12/16/sonny-beck-ipsa-independent-of-the-year-2027/)
-  - When Sonny Beck joined the family business in 1964, his family sold 3,000 bags of seed corn. Today, Beck’s Hybrids is the largest family-owned seed company in the U.S.
-
-- **[농촌진흥청, 정읍 동계 사료작물 생육 점검·현장 기술지원](items/rda/2026/12/100000814999.md)**
-  - 2026-12-17 · `rda` · [읽기](items/rda/2026/12/100000814999.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814999&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-  - 농촌진흥청(청장 이승돈) 국립축산과학원 조용민 원장은 12월 15일 전북특별자치도 정읍시의 이탈리안 라이그라스 재배 농가를 찾아 월동 전 생육 상황을 점검했다. 올해 10~11월 전국 평균 강수량은 175㎜로 평년의 약 1.6배에 달했다.
-
-- **[농촌진흥청, ‘치유농업 2단계 도약’ 위한 중장기 전략 모색](items/rda/2026/12/100000814998.md)**
-  - 2026-12-17 · `rda` · [읽기](items/rda/2026/12/100000814998.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814998&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-  - 농촌진흥청(청장 이승돈)은 12월 15일 오후 본청 국제회의장에서 ‘치유농업 성과평가 및 산업화 지원을 위한 과제’를 주제로 제10차 ‘농촌진흥청 치유농업 토론회(포럼)’를 개최했다. 이번 포럼에서는 올해 치유농업 포럼의 운영 성과를 공유하고, 치유농업의 지속 가능한 성장과 산업화를 위한 중장기 발전 방향을 모색했다.
-
-- **[농촌진흥청, 안성 가지 양액재배 농가 찾아 고품질 생산 현장 살펴](items/rda/2026/12/100000814997.md)**
-  - 2026-12-17 · `rda` · [읽기](items/rda/2026/12/100000814997.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814997&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-  - 이승돈 농촌진흥청장은 12월 15일 경기 안성시 가지 양액재배 농가를 찾아 양액 관리, 병해충방제, 온실 관리 상황을 살핀 후 농가 의견을 들었다. 방문 농가는 올해 3월 시들음병 원인을 밝혀 달라는 민원을 낸 곳이다.
-
-- **[‘배추’ 가뭄 반응 조절 핵심 유전자 밝혀…가뭄에 강한 육종 소재 개발](items/rda/2026/12/100000814995.md)**
-  - 2026-12-17 · `rda` · [읽기](items/rda/2026/12/100000814995.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814995&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-  - 농촌진흥청(청장 이승돈)은 배추가 가뭄 스트레스에 대응할 때 중요한 식물호르몬 앱시스산(ABA)* 분해에 관여하는 핵심 유전자의 기능을 밝혔다. 또, 유전자교정 기술로 속잎끝마름현상(팁번**)이 덜 발생하는 배추 육종 소재를 개발했다.
-
-- **[농촌진흥청 개발 고항산화 검정콩 ‘소만’, 산업화 결실](items/rda/2026/12/100000814994.md)**
-  - 2026-12-17 · `rda` · [읽기](items/rda/2026/12/100000814994.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814994&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-  - 농촌진흥청(청장 이승돈) 국립식량과학원이 개발한 고항산화 검정콩 ‘소만’이 낫토와 압착유 등 가공 제품으로 상용화됐다. 이번 제품 출시를 계기로 안정적인 국산 콩 원료 공급 기반을 구축해 소비시장 확대를 본격 추진한다고 밝혔다.
-
-- **[농촌진흥청 개발 고항산화 검정콩 ‘소만’, 산업화 결실](items/nics/2026/12/944849.md)**
-  - 2026-12-17 · `nics` · [읽기](items/nics/2026/12/944849.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944849)
-
-- **[ASTA Chair’s Top Five Priorities for 2027](items/seedworld/2026/12/https_www.seedworld.com_p_129036.md)**
-  - 2026-12-16 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129036.md) · [원문](https://www.seedworld.com/us/2026/12/16/asta-top-five-priorities-2027/)
-  - If you were at the helm of the American Seed Trade Association (ASTA) right now, where would you be concentrating your efforts? We put ASTA chair, JoMar’s Bryan Gerard, on the spot at the Field Crop…
-
-- **[Local Expertise, Growing Alongside You](items/seedworld/2026/12/https_www.seedworld.com_p_129029.md)**
-  - 2026-12-15 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129029.md) · [원문](https://www.seedworld.com/canada/2026/12/15/local-expertise-growing-alongside-you/)
-  - At SeedNet, we are committed to providing farmers with high-quality seed that supports success in your fields. Our retail seed farms have hands-on experience with the varieties we offer, so […] The p…
-
-- **[Wild Barley Genomes Reveal Untapped Diversity for Crop Breeding](items/seedworld/2026/12/https_www.seedworld.com_p_129006.md)**
-  - 2026-12-15 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_129006.md) · [원문](https://www.seedworld.com/europe/2026/12/15/barley-pan-genome-genetic-diversity-breeding/)
-  - An international research team has assembled the first barley pan-genome spanning the Hordeum genus, revealing how genetic exchange between species shaped barley evolution.
-
-- **[비 그친 뒤 영하권 추위·강원 산지 대설…농업시설물 붕괴·농작물 언 피해 주의](items/rda/2026/12/100000814962.md)**
-  - 2026-12-15 · `rda` · [읽기](items/rda/2026/12/100000814962.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814962&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-
-- **[한우 사료비 절감, 정밀 사료 분석·농가 경험에서 해법 찾다](items/rda/2026/12/100000814961.md)**
-  - 2026-12-15 · `rda` · [읽기](items/rda/2026/12/100000814961.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814961&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-
-- **[What I Wish Every Seed Grower Knew](items/seedworld/2026/12/https_www.seedworld.com_p_128887.md)**
-  - 2026-12-14 · `seedworld` · [읽기](items/seedworld/2026/12/https_www.seedworld.com_p_128887.md) · [원문](https://www.seedworld.com/canada/2026/12/14/seed-testing-beyond-germination/)
-  - Discover how seed testing reveals valuable insights into seed quality, production practices, field emergence and long-term storage potential. The post What I Wish Every Seed Grower Knew appeared firs…
-
-- **[물기 머금은 눈·기습 한파 대비, 시설 온실 안전 관리 철저히](items/rda/2026/12/100000814938.md)**
-  - 2026-12-14 · `rda` · [읽기](items/rda/2026/12/100000814938.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814938&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-
-- **[수요자 맞춤형 위성 정보 서비스, 사용자 목소리로 만든다](items/rda/2026/12/100000814937.md)**
-  - 2026-12-14 · `rda` · [읽기](items/rda/2026/12/100000814937.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814937&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-
-- **[신재생에너지 이용 ‘냉난방 에너지 절감’, ‘생산성 향상’ 꾀한다](items/rda/2026/12/100000814936.md)**
-  - 2026-12-14 · `rda` · [읽기](items/rda/2026/12/100000814936.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=2&dataNo=100000814936&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-
-- **[농촌진흥청, ‘농작업안전관리자’ 확충…촘촘한 안전망 구축한다](items/rda/2026/12/100000814935.md)**
-  - 2026-12-14 · `rda` · [읽기](items/rda/2026/12/100000814935.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=2&dataNo=100000814935&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-
-- **[2026년 ‘케이(K)-농업과학기술협의체’ 성과공유회 개최](items/rda/2026/12/100000814926.md)**
-  - 2026-12-14 · `rda` · [읽기](items/rda/2026/12/100000814926.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=2&dataNo=100000814926&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-
-- **[2026년 ‘대한민국 최고농업기술명인’ 신규 선정](items/rda/2026/12/100000814924.md)**
-  - 2026-12-14 · `rda` · [읽기](items/rda/2026/12/100000814924.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=2&dataNo=100000814924&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-
-- **[2027 농식품 장바구니 공식, ‘덜 담고, 더 잘 먹는다’](items/rda/2026/12/100000814923.md)**
-  - 2026-12-14 · `rda` · [읽기](items/rda/2026/12/100000814923.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=2&dataNo=100000814923&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-
-- **[농촌진흥청, 2026년도 지역특화작목 사업 성과보고회 개최](items/rda/2026/12/100000814922.md)**
-  - 2026-12-14 · `rda` · [읽기](items/rda/2026/12/100000814922.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=2&dataNo=100000814922&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-
-- **[잦은 비로 파종·아주심기 늦어져, 다음 농사는 ‘땅속배수’로 준비](items/rda/2026/12/100000814921.md)**
-  - 2026-12-14 · `rda` · [읽기](items/rda/2026/12/100000814921.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=2&dataNo=100000814921&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
-
-- **[농촌진흥청, 코피아(KOPIA) 에콰도르 15주년 성과공유회 개최](items/rda/2026/12/100000814920.md)**
-  - 2026-12-14 · `rda` · [읽기](items/rda/2026/12/100000814920.md) · [원문](https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=2&dataNo=100000814920&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=)
+  - The International Seed Federation’s first webinar on illegal seed practices explores how counterfeit seed threatens farmer livelihoods, undermines confidence in certified seed and jeopardises investm…
 
 
 <a id="podcast"></a>
@@ -221,6 +233,7 @@ title: "식물 육종 뉴스"
 
 주간 단위로 묶어둔 페이지입니다. (자동 생성)
 
+- [2026-12-23](weekly/2026-12-23.md)
 - [2026-12-18](weekly/2026-12-18.md)
 - [2026-12-16](weekly/2026-12-16.md)
 - [2026-12-14](weekly/2026-12-14.md)

@@ -10,7 +10,7 @@ attachments: []
 tags:
   - "genomics"
   - "phenotyping"
-fetched_at: "2026-12-18T09:55:52+09:00"
+fetched_at: "2026-12-23T10:38:07+09:00"
 ---
 # Seed Sector 2045: How AI Will Change Plant Breeding
 

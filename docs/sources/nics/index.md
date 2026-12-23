@@ -11,6 +11,21 @@ source: "nics"
 
 ## 2026-12
 
+- **[동짓날, 국산 팥으로 맛과 영양 모두 챙기세요](../../items/nics/2026/12/944855.md)**
+  - 2026-12-22 · [읽기](../../items/nics/2026/12/944855.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944855)
+
+- **[남부 밀 파종 ‘12월 말까지 가능’…농촌진흥청, 기술지원 총력](../../items/nics/2026/12/944854.md)**
+  - 2026-12-22 · [읽기](../../items/nics/2026/12/944854.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944854)
+
+- **[소비자 입맛은 ‘달고 촉촉한 군고구마’…9개 품종 맛 지도 나왔다](../../items/nics/2026/12/944852.md)**
+  - 2026-12-18 · [읽기](../../items/nics/2026/12/944852.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944852)
+
+- **[농촌진흥청 첨단 연구, 대한민국식품명인 장인정신과 손잡는다](../../items/nics/2026/12/944851.md)**
+  - 2026-12-18 · [읽기](../../items/nics/2026/12/944851.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944851)
+
+- **[국산 콩, 반려견 사료의 식물성 단백질원으로 ‘합격점’](../../items/nics/2026/12/944850.md)**
+  - 2026-12-18 · [읽기](../../items/nics/2026/12/944850.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944850)
+
 - **[농촌진흥청 개발 고항산화 검정콩 ‘소만’, 산업화 결실](../../items/nics/2026/12/944849.md)**
   - 2026-12-17 · [읽기](../../items/nics/2026/12/944849.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944849)
 
@@ -25,18 +40,3 @@ source: "nics"
 
 - **[국립식량과학원, 맥류 파종 지연 현장 찾아 대응책 모색](../../items/nics/2026/12/944839.md)**
   - 2026-12-11 · [읽기](../../items/nics/2026/12/944839.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944839)
-
-- **[농촌진흥청, 한식진흥원과 손잡고, 케이(K)-푸드 세계화 뒷받침](../../items/nics/2026/12/944828.md)**
-  - 2026-12-04 · [읽기](../../items/nics/2026/12/944828.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944828)
-
-- **[국산 밀 국수, 수입 밀과 ‘맛’ 대등… 제과용 신품종 ‘고아’도 호평](../../items/nics/2026/12/944722.md)**
-  - 2026-12-03 · [읽기](../../items/nics/2026/12/944722.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944722)
-
-- **[국가무형유산 ‘사찰음식’, ‘치유의 밥상’으로 이어진다](../../items/nics/2026/12/944721.md)**
-  - 2026-12-03 · [읽기](../../items/nics/2026/12/944721.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944721)
-
-- **[‘기후 위기 대응 식량안보 강화 방안’, 국회토론회에서 머리 맞대](../../items/nics/2026/12/944720.md)**
-  - 2026-12-03 · [읽기](../../items/nics/2026/12/944720.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944720)
-
-- **[농촌진흥청, 맥류 파종 지연 현장 긴급 점검…“늦파종 기술지원으로 안정 생산에 총...](../../items/nics/2026/12/944713.md)**
-  - 2026-12-01 · [읽기](../../items/nics/2026/12/944713.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944713)

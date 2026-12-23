@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/canada/2026/12/15/local-expertise-growing-alongs
 summary: "At SeedNet, we are committed to providing farmers with high-quality seed that supports success in your fields. Our retail seed farms have hands-on experience with the varieties we offer, so […] The post Local Expertise, Growing Alongside"
 attachments: []
 tags: []
-fetched_at: "2026-12-18T09:55:52+09:00"
+fetched_at: "2026-12-23T10:38:07+09:00"
 ---
 # Local Expertise, Growing Alongside You
 

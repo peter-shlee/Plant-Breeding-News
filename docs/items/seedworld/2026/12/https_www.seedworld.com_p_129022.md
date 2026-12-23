@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/europe/2026/12/11/europe-protein-crops-plant-bre
 summary: "Seed World Europe columnist Franco Brazzabeni examines Europe’s dependence on imported soya and how plant breeding, investment and agricultural policy could make protein crops a more competitive option for European farmers."
 attachments: []
 tags: []
-fetched_at: "2026-12-18T09:55:52+09:00"
+fetched_at: "2026-12-23T10:38:07+09:00"
 ---
 # Europe’s Protein Paradox: Can Plant Breeding Change the Equation?
 

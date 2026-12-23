@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/canada/2026/12/09/canadian-food-innovation-seed-
 summary: "Four Canadian innovators are demonstrating how overlooked knowledge, emerging technologies and unconventional thinking could unlock new opportunities The post The Future of Food Innovation Starts With What We Already Grow appeared first on"
 attachments: []
 tags: []
-fetched_at: "2026-12-18T09:55:52+09:00"
+fetched_at: "2026-12-23T10:38:07+09:00"
 ---
 # The Future of Food Innovation Starts With What We Already Grow
 
