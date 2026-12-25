@@ -9,7 +9,7 @@ summary: "Quinoa breeding could help expand crop production in regions facing dr
 attachments: []
 tags:
   - "phenotyping"
-fetched_at: "2026-12-23T10:38:07+09:00"
+fetched_at: "2026-12-25T10:36:59+09:00"
 ---
 # Quinoa Trials Identify Traits for Breeding Heat- and Drought-Tolerant Crops
 

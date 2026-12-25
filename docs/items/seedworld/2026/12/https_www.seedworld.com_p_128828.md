@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/us/2026/12/03/seed-testing-beyond-lab/"
 summary: "Through its collaboration with Gro Alliance, SGS demonstrates how seed testing, customized digital tools and technical expertise can help seed companies improve operational efficiency, interpret seed quality data and build internal"
 attachments: []
 tags: []
-fetched_at: "2026-12-23T10:38:07+09:00"
+fetched_at: "2026-12-25T10:36:59+09:00"
 ---
 # Seed Testing That Works Beyond the Lab
 

@@ -11,29 +11,33 @@ source: "seedworld"
 
 ## 2026-12
 
+- **[Prairie Genetics: Why Farmers Are Taking Charge | On The Brink: Season 4, Episode 1](../../items/seedworld/2026/12/https_www.seedworld.com_p_129188.md)**
+  - 2026-12-24 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129188.md) · [원문](https://www.seedworld.com/canada/on-the-brink/2026/12/23/prairie-genetics-farmer-led-plant-breeding-on-the-brink-season-4-episode-1/)
+  - A new farmer-led breeding organization aims to protect the wheat and barley variety pipeline, strengthen the connection between farms and research, and build a sustainable way to fund what comes next.
+
 - **[Good Things Grow from Great Seed: 130 Years and Counting](../../items/seedworld/2026/12/https_www.seedworld.com_p_129160.md)**
   - 2026-12-23 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129160.md) · [원문](https://www.seedworld.com/canada/2026/12/22/good-things-grow-from-great-seed-130-years-and-counting/)
-  - Celebrate agricultural excellence, explore the latest innovations and get a head start on your 2027 growing season at the Lethbridge & District Agricultural Society’s North American Seed Fair.
+  - Celebrate 130 years of agricultural excellence at the North American Seed Fair in Lethbridge, Feb. 24–26, 2027.
 
 - **[What’s Next for Canadian Seed Genetics in 2027?](../../items/seedworld/2026/12/https_www.seedworld.com_p_129152.md)**
   - 2026-12-23 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129152.md) · [원문](https://www.seedworld.com/canada/2026/12/22/canadian-seed-varieties-2027-secan/)
-  - Discover SeCan’s newest varieties and how plant breeding is shaping the future of Western Canadian agriculture. What’s new in Canadian seed genetics for 2027?
+  - Discover SeCan’s newest varieties and how plant breeding is shaping the future of Western Canadian agriculture The post What’s Next for Canadian Seed Genetics in 2027? appeared first on Seed World .
 
 - **[A Christmas Thank You to You!](../../items/seedworld/2026/12/https_www.seedworld.com_p_129153.md)**
   - 2026-12-23 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129153.md) · [원문](https://www.seedworld.com/us/2026/12/22/a-christmas-thank-you-to-you/)
-  - If you’re anything like me, you’re squeezing a whole lot into these last few working days of the year. As I tick off the final items on our ‘Ho-Ho-Ho Before I Go’ list, I keep coming back to how luck…
+  - If you’re anything like me, you’re squeezing a whole lot into these last few working days of the year. As I tick off the final items on our ‘Ho-Ho-Ho Before […] The post A Christmas Thank You to You!
 
 - **[What Does the Power Shift in Washington Mean for Seed?](../../items/seedworld/2026/12/https_www.seedworld.com_p_129148.md)**
   - 2026-12-23 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129148.md) · [원문](https://www.seedworld.com/us/2026/12/22/us-seed-industry-policy-2027/)
-  - More than 120 lawmakers are preparing to take up new seats on Capitol Hill in January, and Democrats are taking control of both the House and Senate. What does that mean for the U.S.
+  - ASTA’s Janae Brady discusses Washington’s changing political landscape, legislative priorities for 2027 and the importance of building relationships with a new generation of lawmakers.
 
 - **[Endophytes: Taking Biologicals Inside the Plant](../../items/seedworld/2026/12/https_www.seedworld.com_p_129144.md)**
   - 2026-12-23 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129144.md) · [원문](https://www.seedworld.com/us/2026/12/22/endophyte-seed-treatments/)
-  - What if a microorganism applied to a seed at planting could multiply and move throughout the plant as it grows? What could it accomplish once inside?
+  - ENAI’s Corey Nikkel explores the science behind endophytes, the challenges of applying living microorganisms to seed and the potential opportunities for seed companies.
 
 - **[My Holiday Wish for Canada’s Seed Industry](../../items/seedworld/2026/12/https_www.seedworld.com_p_129137.md)**
   - 2026-12-22 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129137.md) · [원문](https://www.seedworld.com/canada/2026/12/21/my-holiday-wish-for-canadas-seed-industry/)
-  - As 2026 draws to a close, Canada’s seed sector has an opportunity to build something that will benefit generations of farmers we may never meet. One of the things I appreciate about the holidays is t…
+  - As 2026 draws to a close, Canada’s seed sector has an opportunity to build something that will benefit generations of farmers we may never meet. One of the things I […] The post My Holiday Wish for C…
 
 - **[Great Plant Breeders Don’t Necessarily Make Great Leaders](../../items/seedworld/2026/12/https_www.seedworld.com_p_129131.md)**
   - 2026-12-22 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129131.md) · [원문](https://www.seedworld.com/canada/2026/12/21/is-micromanagement-holding-your-seed-business-back/)
@@ -41,7 +45,7 @@ source: "seedworld"
 
 - **[Could Variety Registration Reform Save Breeders Major Money?](../../items/seedworld/2026/12/https_www.seedworld.com_p_129127.md)**
   - 2026-12-22 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129127.md) · [원문](https://www.seedworld.com/canada/2026/12/21/could-variety-registration-reform-save-breeders-major-money/)
-  - Proponents of regulatory change see opportunities to redirect breeding investments, accelerate commercialization and bring new crop varieties to market sooner. For years, Jeff Jackson had been having…
+  - Could changing Canada’s variety registration requirements accelerate breeding innovation and bring new crop varieties to farmers sooner? Proponents of moving six crops away from mandatory merit testi…
 
 - **[Is Canada’s Agricultural Data Gap Becoming a Competitive Liability?](../../items/seedworld/2026/12/https_www.seedworld.com_p_129125.md)**
   - 2026-12-21 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129125.md) · [원문](https://www.seedworld.com/canada/2026/12/21/is-canadas-agricultural-data-gap-becoming-a-competitive-liability/)
@@ -53,7 +57,7 @@ source: "seedworld"
 
 - **[Why Your Next Color Sorter Could Cost Less Than Your Last](../../items/seedworld/2026/12/https_www.seedworld.com_p_129114.md)**
   - 2026-12-21 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129114.md) · [원문](https://www.seedworld.com/canada/2026/12/21/colour-sorting-equipment-cost/)
-  - I walked into Costco last weekend and was seriously tempted by a television that’s twice the size of the one in my living room, with an even better picture, for a fraction of what I paid for mine a h…
+  - Advances in technology and AI are changing the economics of color sorting equipment. Seed processors may find that investing in high-quality sorting technology is more affordable than expected.
 
 - **[Congress Passes Five-Year Farm Bill, Advancing Key Seed Industry Priorities](../../items/seedworld/2026/12/https_www.seedworld.com_p_129108.md)**
   - 2026-12-19 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129108.md) · [원문](https://www.seedworld.com/us/2026/12/18/congress-passes-five-year-farm-bill-advancing-key-seed-industry-priorities/)
@@ -61,7 +65,7 @@ source: "seedworld"
 
 - **[Seed Sector 2045: Big Data in Plant Breeding](../../items/seedworld/2026/12/https_www.seedworld.com_p_129071.md)**
   - 2026-12-18 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129071.md) · [원문](https://www.seedworld.com/europe/2026/12/18/seed-sector-2045-big-data-plant-breeding/)
-  - In the previous article in this Seed Sector 2045 series, I explored how artificial intelligence could change plant breeding . But behind almost every application of AI lies something that deserves at…
+  - By 2045, plant breeders could have access to unprecedented amounts of genomic, phenotypic and environmental data. Marcel Bruins explores why data quality, ownership, interoperability and strategic ma…
 
 - **[Can Canada Modernize Variety Registration Without Sacrificing What Works?](../../items/seedworld/2026/12/https_www.seedworld.com_p_129095.md)**
   - 2026-12-18 · [읽기](../../items/seedworld/2026/12/https_www.seedworld.com_p_129095.md) · [원문](https://www.seedworld.com/canada/2026/12/17/can-canada-modernize-variety-registration-without-sacrificing-what-works/)
@@ -297,23 +301,3 @@ source: "seedworld"
 - **[Do We Want a Say in What Different Looks Like? | On The Brink: Season 3, Episode 12](../../items/seedworld/2026/11/https_www.seedworld.com_p_128737.md)**
   - 2026-11-26 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128737.md) · [원문](https://www.seedworld.com/canada/on-the-brink/2026/11/25/ian-affleck-canada-plant-breeding-regulation-on-the-brink-season-3-episode-12/)
   - Ian Affleck of CropLife Canada calls for a shared plan to shape how Canadian plant breeding research is funded and how new varieties reach the market. The post Do We Want a Say in What Different Look…
-
-- **[Breeders Trust Sues Over Undeclared Farm-Saved Seed Potatoes](../../items/seedworld/2026/11/https_www.seedworld.com_p_128733.md)**
-  - 2026-11-25 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128733.md) · [원문](https://www.seedworld.com/europe/2026/11/24/breeders-trust-undeclared-farm-saved-seed-potatoes/)
-  - Breeders Trust has sued a West Flanders potato grower, alleging the grower failed to declare between 545 and 776 hectares planted with farm-saved seed potatoes of six protected varieties.
-
-- **[EU-UK SPS Agreement to Ease Seed Trade and Variety Listing](../../items/seedworld/2026/11/https_www.seedworld.com_p_128730.md)**
-  - 2026-11-25 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128730.md) · [원문](https://www.seedworld.com/europe/2026/11/24/eu-uk-sps-agreement-seed-trade/)
-  - The EU and UK have concluded negotiations on an SPS agreement that would remove key barriers to seed trade, reopen the EU market to British seed potatoes and simplify variety listing and plant variet…
-
-- **[What the Dry Years Let Us Forget](../../items/seedworld/2026/11/https_www.seedworld.com_p_128723.md)**
-  - 2026-11-24 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128723.md) · [원문](https://www.seedworld.com/canada/2026/11/23/seed-borne-disease-seed-testing-results/)
-  - Seed-borne disease is showing up in cereal and pulse seed lots following a warm, wet growing season. Understanding what disease tests measure, when to request another sample and how infection affects…
-
-- **[Who Really Owns the Seed Customer? Research Challenges Dealer Loyalty Assumptions](../../items/seedworld/2026/11/https_www.seedworld.com_p_128718.md)**
-  - 2026-11-23 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128718.md) · [원문](https://www.seedworld.com/us/2026/11/23/seed-brand-loyalty-seed-dealers/)
-  - New research involving nearly 900 large U.S. crop producers reveals that seed brand loyalty is a much stronger predictor of dealer loyalty than the reverse.
-
-- **[How a Wild Wheat from Iraq Helped Breed Three Durum Varieties](../../items/seedworld/2026/11/https_www.seedworld.com_p_128713.md)**
-  - 2026-11-23 · [읽기](../../items/seedworld/2026/11/https_www.seedworld.com_p_128713.md) · [원문](https://www.seedworld.com/europe/2026/11/23/wild-wheat-three-durum-varieties/)
-  - Wild wheat collected in Iraq in 1978 has contributed to three durum wheat varieties developed for farmers in Morocco, Syria and Lebanon. The breeding effort highlights how genetic diversity conserved…

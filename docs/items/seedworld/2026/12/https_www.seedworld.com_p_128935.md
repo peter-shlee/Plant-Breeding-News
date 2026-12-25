@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/europe/2026/12/08/barley-grain-number-sif-gene-r
 summary: "New research published in Nature Plants identifies a gene that helps regulate barley grain number by balancing spikelet formation and survival. Scientists at the IPK Leibniz Institute found that variants of the SIF gene affect spikelet"
 attachments: []
 tags: []
-fetched_at: "2026-12-23T10:38:07+09:00"
+fetched_at: "2026-12-25T10:36:59+09:00"
 ---
 # How the Pace of Spikelet Formation Shapes Barley Grain Number
 

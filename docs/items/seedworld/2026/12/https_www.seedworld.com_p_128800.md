@@ -10,7 +10,7 @@ attachments: []
 tags:
   - "콩"
   - "옥수수"
-fetched_at: "2026-12-23T10:38:07+09:00"
+fetched_at: "2026-12-25T10:36:59+09:00"
 ---
 # We’ve Spent Decades Competing with Seed Companies. Now We Want to Work with Them.
 

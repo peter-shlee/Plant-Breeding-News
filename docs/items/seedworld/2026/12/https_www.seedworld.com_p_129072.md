@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/canada/2026/12/17/secan-at-50-building-the-futur
 summary: "As Jeff Reid prepares to step down as CEO, SeCan’s anniversary highlights the partnerships, research investments and independent seed businesses shaping Canadian crop varieties."
 attachments: []
 tags: []
-fetched_at: "2026-12-23T10:38:07+09:00"
+fetched_at: "2026-12-25T10:36:59+09:00"
 ---
 # Jeff Reid Leaves SeCan on a Record-Setting High
 

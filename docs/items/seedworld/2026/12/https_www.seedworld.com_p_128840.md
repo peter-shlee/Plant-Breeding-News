@@ -9,7 +9,7 @@ summary: "AI in plant breeding is transforming how breeders collect, connect and
 attachments: []
 tags:
   - "phenotyping"
-fetched_at: "2026-12-23T10:38:07+09:00"
+fetched_at: "2026-12-25T10:36:59+09:00"
 ---
 # From Greenhouses to Algorithms: What AI Can and Can’t Do For Plant Breeding
 

@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/canada/2026/12/17/can-canada-modernize-variety-r
 summary: "During Seeds Canada’s semi-annual meeting in November, Seed World President Shawn Brook moderated a panel discussion bringing together three perspectives on the future of variety registration The post Can Canada Modernize Variety"
 attachments: []
 tags: []
-fetched_at: "2026-12-23T10:38:07+09:00"
+fetched_at: "2026-12-25T10:36:59+09:00"
 ---
 # Can Canada Modernize Variety Registration Without Sacrificing What Works?
 

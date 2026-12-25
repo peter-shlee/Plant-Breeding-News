@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/europe/2026/12/02/eu-uk-precision-breeding-rules
 summary: "British Society of Plant Breeders CEO Helen Fasham discusses how closer alignment of EU and UK precision breeding rules could reduce post-Brexit trade barriers while preserving flexibility for plant breeding research, development and field"
 attachments: []
 tags: []
-fetched_at: "2026-12-23T10:38:07+09:00"
+fetched_at: "2026-12-25T10:36:59+09:00"
 ---
 # EU–UK Precision Breeding Rules: What’s at Stake for Plant Breeders?
 

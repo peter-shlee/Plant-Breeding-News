@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/europe/2026/12/17/illegal-seed-practices-farmer-
 summary: "The International Seed Federation’s first webinar on illegal seed practices explores how counterfeit seed threatens farmer livelihoods, undermines confidence in certified seed and jeopardises investment in plant breeding innovation."
 attachments: []
 tags: []
-fetched_at: "2026-12-23T10:38:07+09:00"
+fetched_at: "2026-12-25T10:36:59+09:00"
 ---
 # Why Illegal Seed Practices Hurt Farmers and Undermine Trust in Seed
 

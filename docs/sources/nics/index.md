@@ -11,6 +11,9 @@ source: "nics"
 
 ## 2026-12
 
+- **[국산 밀 빵, 수입 밀 제치고 소비자 입맛 잡았다](../../items/nics/2026/12/944859.md)**
+  - 2026-12-23 · [읽기](../../items/nics/2026/12/944859.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944859)
+
 - **[동짓날, 국산 팥으로 맛과 영양 모두 챙기세요](../../items/nics/2026/12/944855.md)**
   - 2026-12-22 · [읽기](../../items/nics/2026/12/944855.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944855)
 
@@ -37,6 +40,3 @@ source: "nics"
 
 - **[‘청년농업인 식량산업포럼 성과공유 전진대회’ 개최](../../items/nics/2026/12/944840.md)**
   - 2026-12-11 · [읽기](../../items/nics/2026/12/944840.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944840)
-
-- **[국립식량과학원, 맥류 파종 지연 현장 찾아 대응책 모색](../../items/nics/2026/12/944839.md)**
-  - 2026-12-11 · [읽기](../../items/nics/2026/12/944839.md) · [원문](https://www.nics.go.kr/bbs/list.do?m=100000020&homepageSeCode=nics&bbsId=news#ntt-944839)

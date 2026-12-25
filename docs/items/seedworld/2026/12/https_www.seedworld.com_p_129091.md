@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/canada/2026/12/17/why-winter-is-regenerative-agr
 summary: "As Steve Groff suggests, “plan your cover crops as you do your cash crops”. Planning makes all the difference in executing for success The post Why Winter is Regenerative Agriculture Planning Season appeared first on Seed World ."
 attachments: []
 tags: []
-fetched_at: "2026-12-23T10:38:07+09:00"
+fetched_at: "2026-12-25T10:36:59+09:00"
 ---
 # Why Winter is Regenerative Agriculture Planning Season
 

@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/canada/2026/12/14/seed-testing-beyond-germinatio
 summary: "Discover how seed testing reveals valuable insights into seed quality, production practices, field emergence and long-term storage potential. The post What I Wish Every Seed Grower Knew appeared first on Seed World ."
 attachments: []
 tags: []
-fetched_at: "2026-12-23T10:38:07+09:00"
+fetched_at: "2026-12-25T10:36:59+09:00"
 ---
 # What I Wish Every Seed Grower Knew
 

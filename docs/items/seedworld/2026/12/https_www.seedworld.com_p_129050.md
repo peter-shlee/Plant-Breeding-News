@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/us/2026/12/16/agrality-future-of-seed-business/"
 summary: "As Agrality celebrates its 10th anniversary, Juan Cruz Lizarralde reflects on a decade of international growth, shares lessons in building a successful seed business and considers what it will take to succeed over the next 10 years."
 attachments: []
 tags: []
-fetched_at: "2026-12-23T10:38:07+09:00"
+fetched_at: "2026-12-25T10:36:59+09:00"
 ---
 # 10 Years, 10 Questions: Agrality on What’s Ahead for Seed
 

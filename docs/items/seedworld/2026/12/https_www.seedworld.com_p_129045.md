@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/us/2026/12/16/gdm-north-american-seed-market-gro
 summary: "GDM is targeting a top-three position in the North American seed market within five years. Santiago De Stefano and Sarah Oznick discuss the company’s growth strategy, breeding investments and opportunities to expand market share."
 attachments: []
 tags: []
-fetched_at: "2026-12-23T10:38:07+09:00"
+fetched_at: "2026-12-25T10:36:59+09:00"
 ---
 # GDM Has Big Plans for North America
 

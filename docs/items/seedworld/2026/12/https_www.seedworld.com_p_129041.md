@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/us/2026/12/16/sonny-beck-ipsa-independent-of-the
 summary: "Sonny Beck has been named IPSA’s 2027 Independent of the Year, recognizing more than six decades of leadership, business growth and commitment to maintaining independence in the U.S."
 attachments: []
 tags: []
-fetched_at: "2026-12-23T10:38:07+09:00"
+fetched_at: "2026-12-25T10:36:59+09:00"
 ---
 # IPSA Announces Independent of the Year
 

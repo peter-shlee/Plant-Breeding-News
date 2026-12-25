@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/canada/2026/12/09/canola-parent-seed-growers/"
 summary: "Canola parent seed is the foundation of every DEKALB hybrid. Bayer Crop Science's Cranbrook, British Columbia, operation uses geographic isolation, strict production standards and carefully managed seed multiplication to maintain genetic"
 attachments: []
 tags: []
-fetched_at: "2026-12-23T10:38:07+09:00"
+fetched_at: "2026-12-25T10:36:59+09:00"
 ---
 # Success Starts at the Source: Why Parent Seed Matters to Canola Growers
 

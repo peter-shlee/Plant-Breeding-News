@@ -8,7 +8,7 @@ url: "https://www.seedworld.com/us/2026/12/17/albaugh-seed-treatments-right-from
 summary: "When Iowa farmer Dennis Albaugh founded the company in 1979, it was more than a business venture. It was a response to a challenge he knew firsthand."
 attachments: []
 tags: []
-fetched_at: "2026-12-23T10:38:07+09:00"
+fetched_at: "2026-12-25T10:36:59+09:00"
 ---
 # Albaugh Seed Treatments: Right from the Start.
 
